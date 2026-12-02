@@ -54,7 +54,7 @@ Korak 1 opravi vsaka študentka na svojem računalniku. Korake od 2 do 10 opravi
 da njene spremembe pridejo v vejo `main`, in se nato ravnajo po razdelku
 [Ko je postavitev narejena](#ko-je-postavitev-narejena).
 
-### 1. Orodja
+### Namestitev opreme za vse
 
 [Python 3](https://www.python.org), git in *VS Code* že imate. Potrebujete še dve orodji.
 
@@ -88,7 +88,9 @@ strani https://nodejs.org.
 
 Ko namestite nov program, zaprite in znova odprite *VS Code*. Šele nato ga terminal najde.
 
-### 2. Repozitorij in veja
+### Začetna postavitev (urednik)
+
+#### 1. Repozitorij in veja
 
 Poženite naslednji ukaz, da prenesete skupni repozitorij na svoj računalnik:
 
@@ -111,7 +113,7 @@ Na svoji veji delate ločeno od veje `main`. Vaše spremembe pridejo v `main` š
 Pri referenčni postavitvi smo ravnali drugače: na GitHubu smo ustvarili kopijo skupnega repozitorija in
 delali neposredno na njeni veji `main`.
 
-### 3. Okolje Pythona
+#### 2. Okolje Pythona
 
 Poženite naslednje ukaze, da pripravite okolje Pythona in vanj namestite Jupyter Book:
 
@@ -127,7 +129,7 @@ različice vseh paketov v datoteko `uv.lock`, zato imajo vse članice skupine en
 v okolju projekta, zato vam okolja ni treba ročno vklopiti. Zadnji ukaz izpiše različico orodja Jupyter Book. Njena številka
 se mora začeti z 2.
 
-### 4. Datoteka `.gitignore`
+#### 3. Datoteka `.gitignore`
 
 Ustvarite datoteko `.gitignore` z naslednjo vsebino:
 
@@ -139,7 +141,7 @@ _build/
 V datoteki `.gitignore` naštejete mape, ki jim git ne sledi. Mapo `.venv` ustvari uv, mapo `_build` pa Jupyter Book.
 Obe mapi lahko kadar koli ustvarite znova, zato ne sodita v repozitorij.
 
-### 5. Nastavitve knjige
+#### 4. Nastavitve knjige
 
 Poženite naslednji ukaz, da ustvarite datoteko `myst.yml` z nastavitvami knjige:
 
@@ -161,7 +163,7 @@ project:
 
 Polje `toc` je kazalo knjige. Zaenkrat ima knjiga eno samo stran, `index.md`.
 
-### 6. Vsebina
+#### 5. Vsebina
 
 Ustvarite datoteko `index.md`. V referenčni postavitvi ima dva razdelka: prvi prikazuje formule, drugi pa nalogo z
 rešitvijo.
@@ -199,7 +201,7 @@ Rešitvi sta $x_1 = 2$ in $x_2 = 3$.
 Možnost `:label:` da nalogi ime. Rešitev se z istim imenom sklicuje na nalogo. Možnost `:class: dropdown` skrije
 rešitev, dokler bralec ne klikne nanjo.
 
-### 7. Predogled
+#### 6. Predogled
 
 Poženite naslednji ukaz, da si knjigo ogledate v brskalniku:
 
@@ -211,7 +213,7 @@ Ukaz pripravi spletno stran knjige in izpiše naslov, na katerem jo vidite v brs
 `http://localhost:3000`. Ko datoteko shranite, se stran v brskalniku sama osveži. Predogled ustavite s kombinacijo
 tipk Ctrl+C, tudi v sistemu macOS.
 
-### 8. Samodejna objava
+#### 7. Samodejna objava
 
 Iz referenčnega repozitorija skopirajte datoteko `.github/workflows/deploy.yml` na isto mesto v skupnem repozitoriju.
 
@@ -219,7 +221,7 @@ Datoteka opisuje delovni tok (angl. *workflow*) za storitev [*GitHub Actions*](h
 Ob vsaki spremembi veje `main` GitHub na svojem strežniku pripravi spletno stran knjige in jo objavi na GitHub Pages.
 Potek lahko spremljate na zavihku *Actions* v repozitoriju.
 
-### 9. Nastavitve na GitHubu
+#### 8. Nastavitve na GitHubu
 
 Na spletni strani repozitorija odprite *Settings → Pages* in pod *Source* izberite *GitHub Actions*. Korak zahteva
 skrbniške pravice, zato ga v skupnem repozitoriju opravi Andrej ali Katja.
@@ -227,7 +229,7 @@ skrbniške pravice, zato ga v skupnem repozitoriju opravi Andrej ali Katja.
 V kopiji morate storitev GitHub Actions še vklopiti na zavihku *Actions*, ker je v kopijah privzeto
 izklopljena.
 
-### 10. Shranjevanje sprememb in zahteva za združitev
+#### 9. Shranjevanje sprememb in zahteva za združitev
 
 Poženite naslednje ukaze, da spremembe shranite v zgodovino repozitorija in jih pošljete na GitHub:
 
@@ -244,10 +246,10 @@ Nato na GitHubu ustvarite zahtevo za združitev iz veje `postavitev` v vejo `mai
 spremembe združite z vejo `main` z gumbom *Merge pull request*. GitHub Actions nato pripravi in objavi spletno stran. Čez nekaj minut je knjiga dostopna na
 naslovu https://ul-fmf.github.io/pop-2026/.
 
-## Ko je postavitev narejena
+### Namestitev (vsi ostali)
 
-Ko so spremembe iz koraka 10 v veji `main`, ostale študentke prenesejo repozitorij in pripravijo okolje. Orodja iz
-koraka 1 morajo biti že nameščena.
+Ko so spremembe iz koraka 9 v veji `main`, ostale študentke prenesejo repozitorij in pripravijo okolje. Orodja iz
+ morajo biti že nameščena.
 
 Poženite naslednji ukaz, da prenesete skupni repozitorij na svoj računalnik:
 
