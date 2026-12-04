@@ -158,7 +158,22 @@ naloge sta pri nalogi, ne v seznamu virov:
 
 - Vsaka študentka ima svojo vejo, imenovano z imenom in priimkom, z malimi črkami, brez šumnikov in z vezajem
   (npr. `ana-kovac`), in dela samo na njej. Nikoli ne shranjuj sprememb (commit) neposredno v vejo `main` ali na
-  vejo druge študentke.
+  vejo druge študentke. Edina izjema so majhni tehnični popravki (glej spodaj).
+- Zahteva za združitev ni potrebna za majhne tehnične popravke, ki ne spreminjajo nalog, rešitev ali virov: nastavitve
+  v `myst.yml`, datoteke v mapah `oblika/` in `.github/`, popravki v `CLAUDE.md`, `NAVODILA.md` in `README.md`. Taki
+  popravki gredo neposredno v `main`:
+  - Pred začetkom preveri, da v delovni mapi ni neshranjenih sprememb (`git status`). Nato preklopi na `main` in prenesi
+    novosti: `git switch main`, `git pull`.
+  - V `git add` naštej le datoteke popravka. Pred `git commit` pokaži, kaj se je spremenilo (`git diff`), in prosi za
+    dovoljenje, kot velja za vsak commit.
+  - Po spremembi `myst.yml` ali mape `oblika/` zgradi knjigo (`uv run jupyter-book build --html`) in preveri, da se
+    zgradi brez opozoril, preden spremembo shraniš.
+  - Če `git push` zavrne spremembo, ker je `main` na GitHubu medtem napredovala, poženi `git pull` (združi z
+    `merge`, ne z `rebase`) in nato znova `git push`. Nikoli `git push --force`.
+  - Po pushu preveri na zavihku *Actions*, da je objava uspela, in se vrni na svojo vejo.
+  - Če popravek reši zadevo na GitHubu, v sporočilo commita dodaj vrstico `Closes #<številka>`.
+  - Popravek, ki ni majhen ali vpliva na delo vseh (npr. nova pravila za oznake ali slog), naj gre prek zahteve za
+    združitev, da ga sošolke vidijo in pregledajo.
 - Pred začetkom dela preveri, da je študentka na svoji veji (`git status`), in vanjo prenesi novosti iz veje `main`:
   `git fetch origin` in `git merge origin/main`.
 - Novosti iz `main` združuj z `git merge`, ne z `git rebase`, ker bi rebase zahteval `git push --force`.
