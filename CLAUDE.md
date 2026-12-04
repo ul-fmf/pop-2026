@@ -13,6 +13,17 @@ Jupyter Book 2 (MyST Markdown). Navodila za postavitev so v `NAVODILA.md`.
 - `viri.md`: seznam virov na koncu knjige.
 - Imena map in datotek so kratka, z malimi črkami, brez šumnikov, besede ločimo z vezajem. So del oznak nalog.
 
+### Kazalo
+
+- Kazalo knjige je v `myst.yml` (polje `toc`). Poglavja vanj vpisuje urednica. Vsako poglavje ima v svoji mapi datoteko
+  `index.md`, ki se začne z naslovom poglavja (npr. `# Enačbe`).
+- Novega poglavja (nove mape v `naloge/` in vnosa v `myst.yml`) ne ustvarjaj sam. Če ga študentka potrebuje, naj za to
+  prosi urednico.
+- Sklopov ni treba vpisovati v kazalo: vsaka datoteka `.md` v mapi poglavja se v kazalu prikaže sama, po abecedi imen
+  datotek. Ko je poglavje dokončano, lahko urednica vzorec zamenja s seznamom datotek v želenem vrstnem redu. Imenom
+  datotek ne dodajaj številk za urejanje, ker so imena del oznak nalog.
+- Vsaka datoteka sklopa se začne z naslovom (`# Kvadratne enačbe`), ki se prikaže v kazalu.
+
 ## Oznake nalog
 
 Vsaka naloga ima oznako (`:label:`), s katero se nanjo sklicuje rešitev. Oznake veljajo za vso knjigo, ne le za eno

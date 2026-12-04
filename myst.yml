@@ -9,8 +9,15 @@ project:
   github: https://github.com/ul-fmf/pop-2026
   toc:
     - file: index.md
+    # Poglavja dodaja urednica. Vsako poglavje ima mapo naloge/<poglavje>/ z datoteko index.md,
+    # sklopi nalog v tej mapi pa se v kazalo dodajo sami (po abecedi). Primer:
+    # - file: naloge/enacbe/index.md
+    #   children:
+    #     - pattern: naloge/enacbe/*.md
+    - file: viri.md
 site:
   template: book-theme
-  # options:
-  #   favicon: favicon.ico
-  #   logo: site_logo.png
+  options:
+    folders: true
+    # favicon: favicon.ico
+    # logo: site_logo.png
