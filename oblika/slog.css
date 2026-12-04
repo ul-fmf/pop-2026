@@ -1,0 +1,35 @@
+/* Glava naloge: tema izpiše »Exercise 1«, mi pa želimo »Naloga 1«.
+   Številko štejemo s števcem CSS, ki se začne znova na vsaki strani, tako kot številčenje v MyST.
+   Zato naloge ne smejo imeti možnosti :nonumber: ali :hidden: (glej CLAUDE.md). */
+body {
+  counter-reset: naloga;
+}
+
+aside.myst-exercise {
+  counter-increment: naloga;
+}
+
+aside.myst-exercise .myst-exercise-title > a {
+  font-size: 0;
+}
+
+aside.myst-exercise .myst-exercise-title > a::before {
+  content: "Naloga " counter(naloga);
+  font-size: 1rem;
+}
+
+/* Gumb za prenos izvorne datoteke (»Downloads«) skrijemo. */
+.myst-fm-downloads-dropdown {
+  display: none;
+}
+
+/* Naslov kazala strani na desni: namesto »Contents« izpišemo »Vsebina«. */
+.myst-outline-header {
+  font-size: 0;
+}
+
+.myst-outline-header::before {
+  content: "Vsebina";
+  font-size: 0.875rem;
+  align-self: center;
+}

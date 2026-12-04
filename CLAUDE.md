@@ -82,6 +82,8 @@ njene privolitve.
 - Navodilo naloge pišemo v velelniku v 2. osebi ednine: »Reši enačbo …«, »Izračunaj …«, »Pokaži, da …«.
 - Rešitev pišemo v 1. osebi množine: »Levo stran razstavimo …«, »Dobimo …«.
 - Naloge nimajo naslovov: direktiva `exercise` je brez naslova.
+- Nalogam ne dodajamo možnosti `:nonumber:` ali `:hidden:`. Napis »Naloga N« v glavi naloge šteje naloge na strani
+  (`oblika/slog.css`), zato bi se sicer razlikoval od številke v naslovu rešitve.
 - Rešitev pokaže postopek, ne le rezultata, in to na ravni, ki jo razume dijak. Pri besedilnih nalogah se konča z
   odgovorom v celi povedi (»Vrt je dolg 12 m.«), pri računskih z rezultatom.
 - Pišemo v knjižni slovenščini in uporabljamo narekovaje »…«.

@@ -7,6 +7,14 @@ project:
   # keywords: []
   # authors: []
   github: https://github.com/ul-fmf/pop-2026
+  # Brez gumba »Edit This Page«.
+  edit_url: null
+  # Napisi v slovenščini (zadeva #1).
+  numbering:
+    exercise:
+      template: Naloga %s
+  plugins:
+    - oblika/napisi.mjs
   toc:
     - file: index.md
     # Poglavja dodaja urednica. Vsako poglavje ima mapo naloge/<poglavje>/ z datoteko index.md,
@@ -17,7 +25,15 @@ project:
     - file: viri.md
 site:
   template: book-theme
+  parts:
+    # Nadomesti napis »Made with MyST« pod kazalom.
+    primary_sidebar_footer: |
+      Zbirko pripravljajo študentke pedagoške matematike, FMF UL.
   options:
     folders: true
+    logo_text: Naloge iz matematike
+    hide_footer_links: true
+    hide_search: true
+    style: oblika/slog.css
     # favicon: favicon.ico
     # logo: site_logo.png
