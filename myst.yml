@@ -1,0 +1,16 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 801664a4-fa02-4b77-9e1f-9bb09c60ac7d
+  title: Naloge iz matematike
+  # description:
+  # keywords: []
+  # authors: []
+  github: https://github.com/ul-fmf/pop-2026
+  toc:
+    - file: index.md
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
