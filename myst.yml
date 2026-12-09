@@ -18,10 +18,20 @@ project:
   toc:
     - file: index.md
     # Poglavja dodaja urednica. Vsako poglavje ima mapo naloge/<poglavje>/ z datoteko index.md,
-    # sklopi nalog v tej mapi pa se v kazalo dodajo sami (po abecedi). Primer:
-    # - file: naloge/enacbe/index.md
-    #   children:
-    #     - pattern: naloge/enacbe/*.md
+    # sklopi nalog v tej mapi pa se v kazalo dodajo sami (po abecedi). Dokler poglavje nima nobenega
+    # sklopa, gradnja javi »Pattern … did not match any files«. To ni napaka in izgine s prvim sklopom.
+    - file: naloge/koordinatni-sistem/index.md
+      children:
+        - pattern: naloge/koordinatni-sistem/*.md
+    - file: naloge/linearna-funkcija/index.md
+      children:
+        - pattern: naloge/linearna-funkcija/*.md
+    - file: naloge/kvadratna-funkcija/index.md
+      children:
+        - pattern: naloge/kvadratna-funkcija/*.md
+    - file: naloge/potencna-funkcija/index.md
+      children:
+        - pattern: naloge/potencna-funkcija/*.md
     - file: viri.md
 site:
   template: book-theme
