@@ -42,3 +42,4 @@ $$
 
 Ploščina trikotnika $ABC$ je $16$.
 :::
+zdaj je ok
