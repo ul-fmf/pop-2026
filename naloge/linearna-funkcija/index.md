@@ -1,4 +1,4 @@
-Linearna funkcija
+# Linearna funkcija
 
 test 1 2 3
 
