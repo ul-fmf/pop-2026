@@ -1,4 +1,4 @@
-# Razdalja in ploščina
+# Koordinatni sistem
 
 :::{exercise}
 :label: koordinatni-sistem-razdalja-ploscina-enakokraki
@@ -42,4 +42,3 @@ $$
 
 Ploščina trikotnika $ABC$ je $16$.
 :::
-zdaj je ok
