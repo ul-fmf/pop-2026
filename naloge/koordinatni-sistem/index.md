@@ -1,44 +1,22 @@
 # Koordinatni sistem
 
 :::{exercise}
-:label: koordinatni-sistem-razdalja-ploscina-enakokraki
+:label: koordinatni-sistem-index-kvadranti
 
-V koordinatni ravnini so dane točke $A(-2, 1)$, $B(4, -1)$ in $C(2, 5)$. Pokaži, da je trikotnik $ABC$ enakokrak, in
-izračunaj njegovo ploščino.
+Nariši pravokotni koordinatni sistem in vanj vriši točke $A(2, 3)$, $B(-3, 1)$, $C(-2, -4)$, $D(4, -2)$, $E(0, -3)$ in
+$F(5, 0)$. Za vsako točko zapiši, v katerem kvadrantu leži. Če točka ne leži v nobenem kvadrantu, zapiši, na kateri
+koordinatni osi leži.
 :::
 
-:::{solution} koordinatni-sistem-razdalja-ploscina-enakokraki
+::::{solution} koordinatni-sistem-index-kvadranti
 :class: dropdown
 
-Dolžine stranic izračunamo s formulo za razdaljo med točkama $T_1(x_1, y_1)$ in $T_2(x_2, y_2)$:
-
-$$
-d(T_1, T_2) = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
-$$
-
-Dobimo
-
-$$
-\begin{aligned}
-d(A, B) &= \sqrt{(4 - (-2))^2 + (-1 - 1)^2} = \sqrt{36 + 4} = \sqrt{40} = 2\sqrt{10} \\
-d(B, C) &= \sqrt{(2 - 4)^2 + (5 - (-1))^2} = \sqrt{4 + 36} = \sqrt{40} = 2\sqrt{10} \\
-d(A, C) &= \sqrt{(2 - (-2))^2 + (5 - 1)^2} = \sqrt{16 + 16} = \sqrt{32} = 4\sqrt{2}
-\end{aligned}
-$$
-
-Stranici $AB$ in $BC$ sta enako dolgi, zato je trikotnik $ABC$ enakokrak z vrhom v točki $B$.
-
-Ploščino trikotnika z oglišči $A(x_1, y_1)$, $B(x_2, y_2)$ in $C(x_3, y_3)$ izračunamo s formulo
-
-$$
-S = \frac{1}{2} \left| (x_2 - x_1)(y_3 - y_1) - (x_3 - x_1)(y_2 - y_1) \right|
-$$
-
-Vstavimo koordinate točk:
-
-$$
-S = \frac{1}{2} \left| 6 \cdot 4 - 4 \cdot (-2) \right| = \frac{1}{2} \cdot 32 = 16
-$$
-
-Ploščina trikotnika $ABC$ je $16$.
+:::{image} slike/kvadranti.svg
+:alt: Pravokotni koordinatni sistem s točkami A(2, 3), B(-3, 1), C(-2, -4), D(4, -2), E(0, -3) in F(5, 0) ter oznakami kvadrantov I, II, III in IV.
+:width: 400px
+:align: center
 :::
+
+Točka $A$ leži v I. kvadrantu, točka $B$ v II. kvadrantu, točka $C$ v III. kvadrantu in točka $D$ v IV. kvadrantu.
+Točka $E$ leži na osi $y$, točka $F$ pa na osi $x$.
+::::
