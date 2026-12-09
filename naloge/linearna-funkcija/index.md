@@ -1,4 +1,4 @@
-# Naloge iz linearne funkcije
+Linearna funkcija
 
 test 1 2 3
 
