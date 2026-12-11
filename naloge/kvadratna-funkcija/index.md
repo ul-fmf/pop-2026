@@ -95,8 +95,6 @@ vpiši v preglednico.
 | $x^2 + 8x + 16 = 0$ | | |
 | $x^2 + 2x - 15 = 0$ | | |
 | $x^2 - 4x + 13 = 0$ | | |
-
-*Prirejeno po:* [Matura 2025, spomladanski rok, pola 1, str. 15, del B, naloga 2](#vir-matura-2025).
 :::
 
 :::{solution} kvadratna-funkcija-index-diskriminanta-preglednica
@@ -125,8 +123,6 @@ Kompleksno število $-2 + 3i$ je ena od rešitev kvadratne enačbe $x^2 + 4x + c
 
 1. Izračunaj $c$ in zapiši drugo rešitev enačbe.
 2. Za katera realna števila $c$ enačba $x^2 + 4x + c = 0$ nima realnih rešitev?
-
-*Prirejeno po:* [Matura 2021, jesenski rok, pola 1, str. 14, del B, naloga 1](#vir-matura-2021).
 :::
 
 :::{solution} kvadratna-funkcija-index-kompleksna-resitev
@@ -170,8 +166,6 @@ Dana je kvadratna enačba $2x^2 + mx - 5 = 0$, kjer je $m$ realno število.
 
 1. Izračunaj $m$, da bo vsota rešitev enačbe enaka $3$.
 2. Pokaži, da ima enačba pri vsakem realnem številu $m$ dve različni realni rešitvi.
-
-*Prirejeno po:* [Matura 2023, jesenski rok, pola 2, str. 12, del A, naloga 8](#vir-matura-2023b).
 :::
 
 :::{solution} kvadratna-funkcija-index-vieta-vsota
@@ -205,8 +199,6 @@ Dana je kvadratna enačba $2x^2 + mx - 5 = 0$, kjer je $m$ realno število.
 
 Dana je kvadratna funkcija $f(x) = 4x^2 - 4x - 3$. Izračunaj ničli, koordinati temena in začetno vrednost funkcije
 ter nariši njen graf. Funkcijo zapiši še v temenski obliki.
-
-*Prirejeno po:* [Matura 2026, spomladanski rok, pola 1, str. 15, del B, naloga 2](#vir-matura-2026).
 :::
 
 :::{solution} kvadratna-funkcija-index-temenska-oblika
@@ -255,8 +247,6 @@ osema. S slike razberi potrebne podatke, nato izračunaj koeficienta $a$ in $c$ 
 :width: 60%
 :align: center
 ```
-
-*Prirejeno po:* [Matura 2023, spomladanski rok, pola 2, str. 11, del A, naloga 5](#vir-matura-2023).
 :::
 
 :::{solution} kvadratna-funkcija-index-graf-koeficienti
@@ -290,8 +280,6 @@ Koeficienta sta $a = -\frac{1}{2}$ in $c = 4$, teme parabole pa je $T\left(-1, \
 1. Dana je kvadratna funkcija $f(x) = -x^2 + 6x - 7$. Izračunaj ničli funkcije in točko, v kateri funkcija doseže
    največjo vrednost. Zapiši zalogo vrednosti funkcije.
 2. Določi realno število $b$, da bo funkcija $g(x) = -2x^2 + bx + 2026$ dosegla največjo vrednost pri $x = 3$.
-
-*Prirejeno po:* [Matura 2025, jesenski rok, pola 1, str. 19, del B, naloga 6](#vir-matura-2025b).
 :::
 
 :::{solution} kvadratna-funkcija-index-maksimum-parameter
@@ -329,8 +317,6 @@ Dani sta kvadratna funkcija $f(x) = -x^2 + 5x - 2$ in linearna funkcija $g(x) = 
 
 1. Izračunaj presečišči grafov funkcij $f$ in $g$.
 2. Za katere vrednosti $x$ leži graf funkcije $f$ nad grafom funkcije $g$?
-
-*Prirejeno po:* [Matura 2024, spomladanski rok, pola 2, str. 14, del B, naloga 1](#vir-matura-2024).
 :::
 
 :::{solution} kvadratna-funkcija-index-presecisci-premica
@@ -366,8 +352,6 @@ Dana je kvadratna funkcija $f(x) = 2x^2 + 4x$.
 1. Izračunaj ničli funkcije in koordinati temena ter nariši graf funkcije.
 2. Določi število $n$, da bo premica $y = 2x + n$ tangenta na graf funkcije $f$, in izračunaj koordinati
    dotikališča.
-
-*Prirejeno po:* [Matura 2022, jesenski rok, pola 2, str. 14, del B, naloga 1](#vir-matura-2022b).
 :::
 
 :::{solution} kvadratna-funkcija-index-graf-tangenta
@@ -409,8 +393,6 @@ Dana je kvadratna funkcija $f(x) = 2x^2 + 4x$.
 Graf kvadratne funkcije $f(x) = ax^2 + bx + c$ seka ordinatno os v točki $(0, 3)$, ena od ničel funkcije je $-1$,
 diskriminanta funkcije pa je enaka $16$. Zapiši predpise vseh funkcij s temi lastnostmi in za vsako izračunaj obe
 ničli.
-
-*Prirejeno po:* [Matura 2022, spomladanski rok, pola 1, str. 19, del B, naloga 6](#vir-matura-2022).
 :::
 
 :::{solution} kvadratna-funkcija-index-diskriminanta-pogoji
@@ -451,8 +433,6 @@ predor po njegovi sredini? Na sliki je enota na oseh $1\,\mathrm{m}$.
 :width: 60%
 :align: center
 ```
-
-*Prirejeno po:* [Matura 2024, jesenski rok, pola 1, str. 19, del B, naloga 6](#vir-matura-2024b).
 :::
 
 :::{solution} kvadratna-funkcija-index-predor-tovornjak
