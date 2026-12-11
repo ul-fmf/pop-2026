@@ -10,7 +10,11 @@ Jupyter Book 2 (MyST Markdown). Navodila za postavitev so v `NAVODILA.md`.
   obstoječo datoteko, ampak zanj ustvari novo.
 - Dve študentki ne pišeta hkrati v isto datoteko. Na tem temelji naš način dela z vejami (glej razdelek o gitu).
   Edina izjema je seznam virov `viri.md` (glej razdelek o virih).
-- `viri.md`: seznam virov na koncu knjige.
+- `viri.md`: seznam virov na koncu knjige, razdeljen po poglavjih.
+- `naloge/<poglavje>/slike/`: slike nalog tega poglavja (glej razdelek o slikah).
+- `naloge/<poglavje>/arhiv/`: opuščene ali nedokončane naloge poglavja, ki niso v knjigi (glej razdelek o arhivu).
+- `arhiv/`: arhiv urednice v korenu repozitorija, npr. preizkusne naloge in zgledi. Ni v knjigi.
+- `orodja/`: pomožna orodja, npr. skripta za izvoz slik iz GeoGebre.
 - Imena map in datotek so kratka, z malimi črkami, brez šumnikov, besede ločimo z vezajem. So del oznak nalog.
 
 ### Kazalo
@@ -23,6 +27,34 @@ Jupyter Book 2 (MyST Markdown). Navodila za postavitev so v `NAVODILA.md`.
   datotek. Ko je poglavje dokončano, lahko urednica vzorec zamenja s seznamom datotek v želenem vrstnem redu. Imenom
   datotek ne dodajaj številk za urejanje, ker so imena del oznak nalog.
 - Vsaka datoteka sklopa se začne z naslovom (`# Kvadratne enačbe`), ki se prikaže v kazalu.
+
+### Arhiv
+
+Vsaka študentka skrbi za eno poglavje in ima v njem svoj arhiv, mapo `naloge/<poglavje>/arhiv/`, za opuščene ali
+nedokončane naloge tega poglavja. Urednica ima svoj arhiv izven nalog, v mapi `arhiv/` v korenu repozitorija, npr. za
+preizkusne naloge in zglede. Nič iz nobenega arhiva se ne sme pokazati v knjigi.
+
+- Mapo `arhiv` ustvari študentka sama, ko jo potrebuje, neposredno v mapi svojega poglavja (npr.
+  `naloge/enacbe/arhiv/`). Drugih arhivov ne ustvarjaj, npr. v mapi `slike/` ali znotraj drugega arhiva. V arhiv v
+  korenu repozitorija piše le urednica.
+- V arhivu veljajo ista pravila kot v mapi poglavja: vsak sklop je v svoji datoteki `.md`, slike so v podmapi
+  `slike/` arhiva (`naloge/<poglavje>/arhiv/slike/` oz. `arhiv/slike/`). Tako poti do slik delujejo tudi, ko se
+  naloga vrne v knjigo. Dve študentki ne pišeta hkrati v isto datoteko v arhivu.
+- Arhivi se v knjigi ne pokažejo, ker vzorec v kazalu (`naloge/<poglavje>/*.md`) zajame le datoteke neposredno v
+  mapi poglavja, ne pa podmap, mapa `arhiv/` v korenu pa ni v kazalu. Datotek iz arhiva zato ne vpisuj v kazalo in
+  vzorca v `myst.yml` ne spremeni tako, da bi zajel podmape (npr. `**/*.md`). Če urednica vzorec zamenja s seznamom
+  datotek, vanj ne vpiše datotek iz arhiva.
+- Iz knjige se na arhiv ne sklicuj: ni povezav na datoteke v arhivu, ni `{include}` iz arhiva, ni slik iz arhiva in ni
+  sklicev na oznake nalog v arhivu.
+- Oznake nalog v arhivu ostanejo zasedene, ker se naloga lahko vrne v knjigo. Nova naloga zato ne sme dobiti oznake,
+  ki je že v arhivu. `git grep` jih najde.
+- Nalogo v arhiv premakneš tako, da jo prestaviš v datoteko v `arhiv/` (cel sklop z `git mv`), njene slike pa v
+  `arhiv/slike/`. Oznake ne spreminjaš. Preden nalogo arhiviraš, z `git grep` preveri, da se nanjo ne sklicuje nobena
+  druga naloga v knjigi.
+- Naloga se iz arhiva vrne na enak način v obratni smeri, skupaj s slikami.
+- Po gradnji preveri, da v izpisu ni vrstice `Built …/arhiv/…`. Gradnja starih datotek iz `_build/` ne pobriše. Če je
+  bila naloga prej v knjigi, je lahko lokalno še vidna. Takrat poženi `uv run jupyter-book clean --all --yes` in knjigo
+  zgradi znova. Na GitHubu se knjiga vedno zgradi iz čiste kopije.
 
 ## Oznake nalog
 
@@ -108,27 +140,120 @@ njene privolitve.
 - Med številom in enoto je tanek presledek, enota je pokončna: `5\,\mathrm{cm}`, `2{,}5\,\mathrm{kg}`. Stopinje:
   `30^\circ`.
 
+## Slike
+
+Slike rišemo v GeoGebri in jih v knjigo vstavimo kot datoteke SVG. Zgled sta nalogi v `arhiv/tocke.md` s slikami v
+`arhiv/slike/`. Sta v arhivu urednice, zato nista v knjigi.
+
+### Format in ime
+
+- Slika je datoteka `.svg`, zraven pa shranimo še izvorno datoteko `.ggb` z enakim imenom, da lahko sliko kasneje
+  popravi kdor koli. Ne uporabljamo slik PNG ali JPG, TikZa ali v stran vdelane GeoGebre.
+- Sliki sta v mapi `slike/` poglavja, ime je `<sklop>-<opis>`, kjer je `<opis>` enak kot v oznaki naloge. Za nalogo
+  `koordinatni-sistem-tocke-branje` sta to `naloge/koordinatni-sistem/slike/tocke-branje.svg` in
+  `tocke-branje.ggb`. Slika v rešitvi ima na koncu imena `-resitev`, npr. `tocke-branje-resitev.svg`. Če ima naloga
+  več slik, ime dopolni z besedo, ki jih loči.
+- Slik ne skeniramo in ne kopiramo iz virov, ampak jih narišemo sami. Za prirejeno nalogo velja vrstica
+  *Prirejeno po:* kot za besedilo.
+
+### Videz
+
+Vse slike naj bodo videti enako:
+
+- enota je na osi $x$ in osi $y$ enako dolga (razmerje osi 1 : 1),
+- mreža brez pomožnih črt in oznake na oseh so na vsako enoto, osi sta označeni z `x` in `y`,
+- okno je privzeto od $-5{,}5$ do $5{,}5$ na obeh oseh, slika je široka 480 pikslov,
+- točke so črne, velikosti 4, z vidnim imenom (brez koordinat, sicer izdajo rešitev),
+- črte, grafi in liki so modri (RGB 0, 80, 160), debeline 5, brez oznak, liki imajo 15-odstotno polnilo.
+
+### Izdelava
+
+Claude slike izdela s skripto `orodja/geogebra-izvoz.mjs`. Skripta odpre spletno GeoGebro v Chromu brez okna, izvede
+ukaze GeoGebre, uporabi zgornji videz ter shrani `.svg` in `.ggb`. Potrebuje internet, Google Chrome in Node.js. Pred
+prvo uporabo poženi `npm install` v mapi `orodja/`. Primer:
+
+```
+node orodja/geogebra-izvoz.mjs naloge/koordinatni-sistem/slike/tocke-trikotnik-ploscina \
+  "A = (-3, -1)" "B = (3, -1)" "C = (1, 3)" "t = Polygon(A, B, C)"
+```
+
+Prvi argument je pot brez končnice, sledijo ukazi GeoGebre (npr. `f(x) = 2x - 1`, `Segment(A, B)`). Okno spremeniš z
+možnostjo `--okno=-2,8,-3,7`. Če razpona na oseh nista enaka, skripta temu prilagodi višino slike.
+
+Ročno v GeoGebri (geogebra.org/classic ali namizna različica): sliko nariši in v nastavitvah risalne površine nastavi
+zgornji videz. Nato jo shrani kot `.ggb` in izvozi kot `.svg` v mapo `slike/`.
+
+Po izdelavi si sliko oglej. Če se ime točke prekriva s črto ali številko na osi, odpri `.ggb` v GeoGebri, ime
+premakni z miško ter znova izvozi `.svg` in `.ggb`. Sliko vedno popraviš tako, da spremeniš `.ggb` in znova izvoziš
+obe datoteki. Datoteke `.svg` nikoli ne urejaš ročno.
+
+### Vstavljanje
+
+Sliko vstavimo z direktivo `image`, ne `figure`, ker `figure` doda napis »Slika N«. Znotraj direktive `exercise` ali
+`solution` jo pišemo z ```` ``` ```` namesto z `:::`, za besedilom naloge in pred vrstico z virom:
+
+````
+:::{exercise}
+:label: koordinatni-sistem-tocke-branje
+
+V koordinatnem sistemu so narisane točke $A$, $B$, $C$, $D$ in $E$. Zapiši njihove koordinate.
+
+```{image} slike/tocke-branje.svg
+:alt: Koordinatni sistem z mrežo, na katerem je narisanih pet točk, označenih s črkami A, B, C, D in E.
+:width: 60%
+:align: center
+```
+:::
+````
+
+- Pot do slike je relativna glede na datoteko sklopa: `slike/<ime>.svg`.
+- `:alt:` je obvezen. Za bralnike zaslona opiše, kaj je na sliki, a ne izda rešitve (npr. ne navaja koordinat, ki
+  jih mora dijak razbrati).
+- Pri vseh slikah uporabimo `:width: 60%` in `:align: center`, razen če slika zahteva drugačno velikost.
+- Slike SVG imajo v temnem načinu belo ozadje (`oblika/slog.css`), zato ga v GeoGebri ni treba nastavljati.
+- Po dodajanju slike zgradi knjigo in preveri, da se slika prikaže. V `git add` naštej tudi datoteki `.svg` in `.ggb`.
+
 ## Viri in avtorske pravice
 
 ### Seznam virov
 
-Vsi viri so na eni strani na koncu knjige, v datoteki `viri.md`. Vsak vir ima svojo oznako, ki stoji v vrstici pred
-njim:
+Vsak vir, ki ga uporabiš (učbenik, zbirka, maturitetna pola, spletna stran …), mora biti zapisan v `viri.md`, ne
+glede na to, ali je naloga prirejena po njem ali iz njega prevzeta. Vir dodaš v istem commitu kot nalogo, ki ga
+uporablja.
+
+Vsi viri so na eni strani na koncu knjige, v datoteki `viri.md`, razdeljeni po poglavjih. Vsako poglavje ima svoj
+podnaslov z enakim imenom kot v kazalu. Vsak vir ima svojo oznako, ki stoji v vrstici pred njim:
 
 ```
 # Viri
 
+## Koordinatni sistem
+
 (vir-pavlic-2010)=
 Pavlič, G. idr.: *Naslov učbenika*. Založba, Ljubljana, 2010.
+
+(vir-matura-2019)=
+Državni izpitni center: *Matematika, splošna matura, spomladanski rok*. Ljubljana, 2019.
+
+## Linearna funkcija
+
+Glej [Pavlič 2010](#vir-pavlic-2010).
 ```
 
+- Vir zapišeš pod poglavje, v katerem je naloga. Če podnaslova poglavja še ni, ga dodaš. Poglavja so v enakem vrstnem
+  redu kot v kazalu (`myst.yml`).
+- Vir, ki ga uporabljajo naloge iz več poglavij, je zapisan z oznako le enkrat, pod poglavjem, kjer je bil prvič
+  uporabljen. Oznaka velja za vso knjigo, zato bi bil podvojen vir napaka. Pod vsakim drugim poglavjem, kjer ga
+  uporabljaš, dodaš le vrstico `Glej [Pavlič 2010](#vir-pavlic-2010).`
 - Oznaka vira ima obliko `vir-<priimek prvega avtorja>-<leto>`, z malimi črkami in brez šumnikov. Če ima isti avtor
   več virov iz istega leta, dodamo črko: `vir-pavlic-2010b`. Za vir brez avtorja namesto priimka uporabimo kratko
   ime izdajatelja ali vira, npr. `vir-matura-2019`.
-- Viri so urejeni po abecedi priimkov. Med dvema viroma je prazna vrstica.
-- V `viri.md` vir samo dodaš. Virov, ki jih je dodala druga študentka, ne spreminjaj in ne briši. To je edina
-  datoteka, v katero pišejo vse. Če pri združevanju pride do spora, obdrži oba vira.
-- Preden dodaš vir, preveri, da ga v `viri.md` še ni. Če je, uporabi obstoječo oznako.
+- Znotraj poglavja so viri urejeni po abecedi priimkov (oz. imen izdajateljev). Vrstice »Glej« so na koncu poglavja.
+  Med dvema viroma je prazna vrstica.
+- V `viri.md` vir samo dodaš. Virov, ki jih je dodala druga študentka, ne spreminjaj, ne premikaj in ne briši. To je
+  edina datoteka, v katero pišejo vse. Če pri združevanju pride do spora, obdrži oba vira.
+- Preden dodaš vir, preveri, da ga v `viri.md` še ni (npr. `git grep -n "Pavlič" viri.md`). Če je, uporabi obstoječo
+  oznako in pod svojim poglavjem po potrebi dodaj vrstico »Glej«.
 
 ### Navajanje pri nalogi
 
@@ -206,6 +331,6 @@ naloge sta pri nalogi, ne v seznamu virov:
 - Ko študentka pregleduje zahtevo sošolke, ji pomagaj preveriti:
   - ali oznake in zapis sledijo pravilom iz teh navodil,
   - ali so naloge in rešitve matematično pravilne,
-  - ali je pri prirejenih nalogah naveden vir in ali je vir v `viri.md`,
+  - ali je pri prirejenih nalogah naveden vir in ali je vir v `viri.md` pod pravim poglavjem,
   - ali se knjiga zgradi brez opozoril.
 - Komentarje na GitHubu napiše študentka sama. Ti ji predlagaj, kaj naj napiše.
