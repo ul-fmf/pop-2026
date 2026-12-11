@@ -60,6 +60,12 @@ Vrednosti izračunamo in zapišemo v preglednico:
 Točke $(x, f(x))$ vrišemo v koordinatni sistem in jih povežemo s premico. Graf seka os $y$ v točki $(0, -4)$ in os $x$
 v točki $(2, 0)$. Smerni koeficient je $2$, zato funkcija narašča: ko se $x$ poveča za $1$, se vrednost funkcije
 poveča za $2$.
+
+```{image} slike/index-graf-tabela-resitev.svg
+:alt: Koordinatni sistem z mrežo, v katerem je narisan graf linearne funkcije f in na njem dve točki, označeni z A in B.
+:width: 60%
+:align: center
+```
 :::
 
 :::{exercise}
@@ -83,17 +89,17 @@ $k < 0$ pada, pri $k = 0$ pa je konstantna.
 Funkciji $f$ in $i$ padata, funkcija $g$ je konstantna, funkcija $h$ pa narašča.
 :::
 
-::::{exercise}
+:::{exercise}
 :label: linearna-funkcija-index-graf-narascajoca
 
 Na sliki je graf linearne funkcije $f$. Z grafa preberi ničlo in začetno vrednost ter zapiši predpis funkcije $f$.
 
-:::{image} slike/graf-narascajoca.svg
-:alt: Graf linearne funkcije f.
-:width: 320px
+```{image} slike/index-graf-narascajoca.svg
+:alt: Koordinatni sistem z mrežo, v katerem je narisan graf linearne funkcije f in na njem dve točki, označeni z A in B.
+:width: 60%
 :align: center
+```
 :::
-::::
 
 :::{solution} linearna-funkcija-index-graf-narascajoca
 :class: dropdown
@@ -111,17 +117,17 @@ Za preizkus: $f(-2) = \frac{3}{2} \cdot (-2) + 3 = 0$.
 Predpis funkcije je $f(x) = \frac{3}{2}x + 3$.
 :::
 
-::::{exercise}
+:::{exercise}
 :label: linearna-funkcija-index-graf-padajoca
 
 Na sliki je graf linearne funkcije $g$. Zapiši predpis funkcije $g$ in izračunaj $g(5)$.
 
-:::{image} slike/graf-padajoca.svg
-:alt: Graf linearne funkcije g.
-:width: 320px
+```{image} slike/index-graf-padajoca.svg
+:alt: Koordinatni sistem z mrežo, v katerem je narisan graf linearne funkcije g in na njem dve točki, označeni z A in B.
+:width: 60%
 :align: center
+```
 :::
-::::
 
 :::{solution} linearna-funkcija-index-graf-padajoca
 :class: dropdown
@@ -158,7 +164,38 @@ $$
 
 Dobimo $\frac{3}{2}x = 3$, torej $x = 2$. Vrednost $y$ izračunamo iz $f(2) = \frac{1}{2} \cdot 2 + 1 = 2$.
 
+```{image} slike/index-dve-funkciji-resitev.svg
+:alt: Koordinatni sistem z mrežo, v katerem sta narisana grafa dveh linearnih funkcij, ki se sekata v točki, označeni s P.
+:width: 60%
+:align: center
+```
+
 Grafa se sekata v točki $(2, 2)$.
+:::
+
+:::{exercise}
+:label: linearna-funkcija-index-definicija-prepoznava
+
+Katere od naslednjih funkcij so linearne? Pri linearnih funkcijah zapiši smerni koeficient in začetno vrednost.
+
+$$
+f(x) = 3 - 2x, \qquad g(x) = x^2 + 1, \qquad h(x) = \frac{x}{4}, \qquad i(x) = \frac{2}{x} + 1, \qquad j(x) = 2(x - 1) + 3
+$$
+:::
+
+:::{solution} linearna-funkcija-index-definicija-prepoznava
+:class: dropdown
+
+Linearna funkcija je funkcija oblike $f(x) = kx + n$, kjer sta $k$ in $n$ realni števili. Vsako funkcijo poskusimo
+zapisati v tej obliki.
+
+- Funkcija $f(x) = -2x + 3$ je linearna, $k = -2$ in $n = 3$.
+- Funkcija $g$ vsebuje $x^2$, zato ni linearna.
+- Funkcija $h(x) = \frac{1}{4}x$ je linearna, $k = \frac{1}{4}$ in $n = 0$.
+- Pri funkciji $i$ je spremenljivka v imenovalcu, zato je ne moremo zapisati v obliki $kx + n$ in ni linearna.
+- Funkcijo $j$ poenostavimo: $j(x) = 2x - 2 + 3 = 2x + 1$. Je linearna, $k = 2$ in $n = 1$.
+
+Linearne so funkcije $f$, $h$ in $j$.
 :::
 
 ## Enačba premice
@@ -329,26 +366,6 @@ Premici sta vzporedni pri $m = 2$ in pravokotni pri $m = -\frac{4}{3}$.
 :::
 
 :::{exercise}
-:label: linearna-funkcija-index-tri-premice
-
-Dane so premice $p$: $y = 2x - 3$, $q$: $6x - 3y = 9$ in $r$: $x + 2y = 4$. Določi medsebojno lego vsakega para
-premic.
-:::
-
-:::{solution} linearna-funkcija-index-tri-premice
-:class: dropdown
-
-Vse enačbe zapišemo v eksplicitni obliki. Enačba premice $q$ je $-3y = -6x + 9$, torej $y = 2x - 3$. Enačba premice $r$
-je $2y = -x + 4$, torej $y = -\frac{1}{2}x + 2$. Smerni koeficienti so $k_p = 2$, $k_q = 2$ in $k_r = -\frac{1}{2}$.
-
-- Premici $p$ in $q$ imata enak smerni koeficient in enak začetni člen, zato sovpadata.
-- Za premici $p$ in $r$ velja $k_p \cdot k_r = 2 \cdot \left(-\frac{1}{2}\right) = -1$, zato sta pravokotni.
-- Ker $q$ sovpada s $p$, sta tudi premici $q$ in $r$ pravokotni.
-
-Premici $p$ in $q$ sovpadata, premica $r$ pa je pravokotna na obe.
-:::
-
-:::{exercise}
 :label: linearna-funkcija-index-sovpadanje-parameter
 
 Za katero vrednost parametra $a$ sta premici $ax + 2y = 6$ in $3x + y = 3$ vzporedni? Ali v tem primeru sovpadata?
@@ -395,25 +412,91 @@ Velja $k_{AB} = k_{DC}$ in $k_{BC} = k_{AD}$, zato je $AB \parallel DC$ in $BC \
 torej dva para vzporednih stranic in je paralelogram.
 :::
 
-:::{exercise}
-:label: linearna-funkcija-index-pravokotni-trikotnik
+## Linearne enačbe in neenačbe
 
-Pokaži, da je trikotnik $ABC$ z oglišči $A(1, 2)$, $B(5, 4)$ in $C(0, 4)$ pravokoten. Pri katerem oglišču je pravi kot?
+:::{exercise}
+:label: linearna-funkcija-index-enacba-ulomki
+
+Reši enačbo $\frac{2x - 1}{3} - \frac{x + 2}{2} = 1$.
 :::
 
-:::{solution} linearna-funkcija-index-pravokotni-trikotnik
+:::{solution} linearna-funkcija-index-enacba-ulomki
 :class: dropdown
 
-Izračunamo smerne koeficiente stranic:
+Enačbo pomnožimo z najmanjšim skupnim večkratnikom imenovalcev, to je $6$:
 
 $$
-k_{AB} = \frac{4 - 2}{5 - 1} = \frac{1}{2}, \qquad k_{AC} = \frac{4 - 2}{0 - 1} = -2, \qquad k_{BC} = \frac{4 - 4}{0 - 5} = 0
+2(2x - 1) - 3(x + 2) = 6
 $$
 
-Produkt smernih koeficientov stranic $AB$ in $AC$ je $\frac{1}{2} \cdot (-2) = -1$, zato sta ti stranici pravokotni.
-Produkta, ki bi vsebovala $k_{BC}$, nista enaka $-1$.
+Oklepaje odpravimo: $4x - 2 - 3x - 6 = 6$, torej $x - 8 = 6$. Dobimo $x = 14$.
 
-Trikotnik je pravokoten, pravi kot je pri oglišču $A$.
+Za preizkus vstavimo v prvotno enačbo: $\frac{27}{3} - \frac{16}{2} = 9 - 8 = 1$.
+
+Rešitev enačbe je $x = 14$.
+:::
+
+:::{exercise}
+:label: linearna-funkcija-index-enacba-identicna-brez-resitve
+
+Reši enačbi v množici $\mathbb{R}$. Pri vsaki ugotovi, ali je identična ali nima rešitve.
+
+- a) $2(x + 3) - 5 = 2x + 1$
+- b) $3(x - 1) + 2 = 3x - 4$
+:::
+
+:::{solution} linearna-funkcija-index-enacba-identicna-brez-resitve
+:class: dropdown
+
+- a) Levo stran poenostavimo: $2x + 6 - 5 = 2x + 1$. Dobimo $2x + 1 = 2x + 1$, kar velja za vsak $x$. Enačba je
+  identična, rešitev je vsako realno število.
+- b) Levo stran poenostavimo: $3x - 3 + 2 = 3x - 1$. Dobimo $3x - 1 = 3x - 4$. Ko odštejemo $3x$, dobimo
+  $-1 = -4$, kar ne velja za noben $x$. Enačba nima rešitve.
+
+Enačba a) je identična, enačba b) nima rešitve.
+:::
+
+:::{exercise}
+:label: linearna-funkcija-index-neenacba-osnovna
+
+Reši neenačbo $5 - 2x \ge 11$ in rešitev zapiši z intervalom.
+:::
+
+:::{solution} linearna-funkcija-index-neenacba-osnovna
+:class: dropdown
+
+Od obeh strani odštejemo $5$:
+
+$$
+-2x \ge 6
+$$
+
+Obe strani delimo z $-2$. Pri deljenju z negativnim številom se znak neenakosti obrne, zato dobimo $x \le -3$.
+
+Za preizkus vstavimo $x = -4$: $5 + 8 = 13 \ge 11$ velja, pri $x = 0$ pa je $5 \ge 11$ napačno.
+
+Rešitev neenačbe je interval $(-\infty, -3]$.
+:::
+
+:::{exercise}
+:label: linearna-funkcija-index-neenacba-dvorana
+
+Najem dvorane stane $80$ € in še $12$ € za vsako uro. Največ koliko ur lahko najamemo dvorano, če imamo na voljo
+$200$ €?
+:::
+
+:::{solution} linearna-funkcija-index-neenacba-dvorana
+:class: dropdown
+
+Število ur označimo s $t$. Skupni strošek je $80 + 12t$ evrov in ne sme presegati $200$ evrov:
+
+$$
+80 + 12t \le 200
+$$
+
+Odštejemo $80$: $12t \le 120$, torej $t \le 10$.
+
+Dvorano lahko najamemo največ $10$ ur.
 :::
 
 ## Sistem linearnih enačb
@@ -437,38 +520,6 @@ Dobimo $7x - 2 = 12$, torej $x = 2$. Iz prve enačbe izračunamo $y = 2 \cdot 2 
 enačbo: $3 \cdot 2 + 2 \cdot 3 = 12$.
 
 Presečišče je točka $(2, 3)$.
-:::
-
-:::{exercise}
-:label: linearna-funkcija-index-sistem-eliminacija
-
-Z metodo nasprotnih koeficientov reši sistem enačb
-
-$$
-\begin{aligned}
-2x + 3y &= 1 \\
-3x - 2y &= 8
-\end{aligned}
-$$
-:::
-
-:::{solution} linearna-funkcija-index-sistem-eliminacija
-:class: dropdown
-
-Spremenljivko $y$ bomo odpravili. Prvo enačbo pomnožimo z $2$, drugo pa s $3$:
-
-$$
-\begin{aligned}
-4x + 6y &= 2 \\
-9x - 6y &= 24
-\end{aligned}
-$$
-
-Enačbi seštejemo: $13x = 26$, torej $x = 2$. Vrednost vstavimo v prvo enačbo: $4 + 3y = 1$, torej $y = -1$.
-
-Za preizkus vstavimo v drugo enačbo: $3 \cdot 2 - 2 \cdot (-1) = 8$.
-
-Rešitev sistema je $x = 2$, $y = -1$.
 :::
 
 :::{exercise}
@@ -562,31 +613,6 @@ Sveča dogori po $16$ urah.
 :::
 
 :::{exercise}
-:label: linearna-funkcija-index-taksi
-
-Taksi zaračuna začetno ceno $3$ € in $1{,}20$ € za vsak prevožen kilometer. Drugo podjetje zaračuna $1{,}50$ € za
-kilometer, začetne cene pa nima. Pri kolikšni razdalji sta ceni enaki? Katero podjetje je ceneje pri daljših poteh?
-:::
-
-:::{solution} linearna-funkcija-index-taksi
-:class: dropdown
-
-Cena prvega podjetja za $x$ prevoženih kilometrov je $c_1(x) = 3 + 1{,}2x$, cena drugega pa $c_2(x) = 1{,}5x$. Ceni sta
-enaki, ko je $c_1(x) = c_2(x)$:
-
-$$
-3 + 1{,}2x = 1{,}5x
-$$
-
-Dobimo $0{,}3x = 3$, torej $x = 10$.
-
-Pri daljših poteh je ceneje prvo podjetje, ker ima manjši smerni koeficient: pri $20\,\mathrm{km}$ je na primer
-$c_1(20) = 27$ € in $c_2(20) = 30$ €.
-
-Ceni sta enaki pri $10\,\mathrm{km}$, pri daljših poteh pa je ceneje prvo podjetje.
-:::
-
-:::{exercise}
 :label: linearna-funkcija-index-rastlina
 
 Rastlina je bila po $2$ tednih visoka $14\,\mathrm{cm}$, po $5$ tednih pa $26\,\mathrm{cm}$. Predpostavi, da raste
@@ -610,3 +636,28 @@ Po $10$ tednih je $h(10) = 4 \cdot 10 + 6 = 46$. Ob začetku opazovanja ($t = 0$
 Višina rastline je $h(t) = 4t + 6$ (v centimetrih). Po $10$ tednih je rastlina visoka $46\,\mathrm{cm}$, ob začetku
 opazovanja pa je bila visoka $6\,\mathrm{cm}$.
 :::
+
+:::{exercise}
+:label: linearna-funkcija-index-model-vrednotenje-voda
+
+Temperaturo vode, ki jo segrevamo v loncu, v prvih minutah opisuje model $T(t) = 20 + 8t$, kjer je $T$ temperatura
+v stopinjah Celzija in $t$ čas v minutah od vklopa.
+
+- a) Kolikšna je temperatura vode po $5$ minutah?
+- b) Po koliko minutah je voda segreta na $84^\circ\mathrm{C}$?
+- c) Kaj po modelu pričakujemo po $15$ minutah? Ali je to smiselno?
+:::
+
+:::{solution} linearna-funkcija-index-model-vrednotenje-voda
+:class: dropdown
+
+- a) $T(5) = 20 + 8 \cdot 5 = 60$.
+- b) Rešimo enačbo $20 + 8t = 84$. Dobimo $8t = 64$, torej $t = 8$.
+- c) $T(15) = 20 + 8 \cdot 15 = 140$. Voda pri običajnem zračnem tlaku zavre pri $100^\circ\mathrm{C}$ in se ne
+  segreje čez to temperaturo, zato napoved $140^\circ\mathrm{C}$ ni smiselna. Model velja le, dokler je
+  $T \le 100$, to je pri $20 + 8t \le 100$, torej za $0 \le t \le 10$.
+
+Po $5$ minutah je voda segreta na $60^\circ\mathrm{C}$, na $84^\circ\mathrm{C}$ pa po $8$ minutah. Napoved za $15$
+minut ni smiselna, ker model velja le prvih $10$ minut.
+:::
+
