@@ -1,0 +1,9 @@
+{
+  "name": "pop-2026-orodja",
+  "private": true,
+  "type": "module",
+  "description": "Pomožna orodja za zbirko nalog (izvoz slik iz GeoGebre).",
+  "dependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}

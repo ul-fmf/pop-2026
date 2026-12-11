@@ -33,3 +33,9 @@ aside.myst-exercise .myst-exercise-title > a::before {
   font-size: 0.875rem;
   align-self: center;
 }
+
+/* Slike SVG (npr. izvoz iz GeoGebre) imajo prozorno ozadje, zato bi bile v temnem načinu
+   skoraj nevidne. Damo jim belo ozadje. */
+img[src$=".svg"] {
+  background-color: white;
+}
