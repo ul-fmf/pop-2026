@@ -153,8 +153,8 @@ Slike rišemo v GeoGebri in jih v knjigo vstavimo kot datoteke SVG. Zgled sta na
   `koordinatni-sistem-tocke-branje` sta to `naloge/koordinatni-sistem/slike/tocke-branje.svg` in
   `tocke-branje.ggb`. Slika v rešitvi ima na koncu imena `-resitev`, npr. `tocke-branje-resitev.svg`. Če ima naloga
   več slik, ime dopolni z besedo, ki jih loči.
-- Slik ne skeniramo in ne kopiramo iz virov, ampak jih narišemo sami. Za prirejeno nalogo velja vrstica
-  *Prirejeno po:* kot za besedilo.
+- Slik ne skeniramo in ne kopiramo iz virov, ampak jih narišemo sami. Vir prirejene slike zapišemo v `viri.md`
+  kot za besedilo.
 
 ### Videz
 
@@ -190,7 +190,7 @@ obe datoteki. Datoteke `.svg` nikoli ne urejaš ročno.
 ### Vstavljanje
 
 Sliko vstavimo z direktivo `image`, ne `figure`, ker `figure` doda napis »Slika N«. Znotraj direktive `exercise` ali
-`solution` jo pišemo z ```` ``` ```` namesto z `:::`, za besedilom naloge in pred vrstico z virom:
+`solution` jo pišemo z ```` ``` ```` namesto z `:::`, za besedilom naloge:
 
 ````
 :::{exercise}
@@ -255,16 +255,11 @@ Glej [Pavlič 2010](#vir-pavlic-2010).
 - Preden dodaš vir, preveri, da ga v `viri.md` še ni (npr. `git grep -n "Pavlič" viri.md`). Če je, uporabi obstoječo
   oznako in pod svojim poglavjem po potrebi dodaj vrstico »Glej«.
 
-### Navajanje pri nalogi
+### Naloge
 
-Pod vsako nalogo, ki ni lastna, je v okviru direktive `exercise` zadnja vrstica s povezavo na vir. Stran in številka
-naloge sta pri nalogi, ne v seznamu virov:
+Viri so zapisani le v `viri.md`. Pod nalogo ni vrstice z virom (»Prirejeno po:«, »Vir:«) in naloga se na vir ne
+sklicuje, ne glede na to, ali je lastna, prirejena ali prevzeta.
 
-```
-*Prirejeno po:* [Pavlič 2010, str. 12, naloga 3](#vir-pavlic-2010).
-```
-
-- Lastne naloge so brez vrstice z virom.
 - Naloge, ki jih predlagaš ali napišeš ti, ne označujemo posebej. Veljajo za lastne naloge študentke, zato mora
   študentka vsako tako nalogo in njeno rešitev prebrati in preveriti, preden jo shrani. Na to jo opozori. Ne predlagaj
   nalog, ki se jih spomniš iz znanih zbirk ali matur: take naloge niso lastne in zahtevajo vir.
@@ -273,8 +268,8 @@ naloge sta pri nalogi, ne v seznamu virov:
 ### Avtorske pravice
 
 - Nalog iz učbenikov, zbirk in maturitetnih izpitov ne prepisujemo dobesedno. Prevzamemo idejo, spremenimo podatke
-  in besedilo ter navedemo »Prirejeno po:«. »Vir:« uporabimo le za nalogo, ki jo smemo prevzeti v celoti, ker imamo
-  dovoljenje ali ker jo vir izrecno dovoli uporabljati.
+  in besedilo ter vir zapišemo v `viri.md`. Nalogo v celoti prevzamemo le, če imamo dovoljenje ali jo vir izrecno
+  dovoli uporabljati.
 - Če študentka nalogo prinese iz vira, jo vprašaj za podatke o viru. Če jih ne pozna, naj jih poišče, preden naloga
   pride v zbirko.
 - Nikoli si ne izmišljuj vira in nikoli ne trdi, da je naloga iz vira, ki ga nisi videl.
@@ -331,6 +326,6 @@ naloge sta pri nalogi, ne v seznamu virov:
 - Ko študentka pregleduje zahtevo sošolke, ji pomagaj preveriti:
   - ali oznake in zapis sledijo pravilom iz teh navodil,
   - ali so naloge in rešitve matematično pravilne,
-  - ali je pri prirejenih nalogah naveden vir in ali je vir v `viri.md` pod pravim poglavjem,
+  - ali so viri prirejenih nalog zapisani v `viri.md` pod pravim poglavjem in ali pod nalogami ni vrstic z virom,
   - ali se knjiga zgradi brez opozoril.
 - Komentarje na GitHubu napiše študentka sama. Ti ji predlagaj, kaj naj napiše.
