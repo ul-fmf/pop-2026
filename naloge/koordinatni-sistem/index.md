@@ -171,3 +171,46 @@ V pravokotnem koordinatnem sistemu nariši množico vseh točk $T(x, y)$, za kat
    :align: center
    :::
 ::::
+
+:::{exercise}
+:label: koordinatni-sistem-index-razdalja
+
+Izračunaj razdaljo med točkama:
+
+1. $A(-2, 3)$ in $B(5, 3)$,
+2. $C(1, -4)$ in $D(1, 2)$,
+3. $E(1, 2)$ in $F(4, 6)$,
+4. $G(1, 2)$ in $H(4, 8)$.
+:::
+
+::::{solution} koordinatni-sistem-index-razdalja
+:class: dropdown
+
+1. Točki imata enako drugo koordinato, zato je razdalja enaka razliki prvih koordinat: $d(A, B) = 5 - (-2) = 7$.
+
+2. Točki imata enako prvo koordinato, zato je razdalja enaka razliki drugih koordinat: $d(C, D) = 2 - (-4) = 6$.
+
+3. Daljica $EF$ je hipotenuza pravokotnega trikotnika s katetama $4 - 1 = 3$ in $6 - 2 = 4$. Po Pitagorovem izreku je
+
+   $$
+   d(E, F) = \sqrt{3^2 + 4^2} = \sqrt{25} = 5
+   $$
+
+   :::{image} slike/razdalja-pitagora.svg
+   :alt: Točki E(1, 2) in F(4, 6) z daljico d med njima. Daljica je hipotenuza pravokotnega trikotnika z vodoravno kateto 3 in navpično kateto 4.
+   :width: 270px
+   :align: center
+   :::
+
+   Enako za poljubni točki $T_1(x_1, y_1)$ in $T_2(x_2, y_2)$ dobimo formulo
+
+   $$
+   d(T_1, T_2) = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
+   $$
+
+4. Uporabimo formulo in koren delno korenimo:
+
+   $$
+   d(G, H) = \sqrt{(4 - 1)^2 + (8 - 2)^2} = \sqrt{9 + 36} = \sqrt{45} = \sqrt{9 \cdot 5} = 3\sqrt{5}
+   $$
+::::
