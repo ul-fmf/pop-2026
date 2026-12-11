@@ -214,3 +214,60 @@ Izračunaj razdaljo med točkama:
    d(G, H) = \sqrt{(4 - 1)^2 + (8 - 2)^2} = \sqrt{9 + 36} = \sqrt{45} = \sqrt{9 \cdot 5} = 3\sqrt{5}
    $$
 ::::
+
+:::{exercise}
+:label: koordinatni-sistem-index-razdalja-uporaba
+
+1. Izračunaj razdaljo med točkama $K(-1, -2)$ in $L(3, 4)$.
+2. Katera od točk $A(5, 1)$, $B(-3, 4)$ in $C(2, -5)$ je najbližje izhodišču?
+3. Na zemljevidu je vpeljan pravokotni koordinatni sistem, v katerem ena enota pomeni $100\,\mathrm{m}$. Hiša stoji v
+   točki $H(-3, 2)$, šola pa v točki $S(5, 8)$. Kolikšna je zračna razdalja med hišo in šolo?
+4. Določi število $a$, da bo razdalja med točkama $M(a, 3)$ in $N(2, -1)$ enaka $5$.
+5. Na osi $x$ poišči točko, ki je enako oddaljena od točk $A(2, 5)$ in $B(6, 1)$.
+:::
+
+:::{solution} koordinatni-sistem-index-razdalja-uporaba
+:class: dropdown
+
+1. Uporabimo formulo in koren delno korenimo:
+
+   $$
+   d(K, L) = \sqrt{(3 - (-1))^2 + (4 - (-2))^2} = \sqrt{16 + 36} = \sqrt{52} = \sqrt{4 \cdot 13} = 2\sqrt{13}
+   $$
+
+2. Izračunamo razdalje od izhodišča $O(0, 0)$:
+
+   $$
+   \begin{aligned}
+   d(O, A) &= \sqrt{5^2 + 1^2} = \sqrt{26} \\
+   d(O, B) &= \sqrt{(-3)^2 + 4^2} = \sqrt{25} = 5 \\
+   d(O, C) &= \sqrt{2^2 + (-5)^2} = \sqrt{29}
+   \end{aligned}
+   $$
+
+   Ker je $25 < 26 < 29$, je izhodišču najbližje točka $B$.
+
+3. Razdalja na zemljevidu je
+
+   $$
+   d(H, S) = \sqrt{(5 - (-3))^2 + (8 - 2)^2} = \sqrt{64 + 36} = \sqrt{100} = 10
+   $$
+
+   Deset enot pomeni $10 \cdot 100\,\mathrm{m} = 1000\,\mathrm{m}$. Zračna razdalja med hišo in šolo je $1\,\mathrm{km}$.
+
+4. Razdaljo zapišemo s formulo in enačbo kvadriramo:
+
+   $$
+   (2 - a)^2 + (-1 - 3)^2 = 25
+   $$
+
+   Dobimo $(2 - a)^2 = 9$, torej je $2 - a = 3$ ali $2 - a = -3$. Rešitvi sta $a = -1$ in $a = 5$.
+
+5. Iskana točka leži na osi $x$, zato ima obliko $T(t, 0)$. Enačbo $d(T, A) = d(T, B)$ kvadriramo:
+
+   $$
+   (t - 2)^2 + 5^2 = (t - 6)^2 + 1^2
+   $$
+
+   Člena $t^2$ se odštejeta in dobimo $-4t + 29 = -12t + 37$, torej $t = 1$. Iskana točka je $T(1, 0)$.
+:::
