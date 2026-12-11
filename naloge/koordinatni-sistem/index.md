@@ -73,3 +73,51 @@ V pravokotnem koordinatnem sistemu nariši množico vseh točk $T(x, y)$, za kat
    :align: center
    :::
 ::::
+
+:::{exercise}
+:label: koordinatni-sistem-index-vezniki
+
+V pravokotnem koordinatnem sistemu nariši množico vseh točk $T(x, y)$, za katere velja:
+
+1. $(1 \le x < 3) \land (-1 < y \le 2)$,
+2. $(x = -1) \lor (y > 2)$,
+3. $(x < -2) \land (x > 1)$,
+4. $x \cdot y < 0$.
+:::
+
+::::{solution} koordinatni-sistem-index-vezniki
+:class: dropdown
+
+1. Množica je presek dveh pasov, torej pravokotnik. Stranici na premicah $x = 1$ in $y = 2$ spadata v množico, stranici
+   na premicah $x = 3$ in $y = -1$ pa ne. Puščici kažeta, da oglišči $(1, -1)$ in $(3, 2)$ ne spadata v množico.
+
+   :::{image} slike/vezniki-pravokotnik.svg
+   :alt: Pravokotnik z oglišči (1, -1), (3, -1), (3, 2) in (1, 2). Stranici na premicah x = 1 in y = 2 sta polni, stranici na premicah x = 3 in y = -1 sta črtkani. Puščici na polnih stranicah kažeta proti ogliščema (1, -1) in (3, 2).
+   :width: 250px
+   :align: center
+   :::
+
+2. Množica je unija premice $x = -1$ in polravnine nad premico $y = 2$. Premica $y = 2$ ne spada v množico.
+
+   :::{image} slike/vezniki-unija.svg
+   :alt: Navpična premica x = -1 s polno črto in polravnina nad črtkano premico y = 2.
+   :width: 250px
+   :align: center
+   :::
+
+3. Nobeno število ni hkrati manjše od $-2$ in večje od $1$, zato je množica prazna.
+
+4. Produkt je negativen, ko imata koordinati različna predznaka:
+
+   $$
+   (x > 0 \land y < 0) \lor (x < 0 \land y > 0)
+   $$
+
+   Množica je unija II. in IV. kvadranta. Osi ne spadata v množico, ker je na njih produkt enak $0$.
+
+   :::{image} slike/vezniki-kvadranta.svg
+   :alt: Drugi in četrti kvadrant, osi sta narisani črtkano.
+   :width: 250px
+   :align: center
+   :::
+::::
