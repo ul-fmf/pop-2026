@@ -121,3 +121,53 @@ V pravokotnem koordinatnem sistemu nariši množico vseh točk $T(x, y)$, za kat
    :align: center
    :::
 ::::
+
+:::{exercise}
+:label: koordinatni-sistem-index-absolutna-vrednost
+
+V pravokotnem koordinatnem sistemu nariši množico vseh točk $T(x, y)$, za katere velja:
+
+1. $|x| = 2$,
+2. $|y| < 1$,
+3. $|x| \ge 3$,
+4. $1 < |x| \le 3$.
+:::
+
+::::{solution} koordinatni-sistem-index-absolutna-vrednost
+:class: dropdown
+
+1. Pogoj zapišemo kot $(x = -2) \lor (x = 2)$. Množica je unija navpičnih premic $x = -2$ in $x = 2$.
+
+   :::{image} slike/absolutna-premici.svg
+   :alt: Navpični premici x = -2 in x = 2.
+   :width: 250px
+   :align: center
+   :::
+
+2. Pogoj zapišemo kot $(y > -1) \land (y < 1)$. Množica je vodoravni pas med premicama $y = -1$ in $y = 1$, premici
+   ne spadata v množico.
+
+   :::{image} slike/absolutna-pas.svg
+   :alt: Vodoravni pas med črtkanima premicama y = -1 in y = 1.
+   :width: 250px
+   :align: center
+   :::
+
+3. Pogoj zapišemo kot $(x \le -3) \lor (x \ge 3)$. Množica je unija polravnin levo od premice $x = -3$ in desno od
+   premice $x = 3$, premici spadata v množico.
+
+   :::{image} slike/absolutna-polravnini.svg
+   :alt: Polravnina levo od premice x = -3 in polravnina desno od premice x = 3, obe premici sta narisani s polno črto.
+   :width: 250px
+   :align: center
+   :::
+
+4. Pogoj zapišemo kot $(-3 \le x < -1) \lor (1 < x \le 3)$. Množica je unija dveh navpičnih pasov. Premici $x = -3$ in
+   $x = 3$ spadata v množico, premici $x = -1$ in $x = 1$ pa ne.
+
+   :::{image} slike/absolutna-pasova.svg
+   :alt: Navpična pasova med premicama x = -3 in x = -1 ter med premicama x = 1 in x = 3. Premici x = -3 in x = 3 sta polni, premici x = -1 in x = 1 sta črtkani.
+   :width: 250px
+   :align: center
+   :::
+::::
