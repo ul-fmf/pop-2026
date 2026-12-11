@@ -15,7 +15,7 @@ a^m \cdot a^n &= a^{m + n} &\qquad \frac{a^m}{a^n} &= a^{m - n} \\
 (a \cdot b)^n &= a^n \cdot b^n &\qquad \left(\frac{a}{b}\right)^n &= \frac{a^n}{b^n} \\
 a^{-n} &= \frac{1}{a^n} &\qquad \left(\frac{a}{b}\right)^{-n} &= \left(\frac{b}{a}\right)^n
 \end{aligned}
-$$
+$
 
 ## Lastnosti potenčnih funkcij $f(x) = x^n$
 
@@ -78,7 +78,7 @@ za $q$ v smeri osi $y$. Če ima $f$ asimptoti $x = 0$ in $y = 0$, ima $g$ asimpt
 
 ## Naloge
 
-Naloge so urejene od lažjih k težjim. Kjer je treba risati, je pod nalogo prazen koordinatni sistem.
+Naloge so urejene od lažjih k težjim.
 
 :::{exercise}
 :label: potencna-funkcija-index-prepoznavanje
@@ -135,12 +135,6 @@ $$
 
 V isti koordinatni sistem nariši grafa funkcij $f(x) = x^2$ in $g(x) = x^4$. Pomagaj si s tabelo vrednosti za
 $x = -2, -1, -\frac{1}{2}, 0, \frac{1}{2}, 1, 2$. Z grafov odčitaj, za katera števila $x$ je $x^4 < x^2$.
-
-```{image} slike/index-graf-sodi.svg
-:alt: Prazen pravokotni koordinatni sistem z mrežo, na obeh oseh od −5 do 5.
-:width: 60%
-:align: center
-```
 :::
 
 :::{solution} potencna-funkcija-index-graf-sodi
@@ -173,12 +167,6 @@ Neenakost $x^4 < x^2$ velja za $x \in (-1, 0) \cup (0, 1)$.
 
 V isti koordinatni sistem nariši grafa funkcij $f(x) = x^{-1}$ in $g(x) = x^{-2}$ in vriši njune asimptote. V čem se
 grafa razlikujeta pri negativnih vrednostih $x$?
-
-```{image} slike/index-graf-negativni.svg
-:alt: Prazen pravokotni koordinatni sistem z mrežo, na obeh oseh od −5 do 5.
-:width: 60%
-:align: center
-```
 :::
 
 :::{solution} potencna-funkcija-index-graf-negativni
@@ -288,12 +276,6 @@ $$
 
 S premikom grafa funkcije $f(x) = x^3$ nariši graf funkcije $g(x) = (x + 1)^3 + 1$. Izračunaj ničlo funkcije $g$ in
 presečišče njenega grafa z osjo $y$.
-
-```{image} slike/index-premik-lihi.svg
-:alt: Prazen pravokotni koordinatni sistem z mrežo, na obeh oseh od −5 do 5.
-:width: 60%
-:align: center
-```
 :::
 
 :::{solution} potencna-funkcija-index-premik-lihi
@@ -331,12 +313,6 @@ Ničla funkcije $g$ je $x = -2$, graf seka os $y$ v točki $(0, 2)$.
 
 V isti koordinatni sistem nariši grafa funkcij $f(x) = x^{-2}$ in $g(x) = -x^{-2}$. Kako dobimo graf funkcije $g$ iz
 grafa funkcije $f$? Zapiši zalogo vrednosti funkcije $g$ in intervala, na katerih $g$ narašča ali pada.
-
-```{image} slike/index-zrcaljenje.svg
-:alt: Prazen pravokotni koordinatni sistem z mrežo, na obeh oseh od −5 do 5.
-:width: 60%
-:align: center
-```
 :::
 
 :::{solution} potencna-funkcija-index-zrcaljenje
@@ -439,12 +415,6 @@ Funkcija je $h(x) = (x - 2)^{-2} - 1$. Njeni ničli sta $1$ in $3$, graf seka os
 
 Reši enačbo $x^3 = x^{-1}$. Nato v isti koordinatni sistem nariši grafa funkcij $f(x) = x^3$ in $g(x) = x^{-1}$ in z
 njuno pomočjo reši neenačbo $x^3 > x^{-1}$.
-
-```{image} slike/index-neenacba.svg
-:alt: Prazen pravokotni koordinatni sistem z mrežo, na obeh oseh od −5 do 5.
-:width: 60%
-:align: center
-```
 :::
 
 :::{solution} potencna-funkcija-index-neenacba
