@@ -500,7 +500,7 @@ Sistem nima rešitve, ker sta premici vzporedni in različni.
 :::{exercise}
 :label: linearna-funkcija-index-sistem-zvezki
 
-V trgovini so za $3$ zvezke in $2$ svinčnika plačali $7{,}10\,mathrm{EUR}$, za $2$ zvezka in $5$ svinčnikov pa $9{,}50\,mathrm{EUR}$. Koliko
+V trgovini so za $3$ zvezke in $2$ svinčnika plačali $7{,}10$ €, za $2$ zvezka in $5$ svinčnikov pa $9{,}50$ €. Koliko
 stane en zvezek in koliko en svinčnik?
 :::
 
@@ -529,7 +529,7 @@ Enačbi odštejemo: $11z = 16{,}5$, torej $z = 1{,}5$. Iz prve enačbe je $2s = 
 
 Za preizkus: $2 \cdot 1{,}5 + 5 \cdot 1{,}3 = 3 + 6{,}5 = 9{,}5$.
 
-Zvezek stane $1{,}50\,mathrm{EUR}$, svinčnik pa $1{,}30\,mathrm{EUR}$.
+Zvezek stane $1{,}50$ €, svinčnik pa $1{,}30$ €.
 :::
 
 ## Modeliranje
@@ -564,7 +564,7 @@ Sveča dogori po $16$ urah.
 :::{exercise}
 :label: linearna-funkcija-index-taksi
 
-Taksi zaračuna začetno ceno $3\,mathrm{EUR}$ in $1{,}20\,mathrm{EUR}$ za vsak prevožen kilometer. Drugo podjetje zaračuna $1{,}50\,mathrm{EUR}$ za
+Taksi zaračuna začetno ceno $3$ € in $1{,}20$ € za vsak prevožen kilometer. Drugo podjetje zaračuna $1{,}50$ € za
 kilometer, začetne cene pa nima. Pri kolikšni razdalji sta ceni enaki? Katero podjetje je ceneje pri daljših poteh?
 :::
 
@@ -581,7 +581,7 @@ $$
 Dobimo $0{,}3x = 3$, torej $x = 10$.
 
 Pri daljših poteh je ceneje prvo podjetje, ker ima manjši smerni koeficient: pri $20\,\mathrm{km}$ je na primer
-$c_1(20) = 27\,mathrm{EUR}$ in $c_2(20) = 30\,mathrm{EUR}$.
+$c_1(20) = 27$ € in $c_2(20) = 30$ €.
 
 Ceni sta enaki pri $10\,\mathrm{km}$, pri daljših poteh pa je ceneje prvo podjetje.
 :::
