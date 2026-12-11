@@ -1,7 +1,5 @@
 # Kvadratna funkcija
 
-Test 1 2 3
-
 ## Formule
 
 ### Oblike zapisa kvadratne funkcije
@@ -87,400 +85,398 @@ Glede na diskriminanto $D$ te kvadratne enačbe je premica:
 ## Naloga
 
 :::{exercise}
-:label: kvadratna-funkcija-index-oblike-zapisa
+:label: kvadratna-funkcija-index-diskriminanta-preglednica
 
-Dana je kvadratna funkcija $f(x) = 2x^2 - 8x + 6$. Zapiši jo v temenski in ničelni obliki, izračunaj presečišče
-njenega grafa z ordinatno osjo in določi njeno zalogo vrednosti.
+Za vsako kvadratno enačbo v preglednici izračunaj diskriminanto in poišči vse rešitve, tudi kompleksne. Rezultate
+vpiši v preglednico.
+
+| Enačba | Diskriminanta | Rešitve |
+| --- | --- | --- |
+| $x^2 + 8x + 16 = 0$ | | |
+| $x^2 + 2x - 15 = 0$ | | |
+| $x^2 - 4x + 13 = 0$ | | |
+
+*Prirejeno po:* [Matura 2025, spomladanski rok, pola 1, str. 15, del B, naloga 2](#vir-matura-2025).
 :::
 
-:::{solution} kvadratna-funkcija-index-oblike-zapisa
+:::{solution} kvadratna-funkcija-index-diskriminanta-preglednica
 :class: dropdown
 
-Koeficienti funkcije so $a = 2$, $b = -8$ in $c = 6$. Najprej izračunamo diskriminanto:
+Diskriminanto izračunamo po formuli $D = b^2 - 4ac$, rešitve pa po formuli $x_{1,2} = \frac{-b \pm \sqrt{D}}{2a}$.
 
-$$
-D = b^2 - 4ac = (-8)^2 - 4 \cdot 2 \cdot 6 = 64 - 48 = 16
-$$
+- Pri enačbi $x^2 + 8x + 16 = 0$ je $D = 64 - 64 = 0$, zato ima enačba eno dvojno rešitev $x = \frac{-8}{2} = -4$.
+  Do enakega rezultata pridemo, če opazimo, da je leva stran popolni kvadrat $(x + 4)^2$.
+- Pri enačbi $x^2 + 2x - 15 = 0$ je $D = 4 + 60 = 64$, zato je $x_{1,2} = \frac{-2 \pm 8}{2}$ in rešitvi sta
+  $x_1 = 3$ in $x_2 = -5$.
+- Pri enačbi $x^2 - 4x + 13 = 0$ je $D = 16 - 52 = -36$. Ker je $\sqrt{-36} = 6i$, sta rešitvi kompleksni:
+  $x_{1,2} = \frac{4 \pm 6i}{2} = 2 \pm 3i$.
 
-Koordinati temena $T(p, q)$ sta
-
-$$
-p = -\frac{b}{2a} = -\frac{-8}{2 \cdot 2} = 2, \qquad q = -\frac{D}{4a} = -\frac{16}{4 \cdot 2} = -2
-$$
-
-Teme je $T(2, -2)$, zato je temenska oblika funkcije
-
-$$
-f(x) = 2(x - 2)^2 - 2
-$$
-
-Ker je $D > 0$, ima funkcija dve realni ničli:
-
-$$
-x_{1,2} = \frac{-b \pm \sqrt{D}}{2a} = \frac{8 \pm 4}{4}
-$$
-
-Dobimo $x_1 = 1$ in $x_2 = 3$, zato je ničelna oblika funkcije
-
-$$
-f(x) = 2(x - 1)(x - 3)
-$$
-
-Graf seka ordinatno os v točki $(0, c)$, torej v točki $(0, 6)$.
-
-Ker je $a = 2 > 0$, je parabola odprta navzgor in funkcija ima v temenu najmanjšo vrednost $q = -2$. Zaloga vrednosti
-funkcije je $[-2, \infty)$.
+| Enačba | Diskriminanta | Rešitve |
+| --- | --- | --- |
+| $x^2 + 8x + 16 = 0$ | $0$ | $x_1 = x_2 = -4$ |
+| $x^2 + 2x - 15 = 0$ | $64$ | $x_1 = 3$, $x_2 = -5$ |
+| $x^2 - 4x + 13 = 0$ | $-36$ | $x_1 = 2 + 3i$, $x_2 = 2 - 3i$ |
 :::
 
 :::{exercise}
-:label: kvadratna-funkcija-index-preglednica
+:label: kvadratna-funkcija-index-kompleksna-resitev
 
-V preglednici so vrednosti funkcij $f$, $g$ in $h$ pri nekaterih vrednostih $x$.
+Kompleksno število $-2 + 3i$ je ena od rešitev kvadratne enačbe $x^2 + 4x + c = 0$, kjer je $c$ realno število.
 
-| $x$ | $0$ | $1$ | $2$ | $3$ | $4$ |
-| --- | --- | --- | --- | --- | --- |
-| $f(x)$ | $3$ | $5$ | $7$ | $9$ | $11$ |
-| $g(x)$ | $3$ | $2$ | $3$ | $6$ | $11$ |
-| $h(x)$ | $0$ | $1$ | $8$ | $27$ | $64$ |
+1. Izračunaj $c$ in zapiši drugo rešitev enačbe.
+2. Za katera realna števila $c$ enačba $x^2 + 4x + c = 0$ nima realnih rešitev?
 
-1. Ugotovi, katera od funkcij je lahko kvadratna, in zapiši njen predpis v splošni in temenski obliki. Utemelji,
-   zakaj drugi dve funkciji ne moreta biti kvadratni.
-2. Nariši graf kvadratne funkcije iz prve točke in z grafa odčitaj njeno zalogo vrednosti.
-3. Izračunaj diskriminanto te funkcije in pojasni, kaj pove o grafu. Poišči kompleksni ničli funkcije.
+*Prirejeno po:* [Matura 2021, jesenski rok, pola 1, str. 14, del B, naloga 1](#vir-matura-2021).
 :::
 
-:::{solution} kvadratna-funkcija-index-preglednica
+:::{solution} kvadratna-funkcija-index-kompleksna-resitev
 :class: dropdown
 
-1. Predpostavimo, da je funkcija kvadratna, torej oblike $ax^2 + bx + c$. Iz vrednosti pri $x = 0$, $x = 1$ in
-   $x = 2$ določimo koeficiente, z vrednostma pri $x = 3$ in $x = 4$ pa preverimo, ali predpis velja.
-
-   Za funkcijo $f$ je $f(0) = c = 3$. Iz $f(1) = 5$ in $f(2) = 7$ dobimo enačbi $a + b = 2$ in $4a + 2b = 4$ oziroma
-   $2a + b = 2$. Ko prvo enačbo odštejemo od druge, dobimo $a = 0$. Funkcija $f(x) = 2x + 3$ je linearna, ne
-   kvadratna: njene vrednosti se enakomerno povečujejo za $2$.
-
-   Za funkcijo $g$ je $g(0) = c = 3$. Iz $g(1) = 2$ in $g(2) = 3$ dobimo $a + b = -1$ in $4a + 2b = 0$ oziroma
-   $2a + b = 0$. Ko odštejemo, dobimo $a = 1$ in nato $b = -2$. Predpis je
+1. Število $-2 + 3i$ vstavimo v enačbo. Najprej izračunamo kvadrat:
 
    $$
-   g(x) = x^2 - 2x + 3
+   (-2 + 3i)^2 = 4 - 12i + 9i^2 = -5 - 12i
    $$
 
-   Preverimo še preostali vrednosti: $g(3) = 9 - 6 + 3 = 6$ in $g(4) = 16 - 8 + 3 = 11$. Obe se ujemata s
-   preglednico, zato je $g$ lahko kvadratna funkcija.
-
-   Za funkcijo $h$ je $h(0) = c = 0$. Iz $h(1) = 1$ in $h(2) = 8$ dobimo $a + b = 1$ in $4a + 2b = 8$ oziroma
-   $2a + b = 4$, torej $a = 3$ in $b = -2$. Tak predpis bi dal $h(3) = 27 - 6 = 21$, v preglednici pa je $27$.
-   Funkcija $h$ ni kvadratna. Vrednosti so kubi števil, gre za potenčno funkcijo $h(x) = x^3$.
-
-   Temensko obliko funkcije $g$ dobimo z dopolnjevanjem do popolnega kvadrata:
+   Enačba se glasi
 
    $$
-   g(x) = x^2 - 2x + 1 + 2 = (x - 1)^2 + 2
+   -5 - 12i + 4(-2 + 3i) + c = 0
    $$
 
-2. Vodilni koeficient je $a = 1 > 0$, zato je parabola odprta navzgor. Teme je $T(1, 2)$, simetrijska os je premica
-   $x = 1$. Graf seka ordinatno os v točki $(0, 3)$, zaradi simetrije pa poteka tudi skozi točko $(2, 3)$. Narišemo
-   še točki $(3, 6)$ in $(-1, 6)$ ter jih povežemo s parabolo.
-
-   Najmanjša vrednost funkcije je v temenu, zato je zaloga vrednosti $[2, \infty)$.
-
-3. Diskriminanta je
+   Dobimo $-13 + c = 0$, torej $c = 13$. Enačba je $x^2 + 4x + 13 = 0$. Njena diskriminanta je
+   $D = 16 - 52 = -36$, zato je
 
    $$
-   D = b^2 - 4ac = (-2)^2 - 4 \cdot 1 \cdot 3 = 4 - 12 = -8
+   x_{1,2} = \frac{-4 \pm 6i}{2} = -2 \pm 3i
    $$
 
-   Ker je $D < 0$, funkcija nima realnih ničel in graf ne seka abscisne osi. To se ujema z grafom: parabola je odprta
-   navzgor, teme pa leži nad abscisno osjo.
+   Druga rešitev je $-2 - 3i$. Je konjugirana prvi rešitvi, kar velja za vsako kvadratno enačbo z realnimi
+   koeficienti in negativno diskriminanto.
 
-   Kompleksni ničli dobimo z obrazcem za rešitve kvadratne enačbe, pri čemer je $\sqrt{-8} = 2\sqrt{2}\,i$:
+2. Enačba nima realnih rešitev, ko je diskriminanta negativna:
 
    $$
-   x_{1,2} = \frac{2 \pm 2\sqrt{2}\,i}{2} = 1 \pm \sqrt{2}\,i
+   D = 16 - 4c < 0
    $$
+
+   Dobimo $4c > 16$, torej $c > 4$. Enačba nima realnih rešitev za $c \in (4, \infty)$.
 :::
 
 :::{exercise}
-:label: kvadratna-funkcija-index-met-zoge
+:label: kvadratna-funkcija-index-vieta-vsota
 
-Žan stoji na odru in vrže žogo navpično navzgor. Žoga leti mimo roba odra, zato je Žan ne ujame in pade na tla
-dvorane. Višina žoge nad tlemi dvorane v metrih je $t$ sekund po metu približno
+Dana je kvadratna enačba $2x^2 + mx - 5 = 0$, kjer je $m$ realno število.
+
+1. Izračunaj $m$, da bo vsota rešitev enačbe enaka $3$.
+2. Pokaži, da ima enačba pri vsakem realnem številu $m$ dve različni realni rešitvi.
+
+*Prirejeno po:* [Matura 2023, jesenski rok, pola 2, str. 12, del A, naloga 8](#vir-matura-2023b).
+:::
+
+:::{solution} kvadratna-funkcija-index-vieta-vsota
+:class: dropdown
+
+1. Po Vietovi formuli je vsota rešitev enačbe $ax^2 + bx + c = 0$ enaka $-\frac{b}{a}$. Za našo enačbo velja
+
+   $$
+   x_1 + x_2 = -\frac{m}{2} = 3
+   $$
+
+   Dobimo $m = -6$. Preverimo: enačba $2x^2 - 6x - 5 = 0$ ima diskriminanto $D = 36 + 40 = 76$ in rešitvi
+
+   $$
+   x_{1,2} = \frac{6 \pm \sqrt{76}}{4} = \frac{3 \pm \sqrt{19}}{2}
+   $$
+
+   Njuna vsota je res $3$.
+
+2. Diskriminanta enačbe je
+
+   $$
+   D = m^2 - 4 \cdot 2 \cdot (-5) = m^2 + 40
+   $$
+
+   Ker je $m^2 \geq 0$, je $D \geq 40 > 0$ za vsak realni $m$. Enačba ima zato vedno dve različni realni rešitvi.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-temenska-oblika
+
+Dana je kvadratna funkcija $f(x) = 4x^2 - 4x - 3$. Izračunaj ničli, koordinati temena in začetno vrednost funkcije
+ter nariši njen graf. Funkcijo zapiši še v temenski obliki.
+
+*Prirejeno po:* [Matura 2026, spomladanski rok, pola 1, str. 15, del B, naloga 2](#vir-matura-2026).
+:::
+
+:::{solution} kvadratna-funkcija-index-temenska-oblika
+:class: dropdown
+
+Ničli sta rešitvi enačbe $4x^2 - 4x - 3 = 0$. Diskriminanta je $D = 16 + 48 = 64$, zato je
 
 $$
-h(t) = -5t^2 + 9t + 2
+x_{1,2} = \frac{4 \pm 8}{8}
 $$
 
-1. Na kateri višini je žoga v trenutku meta?
-2. Kdaj je žoga najvišje in kako visoko je takrat?
-3. Kdaj pade žoga na tla?
-4. Koliko časa je žoga višje od $6\,\mathrm{m}$?
-5. Za katere čase $t$ ima model smisel? Česa model ne upošteva?
-:::
+Ničli sta $x_1 = \frac{3}{2}$ in $x_2 = -\frac{1}{2}$.
 
-:::{solution} kvadratna-funkcija-index-met-zoge
-:class: dropdown
+Koordinati temena sta
 
-1. V trenutku meta je $t = 0$, zato je $h(0) = 2$. Žoga je na višini $2\,\mathrm{m}$.
+$$
+p = -\frac{b}{2a} = \frac{4}{8} = \frac{1}{2}, \qquad q = f\left(\frac{1}{2}\right) = 1 - 2 - 3 = -4
+$$
 
-2. Graf funkcije $h$ je parabola, odprta navzdol, ker je vodilni koeficient negativen. Največjo vrednost ima funkcija
-   v temenu:
+Teme je $T\left(\frac{1}{2}, -4\right)$. Začetna vrednost je $f(0) = -3$.
 
-   $$
-   p = -\frac{b}{2a} = -\frac{9}{2 \cdot (-5)} = 0{,}9
-   $$
+Vodilni koeficient je pozitiven, zato je parabola odprta navzgor. Graf narišemo skozi ničli, teme in začetno
+vrednost:
 
-   $$
-   q = h(0{,}9) = -5 \cdot 0{,}81 + 9 \cdot 0{,}9 + 2 = -4{,}05 + 8{,}1 + 2 = 6{,}05
-   $$
+```{image} slike/index-temenska-oblika-resitev.svg
+:alt: Parabola, odprta navzgor, z označenima ničlama A in B, temenom T in presečiščem C z osjo y.
+:width: 60%
+:align: center
+```
 
-   Žoga je najvišje po $0{,}9\,\mathrm{s}$, takrat je na višini $6{,}05\,\mathrm{m}$.
+Temenska oblika je
 
-3. Žoga je na tleh, ko je $h(t) = 0$:
-
-   $$
-   -5t^2 + 9t + 2 = 0
-   $$
-
-   Enačbo pomnožimo z $-1$ in dobimo $5t^2 - 9t - 2 = 0$. Diskriminanta je $D = 81 + 40 = 121$, zato je
-
-   $$
-   t_{1,2} = \frac{9 \pm 11}{10}
-   $$
-
-   Dobimo $t_1 = 2$ in $t_2 = -0{,}2$. Negativni čas pomeni trenutek pred metom, zato ga zavržemo.
-
-   Žoga pade na tla po $2\,\mathrm{s}$.
-
-4. Rešimo neenačbo $h(t) > 6$:
-
-   $$
-   -5t^2 + 9t + 2 > 6
-   $$
-
-   Preuredimo jo v $-5t^2 + 9t - 4 > 0$ in pomnožimo z $-1$, pri čemer se znak neenakosti obrne:
-
-   $$
-   5t^2 - 9t + 4 < 0
-   $$
-
-   Ničli leve strani sta $t = \frac{9 \pm 1}{10}$, torej $0{,}8$ in $1$. Parabola $y = 5t^2 - 9t + 4$ je odprta
-   navzgor, zato so vrednosti negativne med ničlama. Rešitev neenačbe je interval $(0{,}8; 1)$, ki je dolg
-   $0{,}2\,\mathrm{s}$.
-
-   Žoga je višje od $6\,\mathrm{m}$ dve desetinki sekunde.
-
-5. Model opisuje let žoge od meta do padca na tla, zato ima smisel za $t \in [0, 2]$. Pred metom žogo drži Žan, po
-   padcu pa se žoga odbije ali obleži.
-
-   Model je enak enačbi enakomerno pospešenega gibanja iz fizike, $h(t) = h_0 + v_0 t - \frac{g}{2} t^2$, kjer smo
-   vzeli $g \approx 10\,\mathrm{m/s^2}$. Iz njega razberemo začetno hitrost $v_0 = 9\,\mathrm{m/s}$. Model ne
-   upošteva zračnega upora, zato so izračunani časi in višine le približni.
+$$
+f(x) = 4\left(x - \frac{1}{2}\right)^2 - 4
+$$
 :::
 
 :::{exercise}
-:label: kvadratna-funkcija-index-tangenta-parameter
+:label: kvadratna-funkcija-index-graf-koeficienti
 
-Dana je funkcija $f(x) = x^2 - 4x + 5$ in premice z enačbo $y = kx + 1$, kjer je $k \in \mathbb{R}$.
+Na sliki je graf kvadratne funkcije $f(x) = ax^2 - x + c$. Točke $A$, $B$ in $C$ so presečišča grafa s koordinatnima
+osema. S slike razberi potrebne podatke, nato izračunaj koeficienta $a$ in $c$ ter koordinati temena parabole.
 
-1. Izračunaj presečišči parabole s premico pri $k = 1$.
-2. Za katere vrednosti $k$ je premica sekanta, tangenta oziroma mimobežnica parabole? Izračunaj dotikališči.
-3. V programu za risanje grafov (npr. GeoGebra) nariši parabolo in premico, pri kateri vrednost $k$ spreminjaš z
-   drsnikom. Preveri rezultat iz druge točke.
+```{image} slike/index-graf-koeficienti.svg
+:alt: Koordinatni sistem z mrežo, na katerem je narisana parabola, odprta navzdol. Označena so presečišča grafa z osjo x, A in B, ter presečišče z osjo y, C.
+:width: 60%
+:align: center
+```
+
+*Prirejeno po:* [Matura 2023, spomladanski rok, pola 2, str. 11, del A, naloga 5](#vir-matura-2023).
 :::
 
-:::{solution} kvadratna-funkcija-index-tangenta-parameter
+:::{solution} kvadratna-funkcija-index-graf-koeficienti
 :class: dropdown
 
-1. Pri $k = 1$ izenačimo predpisa:
+S slike preberemo $A(-4, 0)$, $B(2, 0)$ in $C(0, 4)$. Ker je $f(0) = c$ in graf seka ordinatno os v točki $C$, je
+$c = 4$.
 
-   $$
-   x^2 - 4x + 5 = x + 1
-   $$
+Točka $B$ leži na grafu, zato je $f(2) = 0$:
 
-   Dobimo $x^2 - 5x + 4 = 0$ oziroma $(x - 1)(x - 4) = 0$, torej $x_1 = 1$ in $x_2 = 4$. Pripadajoči ordinati sta
-   $y_1 = 1 + 1 = 2$ in $y_2 = 4 + 1 = 5$. Presečišči sta $(1, 2)$ in $(4, 5)$.
+$$
+a \cdot 2^2 - 2 + 4 = 0
+$$
 
-2. V splošnem izenačimo predpisa in preuredimo:
+Dobimo $4a = -2$ in $a = -\frac{1}{2}$. Predpis je $f(x) = -\frac{1}{2}x^2 - x + 4$. Preverimo še točko $A$:
+$f(-4) = -8 + 4 + 4 = 0$.
 
-   $$
-   x^2 - 4x + 5 = kx + 1
-   $$
+Koordinati temena sta
 
-   $$
-   x^2 - (4 + k)x + 4 = 0
-   $$
+$$
+p = -\frac{b}{2a} = -\frac{-1}{2 \cdot \left(-\frac{1}{2}\right)} = -1, \qquad
+q = f(-1) = -\frac{1}{2} + 1 + 4 = \frac{9}{2}
+$$
 
-   Število presečišč je enako številu realnih rešitev te enačbe, to pa je odvisno od diskriminante:
-
-   $$
-   D = (4 + k)^2 - 4 \cdot 1 \cdot 4 = k^2 + 8k = k(k + 8)
-   $$
-
-   Premica je tangenta, ko je $D = 0$, torej pri $k = 0$ ali $k = -8$.
-
-   - Pri $k = 0$ dobimo enačbo $x^2 - 4x + 4 = 0$ oziroma $(x - 2)^2 = 0$, zato je $x = 2$ in $y = 1$. Dotikališče je
-     $(2, 1)$, kar je teme parabole.
-   - Pri $k = -8$ dobimo enačbo $x^2 + 4x + 4 = 0$ oziroma $(x + 2)^2 = 0$, zato je $x = -2$ in
-     $y = -8 \cdot (-2) + 1 = 17$. Dotikališče je $(-2, 17)$.
-
-   Premica je sekanta, ko je $D > 0$. Graf funkcije $D(k) = k(k + 8)$ je parabola, odprta navzgor, z ničlama $-8$ in
-   $0$, zato je $D > 0$ za $k < -8$ ali $k > 0$. Premica je mimobežnica, ko je $D < 0$, torej za $-8 < k < 0$.
-
-   Premica je sekanta za $k \in (-\infty, -8) \cup (0, \infty)$, tangenta za $k = 0$ ali $k = -8$ in mimobežnica za
-   $k \in (-8, 0)$.
-
-3. Vse premice $y = kx + 1$ potekajo skozi točko $(0, 1)$, ki leži pod parabolo, saj je $f(0) = 5$. Ko z drsnikom
-   vrtimo premico okoli te točke, se presečišči pri $k = 0$ in pri $k = -8$ združita v dotikališče, med tema
-   vrednostma pa premica parabole ne seka.
+Koeficienta sta $a = -\frac{1}{2}$ in $c = 4$, teme parabole pa je $T\left(-1, \frac{9}{2}\right)$.
 :::
 
 :::{exercise}
-:label: kvadratna-funkcija-index-dobicek-koncert
+:label: kvadratna-funkcija-index-maksimum-parameter
 
-Dijaška skupnost organizira šolski koncert. Najem dvorane in ozvočenja stane 900 €. Lani so vstopnice prodajali po
-8 € in prišlo je $300$ obiskovalcev. Ocenijo, da bo vsak evro podražitve pomenil $20$ obiskovalcev manj, vsak evro
-pocenitve pa $20$ obiskovalcev več.
+1. Dana je kvadratna funkcija $f(x) = -x^2 + 6x - 7$. Izračunaj ničli funkcije in točko, v kateri funkcija doseže
+   največjo vrednost. Zapiši zalogo vrednosti funkcije.
+2. Določi realno število $b$, da bo funkcija $g(x) = -2x^2 + bx + 2026$ dosegla največjo vrednost pri $x = 3$.
 
-1. Zapiši število obiskovalcev, prihodke in dobiček kot funkcije cene vstopnice $x$ v evrih.
-2. Pri kateri ceni vstopnice bo dobiček največji? Koliko obiskovalcev pride takrat in kolikšen je dobiček?
-3. Pri katerih cenah bo dobiček vsaj 1500 €?
-4. Za katere cene ima model smisel? Ali lahko pričakujemo, da dobro napove obisk pri zelo nizki ali zelo visoki ceni?
+*Prirejeno po:* [Matura 2025, jesenski rok, pola 1, str. 19, del B, naloga 6](#vir-matura-2025b).
 :::
 
-:::{solution} kvadratna-funkcija-index-dobicek-koncert
+:::{solution} kvadratna-funkcija-index-maksimum-parameter
 :class: dropdown
 
-1. Cena se v primerjavi z lansko spremeni za $x - 8$ evrov, zato se število obiskovalcev spremeni za $-20(x - 8)$:
+1. Ničli sta rešitvi enačbe $-x^2 + 6x - 7 = 0$ oziroma $x^2 - 6x + 7 = 0$. Diskriminanta je $D = 36 - 28 = 8$, zato
+   je
 
    $$
-   n(x) = 300 - 20(x - 8) = 460 - 20x
+   x_{1,2} = \frac{6 \pm \sqrt{8}}{2} = \frac{6 \pm 2\sqrt{2}}{2} = 3 \pm \sqrt{2}
    $$
 
-   Prihodki so cena vstopnice, pomnožena s številom obiskovalcev, dobiček pa so prihodki, zmanjšani za stroške:
+   Vodilni koeficient je negativen, zato je parabola odprta navzdol in funkcija doseže največjo vrednost v temenu:
 
    $$
-   p(x) = x(460 - 20x) = -20x^2 + 460x
+   p = -\frac{6}{2 \cdot (-1)} = 3, \qquad q = f(3) = -9 + 18 - 7 = 2
    $$
 
-   $$
-   d(x) = -20x^2 + 460x - 900
-   $$
+   Funkcija doseže največjo vrednost $2$ v točki $T(3, 2)$. Zaloga vrednosti je $(-\infty, 2]$.
 
-2. Graf funkcije $d$ je parabola, odprta navzdol, zato je dobiček največji v temenu:
-
-   $$
-   x = -\frac{460}{2 \cdot (-20)} = 11{,}5
-   $$
+2. Funkcija $g$ ima negativen vodilni koeficient, zato doseže največjo vrednost v temenu. Abscisa temena mora biti
+   enaka $3$:
 
    $$
-   d(11{,}5) = -20 \cdot 132{,}25 + 460 \cdot 11{,}5 - 900 = -2645 + 5290 - 900 = 1745
+   -\frac{b}{2 \cdot (-2)} = \frac{b}{4} = 3
    $$
 
-   Število obiskovalcev je $n(11{,}5) = 460 - 230 = 230$.
-
-   Dobiček bo največji pri ceni 11,50 €. Takrat pride $230$ obiskovalcev, dobiček pa je 1745 €.
-
-3. Rešimo neenačbo $d(x) \geq 1500$:
-
-   $$
-   -20x^2 + 460x - 900 \geq 1500
-   $$
-
-   Preuredimo jo in delimo z $-20$, pri čemer se znak neenakosti obrne:
-
-   $$
-   x^2 - 23x + 120 \leq 0
-   $$
-
-   Diskriminanta je $D = 529 - 480 = 49$, ničli leve strani sta $x = \frac{23 \pm 7}{2}$, torej $8$ in $15$. Parabola
-   $y = x^2 - 23x + 120$ je odprta navzgor, zato je leva stran nepozitivna med ničlama, torej za $x \in [8, 15]$.
-
-   Dobiček bo vsaj 1500 €, če bo vstopnica stala med 8 € in 15 €.
-
-4. Cena mora biti pozitivna, število obiskovalcev pa ne sme biti negativno: iz $460 - 20x \geq 0$ dobimo $x \leq 23$.
-   Model ima smisel za $0 < x \leq 23$.
-
-   Model temelji na podatkih le za eno ceno in na oceni, da se obisk spreminja enakomerno. Zato je zanesljiv le pri
-   cenah blizu 8 €. Pri zelo nizki ceni bi model napovedal več obiskovalcev, kot jih sprejme dvorana, pri zelo visoki
-   ceni pa je težko oceniti, koliko ljudi bi še prišlo.
+   Dobimo $b = 12$.
 :::
 
 :::{exercise}
-:label: kvadratna-funkcija-index-fontana
+:label: kvadratna-funkcija-index-presecisci-premica
 
-Curek vodnjaka brizga iz šobe na tleh in pade na tla $2{,}4\,\mathrm{m}$ od šobe. Najvišja točka curka je
-$1{,}8\,\mathrm{m}$ nad tlemi. Curek opišemo z grafom kvadratne funkcije $f$ v koordinatnem sistemu, v katerem je šoba
-v izhodišču, abscisna os leži na tleh v smeri curka, enota pa je en meter.
+Dani sta kvadratna funkcija $f(x) = -x^2 + 5x - 2$ in linearna funkcija $g(x) = 2x - 6$.
 
-1. Zapiši predpis funkcije $f$ v razcepni (ničelni), temenski in splošni obliki.
-2. Na kateri razdalji od šobe je curek visok $1\,\mathrm{m}$?
-3. Druga šoba je $3{,}2\,\mathrm{m}$ od prve in brizga proti njej enako oblikovan curek. Zapiši predpis funkcije $g$,
-   ki opisuje drugi curek, in izračunaj, kje in na kateri višini se curka križata.
+1. Izračunaj presečišči grafov funkcij $f$ in $g$.
+2. Za katere vrednosti $x$ leži graf funkcije $f$ nad grafom funkcije $g$?
+
+*Prirejeno po:* [Matura 2024, spomladanski rok, pola 2, str. 14, del B, naloga 1](#vir-matura-2024).
 :::
 
-:::{solution} kvadratna-funkcija-index-fontana
+:::{solution} kvadratna-funkcija-index-presecisci-premica
 :class: dropdown
 
-1. Curek se začne v točki $(0, 0)$ in pade na tla v točki $(2{,}4; 0)$, zato sta ničli funkcije $0$ in $2{,}4$:
+1. V presečiščih imata funkciji enaki vrednosti:
 
    $$
-   f(x) = ax(x - 2{,}4)
+   -x^2 + 5x - 2 = 2x - 6
    $$
 
-   Teme leži na simetrijski osi, ki je na sredini med ničlama, torej pri $x = 1{,}2$. Teme je $T(1{,}2; 1{,}8)$.
-   Vodilni koeficient določimo iz pogoja $f(1{,}2) = 1{,}8$:
+   Preuredimo v $-x^2 + 3x + 4 = 0$ in pomnožimo z $-1$:
 
    $$
-   a \cdot 1{,}2 \cdot (1{,}2 - 2{,}4) = 1{,}8
+   x^2 - 3x - 4 = (x - 4)(x + 1) = 0
    $$
 
-   Dobimo $-1{,}44a = 1{,}8$ in $a = -1{,}25$. Predpisi v vseh treh oblikah so:
+   Dobimo $x_1 = 4$ in $x_2 = -1$. Ordinati izračunamo z linearno funkcijo: $g(4) = 2$ in $g(-1) = -8$. Presečišči
+   sta $P_1(4, 2)$ in $P_2(-1, -8)$.
+
+2. Graf funkcije $f$ leži nad grafom funkcije $g$, ko je $f(x) > g(x)$, torej $-x^2 + 3x + 4 > 0$ oziroma
+   $x^2 - 3x - 4 < 0$. Parabola $y = x^2 - 3x - 4$ je odprta navzgor in ima ničli $-1$ in $4$, zato je negativna
+   med ničlama.
+
+   Graf funkcije $f$ leži nad grafom funkcije $g$ za $x \in (-1, 4)$.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-graf-tangenta
+
+Dana je kvadratna funkcija $f(x) = 2x^2 + 4x$.
+
+1. Izračunaj ničli funkcije in koordinati temena ter nariši graf funkcije.
+2. Določi število $n$, da bo premica $y = 2x + n$ tangenta na graf funkcije $f$, in izračunaj koordinati
+   dotikališča.
+
+*Prirejeno po:* [Matura 2022, jesenski rok, pola 2, str. 14, del B, naloga 1](#vir-matura-2022b).
+:::
+
+:::{solution} kvadratna-funkcija-index-graf-tangenta
+:class: dropdown
+
+1. Ničli dobimo z izpostavljanjem: $2x^2 + 4x = 2x(x + 2) = 0$, zato sta ničli $x_1 = 0$ in $x_2 = -2$. Teme leži na
+   sredini med ničlama, pri $p = -1$, njegova ordinata pa je $q = f(-1) = 2 - 4 = -2$. Teme je $T(-1, -2)$.
+
+   Vodilni koeficient je pozitiven, zato je parabola odprta navzgor.
+
+   ```{image} slike/index-graf-tangenta-resitev.svg
+   :alt: Parabola, odprta navzgor, z ničlama A in B ter temenom T. Premica se parabole dotika v točki P.
+   :width: 60%
+   :align: center
+   ```
+
+2. Premica je tangenta, ko ima s parabolo natanko eno skupno točko. Izenačimo predpisa:
 
    $$
-   f(x) = -1{,}25x(x - 2{,}4)
+   2x^2 + 4x = 2x + n
    $$
 
-   $$
-   f(x) = -1{,}25(x - 1{,}2)^2 + 1{,}8
-   $$
+   Preuredimo v $2x^2 + 2x - n = 0$. Enačba ima eno (dvojno) rešitev, ko je njena diskriminanta enaka $0$:
 
    $$
-   f(x) = -1{,}25x^2 + 3x
+   D = 2^2 - 4 \cdot 2 \cdot (-n) = 4 + 8n = 0
    $$
 
-2. Rešimo enačbo $f(x) = 1$:
+   Dobimo $n = -\frac{1}{2}$. Dvojna rešitev enačbe je $x = -\frac{2}{2 \cdot 2} = -\frac{1}{2}$, ordinata dotikališča
+   pa $y = 2 \cdot \left(-\frac{1}{2}\right) - \frac{1}{2} = -\frac{3}{2}$.
 
-   $$
-   -1{,}25x^2 + 3x = 1
-   $$
+   Premica $y = 2x - \frac{1}{2}$ je tangenta na graf funkcije $f$ v dotikališču
+   $P\left(-\frac{1}{2}, -\frac{3}{2}\right)$.
+:::
 
-   Enačbo pomnožimo z $-4$ in preuredimo:
+:::{exercise}
+:label: kvadratna-funkcija-index-diskriminanta-pogoji
 
-   $$
-   5x^2 - 12x + 4 = 0
-   $$
+Graf kvadratne funkcije $f(x) = ax^2 + bx + c$ seka ordinatno os v točki $(0, 3)$, ena od ničel funkcije je $-1$,
+diskriminanta funkcije pa je enaka $16$. Zapiši predpise vseh funkcij s temi lastnostmi in za vsako izračunaj obe
+ničli.
 
-   Diskriminanta je $D = 144 - 80 = 64$, zato je $x_{1,2} = \frac{12 \pm 8}{10}$, torej $x_1 = 2$ in $x_2 = 0{,}4$.
+*Prirejeno po:* [Matura 2022, spomladanski rok, pola 1, str. 19, del B, naloga 6](#vir-matura-2022).
+:::
 
-   Curek je visok $1\,\mathrm{m}$ na razdalji $0{,}4\,\mathrm{m}$ in $2\,\mathrm{m}$ od šobe.
+:::{solution} kvadratna-funkcija-index-diskriminanta-pogoji
+:class: dropdown
 
-3. Druga šoba je v točki $(3{,}2; 0)$. Njen curek je enako oblikovan, zato pade na tla $2{,}4\,\mathrm{m}$ od nje,
-   v točki $(0{,}8; 0)$, in ima enak vodilni koeficient:
+Iz $f(0) = 3$ sledi $c = 3$. Ker je $-1$ ničla, je $f(-1) = 0$:
 
-   $$
-   g(x) = -1{,}25(x - 0{,}8)(x - 3{,}2) = -1{,}25x^2 + 5x - 3{,}2
-   $$
+$$
+a - b + 3 = 0
+$$
 
-   Curka se križata, ko je $f(x) = g(x)$:
+zato je $b = a + 3$. To vstavimo v pogoj za diskriminanto:
 
-   $$
-   -1{,}25x^2 + 3x = -1{,}25x^2 + 5x - 3{,}2
-   $$
+$$
+D = b^2 - 4ac = (a + 3)^2 - 12a = a^2 - 6a + 9 = (a - 3)^2 = 16
+$$
 
-   Kvadratna člena se odštejeta, ker imata paraboli enak vodilni koeficient. Ostane $2x = 3{,}2$, torej $x = 1{,}6$.
-   Višina je $f(1{,}6) = -1{,}25 \cdot 2{,}56 + 3 \cdot 1{,}6 = -3{,}2 + 4{,}8 = 1{,}6$. Ker imata paraboli le eno
-   skupno točko, se curka križata le enkrat, in to na sredini med šobama.
+Dobimo $a - 3 = 4$ ali $a - 3 = -4$, torej $a = 7$ ali $a = -1$.
 
-   Curka se križata $1{,}6\,\mathrm{m}$ od prve šobe na višini $1{,}6\,\mathrm{m}$.
+- Pri $a = 7$ je $b = 10$ in $f(x) = 7x^2 + 10x + 3$. Ničli sta $x_{1,2} = \frac{-10 \pm 4}{14}$, torej $x_1 = -1$
+  in $x_2 = -\frac{3}{7}$.
+- Pri $a = -1$ je $b = 2$ in $f(x) = -x^2 + 2x + 3$. Ničli sta $x_{1,2} = \frac{-2 \pm 4}{-2}$, torej $x_1 = -1$ in
+  $x_2 = 3$.
+
+Pogojem ustrezata funkciji $f(x) = 7x^2 + 10x + 3$ z ničlama $-1$ in $-\frac{3}{7}$ ter $f(x) = -x^2 + 2x + 3$ z
+ničlama $-1$ in $3$.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-predor-tovornjak
+
+Predor ima v prečnem prerezu obliko parabole. Ob tleh je širok $6\,\mathrm{m}$, na sredini pa visok $5\,\mathrm{m}$.
+Kako visok je lahko tovornjak s pravokotnim prečnim prerezom, ki je širok $2{,}4\,\mathrm{m}$, da lahko zapelje skozi
+predor po njegovi sredini? Na sliki je enota na oseh $1\,\mathrm{m}$.
+
+```{image} slike/index-predor-tovornjak.svg
+:alt: Prečni prerez predora v obliki parabole nad osjo x, simetričen glede na os y. Pod parabolo je pravokotnik, ki ponazarja prečni prerez tovornjaka.
+:width: 60%
+:align: center
+```
+
+*Prirejeno po:* [Matura 2024, jesenski rok, pola 1, str. 19, del B, naloga 6](#vir-matura-2024b).
+:::
+
+:::{solution} kvadratna-funkcija-index-predor-tovornjak
+:class: dropdown
+
+Koordinatni sistem postavimo kot na sliki: abscisna os leži na tleh, ordinatna os pa je simetrijska os predora.
+Parabola ima ničli $-3$ in $3$ ter teme $T(0, 5)$. Zapišemo jo v razcepni obliki:
+
+$$
+f(x) = a(x - 3)(x + 3) = a(x^2 - 9)
+$$
+
+Iz $f(0) = 5$ dobimo $-9a = 5$ in $a = -\frac{5}{9}$, zato je
+
+$$
+f(x) = -\frac{5}{9}x^2 + 5
+$$
+
+Tovornjak pelje po sredini, zato njegova stranska robova ležita pri $x = -1{,}2$ in $x = 1{,}2$. Zgornja oglišča
+prereza tovornjaka morajo ležati pod parabolo ali na njej. Višina predora na tem mestu je
+
+$$
+f(1{,}2) = -\frac{5}{9} \cdot 1{,}44 + 5 = -0{,}8 + 5 = 4{,}2
+$$
+
+Tovornjak je lahko visok največ $4{,}2\,\mathrm{m}$.
 :::
