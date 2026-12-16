@@ -520,35 +520,21 @@ Tovornjak je lahko visok največ $4{,}2\,\mathrm{m}$.
 :::{exercise}
 :label: kvadratna-funkcija-index-prepoznavanje-odvisnosti
 
-V preglednici so vrednosti treh funkcij. Ena od njih je linearna, ena je kvadratna, ena pa opisuje obratno
-sorazmerje.
+V preglednici so vrednosti kvadratne funkcije $h$.
 
 | $x$ | $1$ | $2$ | $3$ | $4$ | $5$ |
 | --- | --- | --- | --- | --- | --- |
-| $f(x)$ | $60$ | $30$ | $20$ | $15$ | $12$ |
-| $g(x)$ | $14$ | $11$ | $8$ | $5$ | $2$ |
 | $h(x)$ | $0$ | $3$ | $10$ | $21$ | $36$ |
 
-1. Ugotovi, katera funkcija je linearna, katera je kvadratna in katera opisuje obratno sorazmerje. Odgovor utemelji.
-2. Zapiši predpis kvadratne funkcije iz preglednice v splošni obliki ter navedi njen vodilni in konstantni člen.
-3. Kocka ima rob dolžine $a$. Katera od naslednjih količin je kvadratno odvisna od $a$: vsota dolžin vseh robov kocke,
+1. Zapiši predpis funkcije $h$ v splošni obliki ter navedi njen vodilni in konstantni člen.
+2. Kocka ima rob dolžine $a$. Katera od naslednjih količin je kvadratno odvisna od $a$: vsota dolžin vseh robov kocke,
    površina kocke ali prostornina kocke?
 :::
 
 :::{solution} kvadratna-funkcija-index-prepoznavanje-odvisnosti
 :class: dropdown
 
-1. Pri funkciji $f$ je produkt $x \cdot f(x)$ vedno enak $60$, saj je
-   $1 \cdot 60 = 2 \cdot 30 = 3 \cdot 20 = 4 \cdot 15 = 5 \cdot 12$. Funkcija $f$ opisuje obratno sorazmerje.
-
-   Pri funkciji $g$ se vrednost zmanjša za $3$ vsakič, ko se $x$ poveča za $1$. Razlike zaporednih vrednosti so enake,
-   zato je funkcija $g$ linearna.
-
-   Kvadratna je torej funkcija $h$. Razlike njenih zaporednih vrednosti so $3$, $7$, $11$ in $15$. Niso enake, vsaka pa
-   je za $4$ večja od prejšnje. Za kvadratno funkcijo je značilno prav to, da se pri enakih korakih spremenljivke $x$
-   razlike zaporednih vrednosti spreminjajo enakomerno.
-
-2. Predpis kvadratne funkcije v splošni obliki je $h(x) = ax^2 + bx + c$. Iz $h(1) = 0$, $h(2) = 3$ in $h(3) = 10$
+1. Predpis funkcije $h$ v splošni obliki je $h(x) = ax^2 + bx + c$. Iz $h(1) = 0$, $h(2) = 3$ in $h(3) = 10$
    dobimo sistem enačb
 
    $$
@@ -573,7 +559,7 @@ sorazmerje.
    Predpis je $h(x) = 2x^2 - 3x + 1$. Preverimo še preostala stolpca: $h(4) = 32 - 12 + 1 = 21$ in
    $h(5) = 50 - 15 + 1 = 36$. Vodilni člen je $2x^2$, konstantni člen pa $1$.
 
-3. Kocka ima $12$ robov, zato je vsota njihovih dolžin $12a$. Ta odvisnost je linearna. Površino sestavlja $6$
+2. Kocka ima $12$ robov, zato je vsota njihovih dolžin $12a$. Ta odvisnost je linearna. Površino sestavlja $6$
    kvadratov s ploščino $a^2$, zato je površina $6a^2$. Prostornina je $a^3$, kar je potenčna odvisnost s stopnjo $3$.
 
    Od $a$ je kvadratno odvisna le površina kocke.
@@ -585,9 +571,12 @@ sorazmerje.
 Dani sta paraboli z enačbama $y = x^2 - 4x + 3$ in $y = -x^2 + 2x + 3$.
 
 1. Izračunaj temeni in presečišči parabol.
-2. V prvi enačbi nadomesti konstantni člen $3$ z realnim številom $n$. Za katere $n$ imata paraboli
-   $y = x^2 - 4x + n$ in $y = -x^2 + 2x + 3$ dve skupni točki, za katere eno in za katere nobene?
-3. Izračunaj koordinati točke, v kateri se paraboli dotikata.
+2. V prvi enačbi nadomesti konstantni člen $3$ z realnim številom $n$.
+
+   a) Za katere $n$ imata paraboli $y = x^2 - 4x + n$ in $y = -x^2 + 2x + 3$ dve skupni točki, za katere eno in za
+   katere nobene?
+
+   b) Izračunaj koordinati točke, v kateri se paraboli dotikata.
 :::
 
 :::{solution} kvadratna-funkcija-index-dve-paraboli
@@ -611,7 +600,7 @@ Dani sta paraboli z enačbama $y = x^2 - 4x + 3$ in $y = -x^2 + 2x + 3$.
    Dobimo $x_1 = 0$ in $x_2 = 3$. Ordinati izračunamo iz prve enačbe: pri $x = 0$ je $y = 3$, pri $x = 3$ pa
    $y = 9 - 12 + 3 = 0$. Presečišči sta $P_1(0, 3)$ in $P_2(3, 0)$.
 
-2. Enačbi spet izenačimo:
+2. a) Enačbi spet izenačimo:
 
    $$
    x^2 - 4x + n = -x^2 + 2x + 3
@@ -629,7 +618,7 @@ Dani sta paraboli z enačbama $y = x^2 - 4x + 3$ in $y = -x^2 + 2x + 3$.
 
    Rezultat se ujema s prvim delom naloge: pri $n = 3$ imata paraboli dve presečišči.
 
-3. Paraboli se dotikata pri $n = \frac{15}{2}$. Takrat ima enačba $2x^2 - 6x + \frac{9}{2} = 0$ dvojno rešitev
+   b) Paraboli se dotikata pri $n = \frac{15}{2}$. Takrat ima enačba $2x^2 - 6x + \frac{9}{2} = 0$ dvojno rešitev
    $x = \frac{6}{4} = \frac{3}{2}$. Ordinato izračunamo iz druge enačbe:
 
    $$
@@ -797,8 +786,6 @@ kvadratni meter.
 :::{exercise}
 :label: kvadratna-funkcija-index-sistem-neenacb
 
-*Zahtevnejše znanje: sistem kvadratnih neenačb.*
-
 1. Reši sistem neenačb $x^2 \leq x + 6$ in $x(x - 4) > -3$.
 2. Dani sta parabola $y = x^2 + 1$ in premica $y = kx$, kjer je $k$ realno število. Za katere vrednosti $k$ je premica
    mimobežnica parabole, za katere tangenta in za katere sekanta?
@@ -964,86 +951,13 @@ in $q = 0$, da dobiš tri drsnike, nato pa še funkcijo $f(x) = a(x - p)^2 + q$.
 :::
 
 :::{exercise}
-:label: kvadratna-funkcija-index-kemijsko-ravnotezje
-
-Snov $\mathrm{A}$ razpada na snovi $\mathrm{B}$ in $\mathrm{C}$ po reakciji
-$\mathrm{A} \rightleftharpoons \mathrm{B} + \mathrm{C}$. Ko se vzpostavi ravnotežje, velja zakon o vplivu
-koncentracij
-
-$$
-K = \frac{[\mathrm{B}] \cdot [\mathrm{C}]}{[\mathrm{A}]}
-$$
-
-kjer so $[\mathrm{A}]$, $[\mathrm{B}]$ in $[\mathrm{C}]$ ravnotežne koncentracije snovi v $\mathrm{mol/L}$. Pri
-danih pogojih je $K = 0{,}20\,\mathrm{mol/L}$. V posodi je na začetku le snov $\mathrm{A}$ s koncentracijo
-$0{,}40\,\mathrm{mol/L}$. Do ravnotežja razpade $x\,\mathrm{mol/L}$ snovi $\mathrm{A}$.
-
-1. Izrazi ravnotežne koncentracije vseh treh snovi z $x$ in zapiši enačbo, ki ji zadošča $x$.
-2. Izračunaj ravnotežne koncentracije. Pojasni, zakaj ena od rešitev enačbe ni smiselna.
-3. Kolikšen delež snovi $\mathrm{A}$ razpade? Kolikšen delež razpade, če je začetna koncentracija snovi $\mathrm{A}$
-   enaka $1{,}20\,\mathrm{mol/L}$?
-:::
-
-:::{solution} kvadratna-funkcija-index-kemijsko-ravnotezje
-:class: dropdown
-
-1. Ko razpade $x\,\mathrm{mol/L}$ snovi $\mathrm{A}$, nastane po $x\,\mathrm{mol/L}$ snovi $\mathrm{B}$ in
-   $\mathrm{C}$. Ravnotežne koncentracije so
-
-   $$
-   [\mathrm{A}] = 0{,}40 - x, \qquad [\mathrm{B}] = x, \qquad [\mathrm{C}] = x
-   $$
-
-   Vstavimo jih v zakon o vplivu koncentracij:
-
-   $$
-   0{,}20 = \frac{x^2}{0{,}40 - x}
-   $$
-
-   Enačbo pomnožimo z $0{,}40 - x$ in preuredimo v kvadratno enačbo
-
-   $$
-   x^2 + 0{,}20x - 0{,}08 = 0
-   $$
-
-2. Diskriminanta je $D = 0{,}04 + 0{,}32 = 0{,}36$, zato je
-
-   $$
-   x_{1,2} = \frac{-0{,}20 \pm 0{,}60}{2}
-   $$
-
-   Rešitvi sta $x_1 = 0{,}20$ in $x_2 = -0{,}40$. Druga rešitev ni smiselna, ker bi bila koncentracija snovi
-   $\mathrm{B}$ negativna. Velja torej $x = 0{,}20$, zato so ravnotežne koncentracije
-
-   $$
-   [\mathrm{A}] = 0{,}20\,\mathrm{mol/L}, \qquad [\mathrm{B}] = [\mathrm{C}] = 0{,}20\,\mathrm{mol/L}
-   $$
-
-   Preverimo: $\frac{0{,}20 \cdot 0{,}20}{0{,}20} = 0{,}20 = K$.
-
-3. Razpade $0{,}20$ od $0{,}40\,\mathrm{mol/L}$, torej polovica snovi $\mathrm{A}$.
-
-   Pri začetni koncentraciji $1{,}20\,\mathrm{mol/L}$ dobimo enačbo
-
-   $$
-   0{,}20 = \frac{x^2}{1{,}20 - x}
-   $$
-
-   ki jo preuredimo v $x^2 + 0{,}20x - 0{,}24 = 0$. Diskriminanta je $D = 0{,}04 + 0{,}96 = 1$, zato je
-   $x_{1,2} = \frac{-0{,}20 \pm 1}{2}$. Smiselna je le pozitivna rešitev $x = 0{,}40$.
-
-   Razpade $0{,}40$ od $1{,}20\,\mathrm{mol/L}$, torej tretjina snovi $\mathrm{A}$. Pri večji začetni koncentraciji
-   razpade manjši delež snovi.
-:::
-
-:::{exercise}
 :label: kvadratna-funkcija-index-dobicek
 
 Majhna delavnica izdeluje lesene ptičje hišice. Če na teden izdela in proda $x$ hišic, so tedenski prihodki enaki
 $P(x) = 40x - 0{,}5x^2$, tedenski stroški pa $S(x) = 250 + 10x$, oboje v evrih. Prihodki ne rastejo enakomerno, ker
 mora delavnica pri večji količini hišice prodajati ceneje.
 
-1. Zapiši predpis funkcije $D$, ki pove tedenski dobiček delavnice.
+1. Zapiši predpis funkcije $T$, ki pove tedenski dobiček delavnice.
 2. Koliko hišic naj delavnica proda na teden, da bo dobiček največji? Kolikšen je takrat dobiček in po kateri ceni
    proda eno hišico?
 3. Pri koliko prodanih hišicah na teden delavnica posluje z dobičkom?
