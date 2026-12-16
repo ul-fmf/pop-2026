@@ -162,6 +162,8 @@ Kompleksno število $-2 + 3i$ je ena od rešitev kvadratne enačbe $x^2 + 4x + c
 :::{exercise}
 :label: kvadratna-funkcija-index-vieta-vsota
 
+*Izbirno znanje: Vietovi formuli.*
+
 Dana je kvadratna enačba $2x^2 + mx - 5 = 0$, kjer je $m$ realno število.
 
 1. Izračunaj $m$, da bo vsota rešitev enačbe enaka $3$.
@@ -741,6 +743,8 @@ kvadratni meter.
 :::{exercise}
 :label: kvadratna-funkcija-index-sistem-neenacb
 
+*Zahtevnejše znanje: sistem kvadratnih neenačb.*
+
 1. Reši sistem neenačb $x^2 \leq x + 6$ in $x(x - 4) > -3$.
 2. Dani sta parabola $y = x^2 + 1$ in premica $y = kx$, kjer je $k$ realno število. Za katere vrednosti $k$ je premica
    mimobežnica parabole, za katere tangenta in za katere sekanta?
@@ -789,4 +793,321 @@ kvadratni meter.
      $D < 0$ za $k \in (-2, 2)$.
    - Premica je tangenta, ko je $D = 0$, torej za $k = -2$ in $k = 2$.
    - Premica je sekanta, ko je $D > 0$, torej za $k \in (-\infty, -2) \cup (2, \infty)$.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-geogebra-drsniki
+
+Odpri GeoGebro (na primer na spletni strani geogebra.org/graphing). V vnosno vrstico zapiši zaporedoma $a = 1$, $p = 0$
+in $q = 0$, da dobiš tri drsnike, nato pa še funkcijo $f(x) = a(x - p)^2 + q$.
+
+1. Spreminjaj drsnik $a$. Kako predznak in velikost vodilnega koeficienta $a$ vplivata na obliko parabole? Kaj se zgodi
+   pri $a = 0$?
+2. Spreminjaj drsnika $p$ in $q$. Kako se premika parabola? Zapiši koordinati njenega temena.
+3. Z drsniki poišči parabolo s temenom $T(2, -3)$, ki poteka skozi točko $A(0, 5)$. Zapiši njen predpis v temenski
+   obliki in ga preveri z računom.
+4. Razišči, pri katerih predznakih števil $a$ in $q$ ima funkcija ničle. Ugotovitev utemelji z računom.
+:::
+
+:::{solution} kvadratna-funkcija-index-geogebra-drsniki
+:class: dropdown
+
+1. Pri $a > 0$ je parabola odprta navzgor, pri $a < 0$ pa navzdol. Večja kot je absolutna vrednost $a$, ožja je
+   parabola, manjša kot je, širša je parabola. Pri $a = 0$ je $f(x) = q$, graf je vodoravna premica in funkcija ni
+   kvadratna.
+
+2. Ko povečamo $p$, se parabola premakne v desno, ko ga zmanjšamo, v levo. Ko povečamo $q$, se parabola premakne
+   navzgor, ko ga zmanjšamo, navzdol. Oblika parabole se pri tem ne spremeni. Teme je točka $T(p, q)$, saj je izraz
+   $a(x - p)^2$ enak $0$ pri $x = p$.
+
+3. Teme je $T(2, -3)$, zato nastavimo $p = 2$ in $q = -3$. Nato spreminjamo $a$, dokler parabola ne poteka skozi
+   točko $A$, kar se zgodi pri $a = 2$. Preverimo z računom: iz $f(0) = 5$ dobimo
+
+   $$
+   a(0 - 2)^2 - 3 = 5
+   $$
+
+   torej $4a = 8$ in $a = 2$. Predpis je $f(x) = 2(x - 2)^2 - 3$.
+
+4. Opazimo, da ima funkcija ničle, ko imata $a$ in $q$ različna predznaka ali ko je $q = 0$. Ko imata $a$ in $q$ enak
+   predznak, parabola ne seka osi $x$.
+
+   Ničle so rešitve enačbe $a(x - p)^2 + q = 0$ oziroma
+
+   $$
+   (x - p)^2 = -\frac{q}{a}
+   $$
+
+   Leva stran je nenegativna, zato ima enačba realne rešitve natanko tedaj, ko je $-\frac{q}{a} \geq 0$. To velja, ko
+   je $q = 0$ ali ko imata $a$ in $q$ različna predznaka.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-vieta-utemeljitev
+
+*Izbirno znanje: Vietovi formuli.*
+
+1. Kvadratna enačba $ax^2 + bx + c = 0$ ima realni rešitvi $x_1$ in $x_2$. S formulo za rešitve kvadratne enačbe
+   pokaži, da veljata Vietovi formuli $x_1 + x_2 = -\frac{b}{a}$ in $x_1 x_2 = \frac{c}{a}$.
+2. Zapiši kvadratno enačbo z vodilnim koeficientom $2$, ki ima rešitvi $\frac{1}{2}$ in $-3$.
+3. Rešitvi enačbe $x^2 - (m + 3)x + 2m + 2 = 0$ sta $x_1$ in $x_2$. Za katera realna števila $m$ velja
+   $x_1^2 + x_2^2 = 8$?
+:::
+
+:::{solution} kvadratna-funkcija-index-vieta-utemeljitev
+:class: dropdown
+
+1. Rešitvi sta
+
+   $$
+   x_1 = \frac{-b + \sqrt{D}}{2a}, \qquad x_2 = \frac{-b - \sqrt{D}}{2a}
+   $$
+
+   kjer je $D = b^2 - 4ac$. Pri vsoti se korena odštejeta:
+
+   $$
+   x_1 + x_2 = \frac{-b + \sqrt{D} - b - \sqrt{D}}{2a} = \frac{-2b}{2a} = -\frac{b}{a}
+   $$
+
+   Pri produktu v števcu uporabimo razliko kvadratov:
+
+   $$
+   x_1 x_2 = \frac{(-b + \sqrt{D})(-b - \sqrt{D})}{4a^2} = \frac{b^2 - D}{4a^2} = \frac{b^2 - b^2 + 4ac}{4a^2}
+   = \frac{c}{a}
+   $$
+
+   S tem smo pokazali obe Vietovi formuli.
+
+2. Iščemo enačbo $2x^2 + bx + c = 0$. Po Vietovih formulah je
+
+   $$
+   x_1 + x_2 = \frac{1}{2} - 3 = -\frac{5}{2} = -\frac{b}{2}, \qquad x_1 x_2 = \frac{1}{2} \cdot (-3) = -\frac{3}{2}
+   = \frac{c}{2}
+   $$
+
+   Dobimo $b = 5$ in $c = -3$. Iskana enačba je $2x^2 + 5x - 3 = 0$. Preverimo: $2x^2 + 5x - 3 = (2x - 1)(x + 3)$.
+
+3. Po Vietovih formulah je $x_1 + x_2 = m + 3$ in $x_1 x_2 = 2m + 2$. Vsoto kvadratov izrazimo z vsoto in produktom:
+
+   $$
+   x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1 x_2 = (m + 3)^2 - 2(2m + 2) = m^2 + 2m + 5
+   $$
+
+   Iz pogoja $m^2 + 2m + 5 = 8$ dobimo
+
+   $$
+   m^2 + 2m - 3 = (m + 3)(m - 1) = 0
+   $$
+
+   torej $m = -3$ ali $m = 1$. Preverimo še, da sta rešitvi enačbe realni. Diskriminanta je
+
+   $$
+   D = (m + 3)^2 - 4(2m + 2) = m^2 - 2m + 1 = (m - 1)^2 \geq 0
+   $$
+
+   zato sta rešitvi realni pri vsakem $m$. Pri $m = -3$ je enačba $x^2 - 4 = 0$ z rešitvama $\pm 2$, pri $m = 1$ pa
+   $x^2 - 4x + 4 = 0$ z dvojno rešitvijo $2$. V obeh primerih je $x_1^2 + x_2^2 = 4 + 4 = 8$.
+
+   Pogoj velja za $m = -3$ in $m = 1$.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-zlati-rez
+
+Daljico dolžine $1$ razdelimo na daljši del dolžine $x$ in krajši del dolžine $1 - x$ tako, da je razmerje med
+celotno daljico in daljšim delom enako razmerju med daljšim in krajšim delom. Pravimo, da smo daljico razdelili v
+zlatem rezu.
+
+1. Pokaži, da $x$ ustreza enačbi $x^2 + x - 1 = 0$, in izračunaj $x$. Rezultat zaokroži na tri decimalke.
+2. Število $\varphi = \frac{1}{x}$ imenujemo število zlatega reza. Pokaži, da je $\varphi = \frac{1 + \sqrt{5}}{2}$ in
+   da velja $\varphi^2 = \varphi + 1$.
+3. S pomočjo enakosti $\varphi^2 = \varphi + 1$ pokaži, da je $\frac{1}{\varphi} = \varphi - 1$ in
+   $\varphi^3 = 2\varphi + 1$.
+4. Pravokotnik je zlati, če je razmerje med daljšo in krajšo stranico enako $\varphi$. Kako dolga je krajša stranica
+   zlatega pravokotnika z daljšo stranico $20\,\mathrm{cm}$? Ali je list papirja formata A4 z merama
+   $29{,}7\,\mathrm{cm}$ in $21\,\mathrm{cm}$ zlati pravokotnik?
+:::
+
+:::{solution} kvadratna-funkcija-index-zlati-rez
+:class: dropdown
+
+1. Razmerji zapišemo z enačbo
+
+   $$
+   \frac{1}{x} = \frac{x}{1 - x}
+   $$
+
+   Ker sta $x$ in $1 - x$ pozitivna, enačbo pomnožimo z $x(1 - x)$ in dobimo $1 - x = x^2$ oziroma
+   $x^2 + x - 1 = 0$. Diskriminanta je $D = 1 + 4 = 5$, zato je
+
+   $$
+   x_{1,2} = \frac{-1 \pm \sqrt{5}}{2}
+   $$
+
+   Dolžina je pozitivna, zato je $x = \frac{\sqrt{5} - 1}{2} \approx 0{,}618$. Daljši del meri približno $0{,}618$
+   celotne daljice.
+
+2. Izračunamo
+
+   $$
+   \varphi = \frac{1}{x} = \frac{2}{\sqrt{5} - 1} = \frac{2(\sqrt{5} + 1)}{(\sqrt{5} - 1)(\sqrt{5} + 1)}
+   = \frac{2(\sqrt{5} + 1)}{4} = \frac{1 + \sqrt{5}}{2}
+   $$
+
+   Nato preverimo enakost:
+
+   $$
+   \varphi^2 = \frac{1 + 2\sqrt{5} + 5}{4} = \frac{6 + 2\sqrt{5}}{4} = \frac{3 + \sqrt{5}}{2}
+   = \frac{1 + \sqrt{5}}{2} + 1 = \varphi + 1
+   $$
+
+   Število $\varphi \approx 1{,}618$ je torej pozitivna rešitev kvadratne enačbe $\varphi^2 - \varphi - 1 = 0$.
+
+3. Enakost $\varphi^2 = \varphi + 1$ delimo z $\varphi$ in dobimo $\varphi = 1 + \frac{1}{\varphi}$, torej
+   $\frac{1}{\varphi} = \varphi - 1$. Če enakost pomnožimo z $\varphi$, dobimo
+
+   $$
+   \varphi^3 = \varphi^2 + \varphi = (\varphi + 1) + \varphi = 2\varphi + 1
+   $$
+
+4. Krajša stranica je $\frac{20}{\varphi} = 20(\varphi - 1) \approx 20 \cdot 0{,}618 \approx 12{,}4$. Krajša stranica
+   zlatega pravokotnika meri približno $12{,}4\,\mathrm{cm}$.
+
+   Pri listu A4 je razmerje stranic $29{,}7 : 21 \approx 1{,}414$, kar je precej manj od $\varphi \approx 1{,}618$.
+   List A4 ni zlati pravokotnik.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-kemijsko-ravnotezje
+
+Snov $\mathrm{A}$ razpada na snovi $\mathrm{B}$ in $\mathrm{C}$ po reakciji
+$\mathrm{A} \rightleftharpoons \mathrm{B} + \mathrm{C}$. Ko se vzpostavi ravnotežje, velja zakon o vplivu
+koncentracij
+
+$$
+K = \frac{[\mathrm{B}] \cdot [\mathrm{C}]}{[\mathrm{A}]}
+$$
+
+kjer so $[\mathrm{A}]$, $[\mathrm{B}]$ in $[\mathrm{C}]$ ravnotežne koncentracije snovi v $\mathrm{mol/L}$. Pri
+danih pogojih je $K = 0{,}20\,\mathrm{mol/L}$. V posodi je na začetku le snov $\mathrm{A}$ s koncentracijo
+$0{,}40\,\mathrm{mol/L}$. Do ravnotežja razpade $x\,\mathrm{mol/L}$ snovi $\mathrm{A}$.
+
+1. Izrazi ravnotežne koncentracije vseh treh snovi z $x$ in zapiši enačbo, ki ji ustreza $x$.
+2. Izračunaj ravnotežne koncentracije. Pojasni, zakaj ena od rešitev enačbe ni smiselna.
+3. Kolikšen delež snovi $\mathrm{A}$ razpade? Kolikšen delež razpade, če je začetna koncentracija snovi $\mathrm{A}$
+   enaka $1{,}20\,\mathrm{mol/L}$?
+:::
+
+:::{solution} kvadratna-funkcija-index-kemijsko-ravnotezje
+:class: dropdown
+
+1. Ko razpade $x\,\mathrm{mol/L}$ snovi $\mathrm{A}$, nastane po $x\,\mathrm{mol/L}$ snovi $\mathrm{B}$ in
+   $\mathrm{C}$. Ravnotežne koncentracije so
+
+   $$
+   [\mathrm{A}] = 0{,}40 - x, \qquad [\mathrm{B}] = x, \qquad [\mathrm{C}] = x
+   $$
+
+   Vstavimo jih v zakon o vplivu koncentracij:
+
+   $$
+   0{,}20 = \frac{x^2}{0{,}40 - x}
+   $$
+
+   Enačbo pomnožimo z $0{,}40 - x$ in preuredimo v kvadratno enačbo
+
+   $$
+   x^2 + 0{,}20x - 0{,}08 = 0
+   $$
+
+2. Diskriminanta je $D = 0{,}04 + 0{,}32 = 0{,}36$, zato je
+
+   $$
+   x_{1,2} = \frac{-0{,}20 \pm 0{,}60}{2}
+   $$
+
+   Rešitvi sta $x_1 = 0{,}20$ in $x_2 = -0{,}40$. Druga rešitev ni smiselna, ker bi bila koncentracija snovi
+   $\mathrm{B}$ negativna. Velja torej $x = 0{,}20$, zato so ravnotežne koncentracije
+
+   $$
+   [\mathrm{A}] = 0{,}20\,\mathrm{mol/L}, \qquad [\mathrm{B}] = [\mathrm{C}] = 0{,}20\,\mathrm{mol/L}
+   $$
+
+   Preverimo: $\frac{0{,}20 \cdot 0{,}20}{0{,}20} = 0{,}20 = K$.
+
+3. Razpade $0{,}20$ od $0{,}40\,\mathrm{mol/L}$, torej polovica snovi $\mathrm{A}$.
+
+   Pri začetni koncentraciji $1{,}20\,\mathrm{mol/L}$ dobimo enačbo
+
+   $$
+   0{,}20 = \frac{x^2}{1{,}20 - x}
+   $$
+
+   ki jo preuredimo v $x^2 + 0{,}20x - 0{,}24 = 0$. Diskriminanta je $D = 0{,}04 + 0{,}96 = 1$, zato je
+   $x_{1,2} = \frac{-0{,}20 \pm 1}{2}$. Smiselna je le pozitivna rešitev $x = 0{,}40$.
+
+   Razpade $0{,}40$ od $1{,}20\,\mathrm{mol/L}$, torej tretjina snovi $\mathrm{A}$. Pri večji začetni koncentraciji
+   razpade manjši delež snovi.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-dobicek
+
+Majhna delavnica izdeluje lesene ptičje hišice. Če na teden izdela in proda $x$ hišic, so tedenski prihodki enaki
+$P(x) = 40x - 0{,}5x^2$, tedenski stroški pa $S(x) = 250 + 10x$, oboje v evrih. Prihodki ne rastejo enakomerno, ker
+mora delavnica pri večji količini hišice prodajati ceneje.
+
+1. Zapiši predpis funkcije $D$, ki pove tedenski dobiček delavnice.
+2. Koliko hišic naj delavnica proda na teden, da bo dobiček največji? Kolikšen je takrat dobiček in po kakšni ceni
+   proda eno hišico?
+3. Pri koliko prodanih hišicah na teden delavnica posluje z dobičkom?
+4. Pri kateri količini so tedenski prihodki največji? Ali je takrat največji tudi dobiček?
+:::
+
+:::{solution} kvadratna-funkcija-index-dobicek
+:class: dropdown
+
+1. Dobiček je razlika med prihodki in stroški:
+
+   $$
+   D(x) = P(x) - S(x) = 40x - 0{,}5x^2 - 250 - 10x = -0{,}5x^2 + 30x - 250
+   $$
+
+2. Vodilni koeficient je negativen, zato je dobiček največji v temenu:
+
+   $$
+   p = -\frac{30}{2 \cdot (-0{,}5)} = 30, \qquad q = D(30) = -450 + 900 - 250 = 200
+   $$
+
+   Prihodki so takrat $P(30) = 1\,200 - 450 = 750$ €, zato je cena ene hišice $750 : 30 = 25$ €.
+
+   Delavnica naj proda $30$ hišic na teden. Dobiček je takrat $200$ €, hišico pa proda po $25$ €.
+
+3. Delavnica posluje z dobičkom, ko je $D(x) > 0$. Rešimo kvadratno neenačbo
+
+   $$
+   -0{,}5x^2 + 30x - 250 > 0
+   $$
+
+   Pomnožimo jo z $-2$ in pri tem obrnemo neenačaj:
+
+   $$
+   x^2 - 60x + 500 = (x - 10)(x - 50) < 0
+   $$
+
+   Parabola $y = x^2 - 60x + 500$ je odprta navzgor in ima ničli $10$ in $50$, zato je negativna med ničlama.
+
+   Delavnica posluje z dobičkom, če proda več kot $10$ in manj kot $50$ hišic na teden. Pri $10$ ali $50$ hišicah
+   so prihodki enaki stroškom.
+
+4. Prihodki so kvadratna funkcija z negativnim vodilnim koeficientom, zato so največji v temenu:
+
+   $$
+   p = -\frac{40}{2 \cdot (-0{,}5)} = 40
+   $$
+
+   Prihodki so največji pri $40$ hišicah na teden in znašajo $P(40) = 1\,600 - 800 = 800$ €. Dobiček je takrat
+   $D(40) = -800 + 1\,200 - 250 = 150$ €, kar je manj od največjega dobička $200$ €.
+
+   Največji prihodki ne pomenijo največjega dobička, ker z vsako dodatno hišico rastejo tudi stroški.
 :::

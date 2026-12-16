@@ -44,9 +44,17 @@ Državni izpitni center: *Matematika, splošna matura, osnovna raven, jesenski i
 (vir-matura-2026)=
 Državni izpitni center: *Matematika, splošna matura, osnovna raven, spomladanski izpitni rok 2026*. Ljubljana, 2026.
 
+(vir-flowers-2019)=
+Flowers, P. idr.: *Chemistry 2e*. OpenStax, Houston, 2019.
+<https://openstax.org/books/chemistry-2e/pages/13-4-equilibrium-calculations>
+
 (vir-illustrative-2016)=
 Illustrative Mathematics: *Identifying Functions*. Spletna naloga, izpis z dne 4. 5. 2016.
 <https://tasks.illustrativemathematics.org/content-standards/HSF/LE/A/1/tasks/238>
+
+(vir-jakobcic-2014)=
+Jakobčič, A.: *Naloga s številom zlatega reza*. Overleaf, 2014.
+<https://www.overleaf.com/articles/naloga-s-stevilom-zlatega-reza/gdfcbcqrvryj>
 
 (vir-koderman-2017)=
 Koderman, I.: *Kvadratna funkcija*. Interno gradivo, 2017.
@@ -56,3 +64,7 @@ Koderman, I.: *Kvadratna funkcija*. Interno gradivo, 2017.
 Ministrstvo za vzgojo in izobraževanje in Zavod RS za šolstvo: *Učni načrt z didaktičnimi priporočili. Matematika.
 Srednje splošno izobraževanje, gimnazija*. Ljubljana, 2025.
 <https://eportal.mss.edus.si/msswww/datoteke/ucni_nacrti/2026/un-dp-matematika_gim-si-is-dv-kl-ek-ek_si-teh-teh_si-um-um_si.pdf>
+
+(vir-suljic-2018)=
+Šuljić, Š.: *Graf kvadratne funkcije*. GeoGebra, 2018.
+<https://www.geogebra.org/m/kdbky8dh>
