@@ -1,11 +1,40 @@
 # Linearna funkcija
 
+## Povzetek
+
+**Linearna funkcija** ima predpis $f(x) = kx + n$, kjer sta $k$ in $n$ realni števili. Njen graf je premica.
+
+- Število $k$ je **smerni koeficient**. Pri $k > 0$ funkcija narašča, pri $k < 0$ pada, pri $k = 0$ je konstantna.
+  Smerni koeficient premice skozi točki $(x_1, y_1)$ in $(x_2, y_2)$ je
+  $$
+  k = \frac{y_2 - y_1}{x_2 - x_1}
+  $$
+- Število $n = f(0)$ je **začetna vrednost**: graf seka os $y$ v točki $(0, n)$.
+- **Ničla** funkcije je rešitev enačbe $f(x) = 0$: graf seka os $x$ v točki $(x_0, 0)$.
+
+**Oblike enačbe premice:**
+
+- eksplicitna: $y = kx + n$,
+- implicitna: $ax + by + c = 0$,
+- odsekovna: $\frac{x}{m} + \frac{y}{n} = 1$, kjer sta $m$ in $n$ odseka na oseh,
+- skozi točko $(x_1, y_1)$ s smernim koeficientom $k$: $y - y_1 = k(x - x_1)$.
+
+**Lega dveh premic** $y = k_1x + n_1$ in $y = k_2x + n_2$:
+
+- vzporedni sta, če je $k_1 = k_2$ (pri $n_1 = n_2$ sovpadata),
+- pravokotni sta, če je $k_1 \cdot k_2 = -1$,
+- sicer se sekata v eni točki. Njeni koordinati dobimo kot rešitev sistema obeh enačb.
+
+**Linearna enačba** $ax + b = 0$ ima za $a \ne 0$ natanko eno rešitev. Pri **linearni neenačbi** se znak neenakosti
+obrne, kadar obe strani pomnožimo ali delimo z negativnim številom.
+
 ## Predpis in graf
 
 :::{exercise}
 :label: linearna-funkcija-index-nicla
 
-Nariši graf funkcije $f(x) = -\frac{3}{2}x + 3$. Določi njeno ničlo in začetno vrednost.
+Nariši graf funkcije $f(x) = -\frac{3}{2}x + 3$. Določi njeno ničlo in začetno vrednost. Ali točka $T(4, -3)$ leži na
+grafu funkcije $f$? Utemelji.
 :::
 
 :::{solution} linearna-funkcija-index-nicla
@@ -21,18 +50,6 @@ $$
 Dobimo $x = 2$, graf torej poteka skozi točko $(2, 0)$. Skozi obe točki narišemo premico. Smerni koeficient je
 $-\frac{3}{2}$, zato funkcija pada: ko se $x$ poveča za $2$, se vrednost zmanjša za $3$.
 
-Ničla funkcije je $x = 2$, začetna vrednost pa $3$.
-:::
-
-:::{exercise}
-:label: linearna-funkcija-index-tocka-na-grafu
-
-Ali točka $T(4, -3)$ leži na grafu funkcije $f(x) = -\frac{3}{2}x + 3$? Utemelji.
-:::
-
-:::{solution} linearna-funkcija-index-tocka-na-grafu
-:class: dropdown
-
 Točka leži na grafu, če njeni koordinati zadoščata predpisu funkcije. Izračunamo vrednost funkcije pri $x = 4$:
 
 $$
@@ -40,7 +57,10 @@ f(4) = -\frac{3}{2} \cdot 4 + 3 = -6 + 3 = -3
 $$
 
 Dobljena vrednost je enaka drugi koordinati točke $T$, zato točka $T$ leži na grafu funkcije $f$.
+
+Ničla funkcije je $x = 2$, začetna vrednost pa $3$.
 :::
+
 
 :::{exercise}
 :label: linearna-funkcija-index-graf-tabela
@@ -201,215 +221,115 @@ Linearne so funkcije $f$, $h$ in $j$.
 ## Enačba premice
 
 :::{exercise}
-:label: linearna-funkcija-index-premica-dve-tocki
+:label: linearna-funkcija-index-enacba-premice
 
-Zapiši enačbo premice skozi točki $A(-1, 5)$ in $B(3, -3)$.
+Reši naloge o enačbi premice.
+
+- a) Zapiši enačbo premice skozi točki $A(-1, 5)$ in $B(3, -3)$.
+- b) Enačbo premice $4x - 2y + 6 = 0$ zapiši v eksplicitni in v odsekovni obliki.
+- c) Zapiši enačbo premice s smernim koeficientom $-3$, ki poteka skozi točko $T(2, -1)$.
+- d) Zapiši enačbo premice, ki je vzporedna premici $y = \frac{2}{3}x - 1$ in poteka skozi točko $A(6, 5)$.
+- e) Zapiši enačbo premice, ki poteka skozi točko $B(4, 1)$ in je pravokotna na premico $2x + y - 3 = 0$.
+- f) Premica seka os $x$ v točki $A(4, 0)$ in os $y$ v točki $B(0, -3)$. Njeno enačbo zapiši v odsekovni, implicitni in
+  eksplicitni obliki.
 :::
 
-:::{solution} linearna-funkcija-index-premica-dve-tocki
+:::{solution} linearna-funkcija-index-enacba-premice
 :class: dropdown
 
-Najprej izračunamo smerni koeficient:
+- a) Najprej izračunamo smerni koeficient:
 
-$$
-k = \frac{-3 - 5}{3 - (-1)} = \frac{-8}{4} = -2
-$$
+  $$
+  k = \frac{-3 - 5}{3 - (-1)} = \frac{-8}{4} = -2
+  $$
 
-Enačba premice je $y = -2x + n$. Koordinati točke $A$ vstavimo v enačbo:
+  Enačba premice je $y = -2x + n$. Koordinati točke $A$ vstavimo v enačbo: $5 = -2 \cdot (-1) + n$. Dobimo $n = 3$.
+  Za preizkus vstavimo še točko $B$: $-2 \cdot 3 + 3 = -3$, kar se ujema. Enačba premice je $y = -2x + 3$.
 
-$$
-5 = -2 \cdot (-1) + n
-$$
+- b) Eksplicitno obliko dobimo, če enačbo rešimo na $y$: $-2y = -4x - 6$, torej $y = 2x + 3$.
 
-Dobimo $n = 3$. Za preizkus vstavimo še točko $B$: $-2 \cdot 3 + 3 = -3$, kar se ujema.
+  Za odsekovno obliko $\frac{x}{m} + \frac{y}{n} = 1$ potrebujemo presečišči z osema. Pri $y = 0$ dobimo
+  $2x + 3 = 0$, torej $x = -\frac{3}{2}$. Pri $x = 0$ dobimo $y = 3$. Odsekovna oblika je
 
-Enačba premice je $y = -2x + 3$.
+  $$
+  \frac{x}{-\frac{3}{2}} + \frac{y}{3} = 1
+  $$
+
+- c) Enačba premice je $y = -3x + n$. Koordinati točke $T$ vstavimo v enačbo: $-1 = -3 \cdot 2 + n$. Dobimo $n = 5$.
+  Enačba premice je $y = -3x + 5$.
+
+- d) Vzporedni premici imata enaka smerna koeficienta, zato je iskana premica oblike $y = \frac{2}{3}x + n$. Koordinati
+  točke $A$ vstavimo v enačbo: $5 = \frac{2}{3} \cdot 6 + n$, torej $5 = 4 + n$ in $n = 1$. Enačba premice je
+  $y = \frac{2}{3}x + 1$.
+
+- e) Dano premico rešimo na $y$ in dobimo $y = -2x + 3$, torej je njen smerni koeficient $k_1 = -2$. Produkt smernih
+  koeficientov pravokotnih premic je $-1$, zato je $-2 \cdot k_2 = -1$ in $k_2 = \frac{1}{2}$. Iskana premica je oblike
+  $y = \frac{1}{2}x + n$. Koordinati točke $B$ vstavimo v enačbo: $1 = \frac{1}{2} \cdot 4 + n$, torej $n = -1$.
+  Enačba premice je $y = \frac{1}{2}x - 1$.
+
+- f) Odsekovna oblika je $\frac{x}{m} + \frac{y}{n} = 1$, kjer sta $m$ in $n$ odseka na oseh. Tu je $m = 4$ in $n = -3$:
+
+  $$
+  \frac{x}{4} + \frac{y}{-3} = 1
+  $$
+
+  Enačbo pomnožimo z $12$ in dobimo $3x - 4y = 12$, torej implicitna oblika $3x - 4y - 12 = 0$. Eksplicitno obliko
+  dobimo, če enačbo rešimo na $y$: $-4y = -3x + 12$, torej $y = \frac{3}{4}x - 3$. Za preizkus: pri $x = 4$ je
+  $\frac{3}{4} \cdot 4 - 3 = 0$.
+
+  Odsekovna oblika je $\frac{x}{4} + \frac{y}{-3} = 1$, implicitna $3x - 4y - 12 = 0$, eksplicitna pa
+  $y = \frac{3}{4}x - 3$.
 :::
 
-:::{exercise}
-:label: linearna-funkcija-index-oblike-enacbe
-
-Enačbo premice $4x - 2y + 6 = 0$ zapiši v eksplicitni in v odsekovni obliki.
-:::
-
-:::{solution} linearna-funkcija-index-oblike-enacbe
-:class: dropdown
-
-Eksplicitno obliko dobimo, če enačbo rešimo na $y$:
-
-$$
--2y = -4x - 6
-$$
-
-Dobimo $y = 2x + 3$.
-
-Za odsekovno obliko $\frac{x}{m} + \frac{y}{n} = 1$ potrebujemo presečišči z osema. Pri $y = 0$ dobimo
-$2x + 3 = 0$, torej $x = -\frac{3}{2}$. Pri $x = 0$ dobimo $y = 3$. Odsekovna oblika je
-
-$$
-\frac{x}{-\frac{3}{2}} + \frac{y}{3} = 1
-$$
-:::
-
-:::{exercise}
-:label: linearna-funkcija-index-premica-smer-tocka
-
-Zapiši enačbo premice s smernim koeficientom $-3$, ki poteka skozi točko $T(2, -1)$.
-:::
-
-:::{solution} linearna-funkcija-index-premica-smer-tocka
-:class: dropdown
-
-Enačba premice je $y = -3x + n$. Koordinati točke $T$ vstavimo v enačbo:
-
-$$
--1 = -3 \cdot 2 + n
-$$
-
-Dobimo $n = 5$.
-
-Enačba premice je $y = -3x + 5$.
-:::
-
-:::{exercise}
-:label: linearna-funkcija-index-premica-vzporedna
-
-Zapiši enačbo premice, ki je vzporedna premici $y = \frac{2}{3}x - 1$ in poteka skozi točko $A(6, 5)$.
-:::
-
-:::{solution} linearna-funkcija-index-premica-vzporedna
-:class: dropdown
-
-Vzporedni premici imata enaka smerna koeficienta, zato je iskana premica oblike $y = \frac{2}{3}x + n$. Koordinati točke
-$A$ vstavimo v enačbo:
-
-$$
-5 = \frac{2}{3} \cdot 6 + n
-$$
-
-Dobimo $5 = 4 + n$, torej $n = 1$.
-
-Enačba premice je $y = \frac{2}{3}x + 1$.
-:::
-
-:::{exercise}
-:label: linearna-funkcija-index-premica-pravokotna
-
-Zapiši enačbo premice, ki poteka skozi točko $B(4, 1)$ in je pravokotna na premico $2x + y - 3 = 0$.
-:::
-
-:::{solution} linearna-funkcija-index-premica-pravokotna
-:class: dropdown
-
-Dano premico rešimo na $y$ in dobimo $y = -2x + 3$, torej je njen smerni koeficient $k_1 = -2$. Produkt smernih
-koeficientov pravokotnih premic je $-1$:
-
-$$
--2 \cdot k_2 = -1
-$$
-
-Dobimo $k_2 = \frac{1}{2}$. Iskana premica je oblike $y = \frac{1}{2}x + n$. Koordinati točke $B$ vstavimo v enačbo:
-$1 = \frac{1}{2} \cdot 4 + n$, torej $n = -1$.
-
-Enačba premice je $y = \frac{1}{2}x - 1$.
-:::
-
-:::{exercise}
-:label: linearna-funkcija-index-premica-odseka
-
-Premica seka os $x$ v točki $A(4, 0)$ in os $y$ v točki $B(0, -3)$. Njeno enačbo zapiši v odsekovni, implicitni in
-eksplicitni obliki.
-:::
-
-:::{solution} linearna-funkcija-index-premica-odseka
-:class: dropdown
-
-Odsekovna oblika je $\frac{x}{m} + \frac{y}{n} = 1$, kjer sta $m$ in $n$ odseka na oseh. Tu je $m = 4$ in $n = -3$:
-
-$$
-\frac{x}{4} + \frac{y}{-3} = 1
-$$
-
-Enačbo pomnožimo z $12$ in dobimo $3x - 4y = 12$, torej implicitna oblika $3x - 4y - 12 = 0$.
-
-Eksplicitno obliko dobimo, če enačbo rešimo na $y$: $-4y = -3x + 12$, torej $y = \frac{3}{4}x - 3$. Za preizkus: pri
-$x = 4$ je $\frac{3}{4} \cdot 4 - 3 = 0$.
-
-Odsekovna oblika je $\frac{x}{4} + \frac{y}{-3} = 1$, implicitna $3x - 4y - 12 = 0$, eksplicitna pa
-$y = \frac{3}{4}x - 3$.
-:::
 
 ## Lega premic
 
 :::{exercise}
-:label: linearna-funkcija-index-vzporednost-parameter
+:label: linearna-funkcija-index-lega-premic
 
-Za katero vrednost parametra $m$ sta premici $y = (m + 1)x - 2$ in $y = 3x + 5$ vzporedni? Za katero sta pravokotni?
+Reši naloge o legi premic.
+
+- a) Za katero vrednost parametra $m$ sta premici $y = (m + 1)x - 2$ in $y = 3x + 5$ vzporedni? Za katero sta pravokotni?
+- b) Za katero vrednost parametra $a$ sta premici $ax + 2y = 6$ in $3x + y = 3$ vzporedni? Ali v tem primeru sovpadata?
+- c) Pokaži, da je štirikotnik $ABCD$ z oglišči $A(0, 0)$, $B(4, 1)$, $C(5, 5)$ in $D(1, 4)$ paralelogram.
 :::
 
-:::{solution} linearna-funkcija-index-vzporednost-parameter
+:::{solution} linearna-funkcija-index-lega-premic
 :class: dropdown
 
-Smerna koeficienta sta $k_1 = m + 1$ in $k_2 = 3$.
+- a) Smerna koeficienta sta $k_1 = m + 1$ in $k_2 = 3$. Premici sta vzporedni, če imata enaka smerna koeficienta:
+  $m + 1 = 3$, torej $m = 2$. Premici sta pravokotni, če je produkt smernih koeficientov enak $-1$:
 
-Premici sta vzporedni, če imata enaka smerna koeficienta: $m + 1 = 3$, torej $m = 2$.
+  $$
+  (m + 1) \cdot 3 = -1
+  $$
 
-Premici sta pravokotni, če je produkt smernih koeficientov enak $-1$:
+  Dobimo $m + 1 = -\frac{1}{3}$, torej $m = -\frac{4}{3}$. Premici sta vzporedni pri $m = 2$ in pravokotni pri
+  $m = -\frac{4}{3}$.
 
-$$
-(m + 1) \cdot 3 = -1
-$$
+- b) Obe enačbi rešimo na $y$. Iz prve dobimo $y = -\frac{a}{2}x + 3$, iz druge $y = -3x + 3$. Premici sta vzporedni, če
+  imata enaka smerna koeficienta:
 
-Dobimo $m + 1 = -\frac{1}{3}$, torej $m = -\frac{4}{3}$.
+  $$
+  -\frac{a}{2} = -3
+  $$
 
-Premici sta vzporedni pri $m = 2$ in pravokotni pri $m = -\frac{4}{3}$.
-:::
+  Dobimo $a = 6$. Pri tej vrednosti imata obe premici tudi enak začetni člen $3$. Res je pri $a = 6$ prva enačba
+  $6x + 2y = 6$, kar je druga enačba, pomnožena z $2$. Premici sta vzporedni pri $a = 6$ in v tem primeru sovpadata.
 
-:::{exercise}
-:label: linearna-funkcija-index-sovpadanje-parameter
+- c) Štirikotnik je paralelogram, če sta nasprotni stranici vzporedni, torej imata enaka smerna koeficienta.
+  Izračunamo smerne koeficiente stranic:
 
-Za katero vrednost parametra $a$ sta premici $ax + 2y = 6$ in $3x + y = 3$ vzporedni? Ali v tem primeru sovpadata?
-:::
+  $$
+  k_{AB} = \frac{1 - 0}{4 - 0} = \frac{1}{4}, \qquad k_{DC} = \frac{5 - 4}{5 - 1} = \frac{1}{4}
+  $$
 
-:::{solution} linearna-funkcija-index-sovpadanje-parameter
-:class: dropdown
+  $$
+  k_{BC} = \frac{5 - 1}{5 - 4} = 4, \qquad k_{AD} = \frac{4 - 0}{1 - 0} = 4
+  $$
 
-Obe enačbi rešimo na $y$. Iz prve dobimo $y = -\frac{a}{2}x + 3$, iz druge $y = -3x + 3$.
-
-Premici sta vzporedni, če imata enaka smerna koeficienta:
-
-$$
--\frac{a}{2} = -3
-$$
-
-Dobimo $a = 6$. Pri tej vrednosti imata obe premici tudi enak začetni člen $3$. Res je pri $a = 6$ prva enačba
-$6x + 2y = 6$, kar je druga enačba, pomnožena z $2$.
-
-Premici sta vzporedni pri $a = 6$ in v tem primeru sovpadata.
-:::
-
-:::{exercise}
-:label: linearna-funkcija-index-paralelogram
-
-Pokaži, da je štirikotnik $ABCD$ z oglišči $A(0, 0)$, $B(4, 1)$, $C(5, 5)$ in $D(1, 4)$ paralelogram.
-:::
-
-:::{solution} linearna-funkcija-index-paralelogram
-:class: dropdown
-
-Štirikotnik je paralelogram, če sta nasprotni stranici vzporedni, torej imata enaka smerna koeficienta. Izračunamo
-smerne koeficiente stranic:
-
-$$
-k_{AB} = \frac{1 - 0}{4 - 0} = \frac{1}{4}, \qquad k_{DC} = \frac{5 - 4}{5 - 1} = \frac{1}{4}
-$$
-
-$$
-k_{BC} = \frac{5 - 1}{5 - 4} = 4, \qquad k_{AD} = \frac{4 - 0}{1 - 0} = 4
-$$
-
-Velja $k_{AB} = k_{DC}$ in $k_{BC} = k_{AD}$, zato je $AB \parallel DC$ in $BC \parallel AD$. Štirikotnik $ABCD$ ima
-torej dva para vzporednih stranic in je paralelogram.
+  Velja $k_{AB} = k_{DC}$ in $k_{BC} = k_{AD}$, zato je $AB \parallel DC$ in $BC \parallel AD$. Štirikotnik $ABCD$ ima
+  torej dva para vzporednih stranic in je paralelogram.
 :::
 
 ## Linearne enačbe in neenačbe
@@ -613,31 +533,6 @@ Sveča dogori po $16$ urah.
 :::
 
 :::{exercise}
-:label: linearna-funkcija-index-rastlina
-
-Rastlina je bila po $2$ tednih visoka $14\,\mathrm{cm}$, po $5$ tednih pa $26\,\mathrm{cm}$. Predpostavi, da raste
-enakomerno. Zapiši predpis funkcije, ki opisuje višino rastline po $t$ tednih, in izračunaj, kako visoka je po
-$10$ tednih. Kolikšna je bila višina ob začetku opazovanja?
-:::
-
-:::{solution} linearna-funkcija-index-rastlina
-:class: dropdown
-
-Pri enakomerni rasti je višina linearna funkcija časa, $h(t) = kt + n$. Smerni koeficient je prirastek na teden:
-
-$$
-k = \frac{26 - 14}{5 - 2} = 4
-$$
-
-Koordinati prve meritve vstavimo v predpis: $14 = 4 \cdot 2 + n$, torej $n = 6$. Predpis je $h(t) = 4t + 6$.
-
-Po $10$ tednih je $h(10) = 4 \cdot 10 + 6 = 46$. Ob začetku opazovanja ($t = 0$) je $h(0) = 6$.
-
-Višina rastline je $h(t) = 4t + 6$ (v centimetrih). Po $10$ tednih je rastlina visoka $46\,\mathrm{cm}$, ob začetku
-opazovanja pa je bila visoka $6\,\mathrm{cm}$.
-:::
-
-:::{exercise}
 :label: linearna-funkcija-index-model-vrednotenje-voda
 
 Temperaturo vode, ki jo segrevamo v loncu, v prvih minutah opisuje model $T(t) = 20 + 8t$, kjer je $T$ temperatura
@@ -660,4 +555,3 @@ v stopinjah Celzija in $t$ čas v minutah od vklopa.
 Po $5$ minutah je voda segreta na $60^\circ\mathrm{C}$, na $84^\circ\mathrm{C}$ pa po $8$ minutah. Napoved za $15$
 minut ni smiselna, ker model velja le prvih $10$ minut.
 :::
-

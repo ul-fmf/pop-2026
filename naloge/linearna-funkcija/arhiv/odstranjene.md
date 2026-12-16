@@ -235,3 +235,28 @@ Za preizkus vstavimo v drugo enačbo: $3 \cdot 2 - 2 \cdot (-1) = 8$.
 
 Rešitev sistema je $x = 2$, $y = -1$.
 :::
+
+:::{exercise}
+:label: linearna-funkcija-index-rastlina
+
+Rastlina je bila po $2$ tednih visoka $14\,\mathrm{cm}$, po $5$ tednih pa $26\,\mathrm{cm}$. Predpostavi, da raste
+enakomerno. Zapiši predpis funkcije, ki opisuje višino rastline po $t$ tednih, in izračunaj, kako visoka je po
+$10$ tednih. Kolikšna je bila višina ob začetku opazovanja?
+:::
+
+:::{solution} linearna-funkcija-index-rastlina
+:class: dropdown
+
+Pri enakomerni rasti je višina linearna funkcija časa, $h(t) = kt + n$. Smerni koeficient je prirastek na teden:
+
+$$
+k = \frac{26 - 14}{5 - 2} = 4
+$$
+
+Koordinati prve meritve vstavimo v predpis: $14 = 4 \cdot 2 + n$, torej $n = 6$. Predpis je $h(t) = 4t + 6$.
+
+Po $10$ tednih je $h(10) = 4 \cdot 10 + 6 = 46$. Ob začetku opazovanja ($t = 0$) je $h(0) = 6$.
+
+Višina rastline je $h(t) = 4t + 6$ (v centimetrih). Po $10$ tednih je rastlina visoka $46\,\mathrm{cm}$, ob začetku
+opazovanja pa je bila visoka $6\,\mathrm{cm}$.
+:::
