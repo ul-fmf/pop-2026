@@ -2,7 +2,7 @@
 
 ## Formule
 
-### Oblike zapisa kvadratne funkcije
+### Oblike predpisa kvadratne funkcije
 
 Splošna oblika, kjer so $a, b, c \in \mathbb{R}$ in $a \neq 0$:
 
@@ -10,13 +10,15 @@ $$
 f(x) = ax^2 + bx + c
 $$
 
+Število $a$ je vodilni koeficient, $ax^2$ je vodilni člen, $c$ pa konstantni člen.
+
 Temenska oblika, kjer je $T(p, q)$ teme parabole:
 
 $$
 f(x) = a(x - p)^2 + q
 $$
 
-Ničelna oblika, kjer sta $x_1$ in $x_2$ ničli funkcije:
+Razcepna (ničelna) oblika, kjer sta $x_1$ in $x_2$ ničli funkcije:
 
 $$
 f(x) = a(x - x_1)(x - x_2)
@@ -25,10 +27,14 @@ $$
 Iz splošne oblike dobimo temensko obliko z dopolnjevanjem do popolnega kvadrata:
 
 $$
-ax^2 + bx + c = a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2 - 4ac}{4a}
+ax^2 + bx + c = a\left(x + \frac{b}{2a}\right)^2 - \frac{D}{4a}
 $$
 
+kjer je $D = b^2 - 4ac$ diskriminanta.
+
 ### Diskriminanta in ničle
+
+Ničli funkcije $f(x) = ax^2 + bx + c$ sta rešitvi kvadratne enačbe $ax^2 + bx + c = 0$.
 
 Diskriminanta:
 
@@ -36,15 +42,20 @@ $$
 D = b^2 - 4ac
 $$
 
-Ničli kvadratne funkcije:
+Rešitvi kvadratne enačbe:
 
 $$
 x_{1,2} = \frac{-b \pm \sqrt{D}}{2a} = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
 $$
 
-- Če je $D > 0$, ima funkcija dve različni realni ničli.
-- Če je $D = 0$, ima funkcija eno dvojno realno ničlo $x_1 = x_2 = -\frac{b}{2a}$.
-- Če je $D < 0$, funkcija nima realnih ničel.
+- Če je $D > 0$, ima enačba dve različni realni rešitvi, funkcija pa dve različni realni ničli.
+- Če je $D = 0$, ima enačba eno dvojno realno rešitev $x_1 = x_2 = -\frac{b}{2a}$.
+- Če je $D < 0$, enačba nima realnih rešitev, funkcija pa nima realnih ničel. Enačba ima takrat dve konjugirano
+  kompleksni rešitvi:
+
+$$
+x_{1,2} = \frac{-b \pm i\sqrt{-D}}{2a}
+$$
 
 Vietovi formuli:
 
@@ -60,15 +71,30 @@ $$
 p = -\frac{b}{2a}, \qquad q = -\frac{D}{4a} = f(p)
 $$
 
-- Os simetrije parabole je premica $x = p$.
-- Graf seka ordinatno os v točki $(0, c)$, saj je $f(0) = c$.
-- Če je $a > 0$, je parabola odprta navzgor, funkcija ima v temenu najmanjšo vrednost $q$ in njena zaloga vrednosti
-  je $[q, \infty)$.
-- Če je $a < 0$, je parabola odprta navzdol, funkcija ima v temenu največjo vrednost $q$ in njena zaloga vrednosti
-  je $(-\infty, q]$.
+- Simetrijska os parabole je premica $x = p$.
+- Graf seka ordinatno os v točki $(0, c)$, saj je $f(0) = c$. Število $c$ je začetna vrednost funkcije.
+- Če je $a > 0$, je parabola odprta navzgor. Funkcija ima v temenu ekstremno vrednost $q$, ki je njena najmanjša
+  vrednost, zaloga vrednosti je $[q, \infty)$. Funkcija pada na intervalu $(-\infty, p]$ in narašča na intervalu
+  $[p, \infty)$.
+- Če je $a < 0$, je parabola odprta navzdol. Funkcija ima v temenu ekstremno vrednost $q$, ki je njena največja
+  vrednost, zaloga vrednosti je $(-\infty, q]$. Funkcija narašča na intervalu $(-\infty, p]$ in pada na intervalu
+  $[p, \infty)$.
 - Če ima funkcija realni ničli, leži $p$ na sredini med njima: $p = \frac{x_1 + x_2}{2}$.
 
-### Presečišča parabole in premice
+### Kvadratna neenačba
+
+Neenačbo uredimo tako, da je na desni strani $0$, na levi pa kvadratni izraz $ax^2 + bx + c$. Izračunamo ničli
+$x_1 < x_2$ in skiciramo parabolo $y = ax^2 + bx + c$. Če je $a > 0$ in ima parabola dve ničli, velja:
+
+- $ax^2 + bx + c < 0$ za $x \in (x_1, x_2)$, torej med ničlama,
+- $ax^2 + bx + c > 0$ za $x \in (-\infty, x_1) \cup (x_2, \infty)$, torej zunaj ničel.
+
+Pri $a < 0$ je obratno. Pri neenačbah z $\leq$ ali $\geq$ k rešitvam dodamo še ničli.
+
+Rešitve sistema neenačb so števila, ki ustrezajo vsem neenačbam hkrati, zato je množica rešitev sistema presek množic
+rešitev posameznih neenačb.
+
+### Presečišča parabole s premico ali drugo parabolo
 
 Presečišča parabole $y = ax^2 + bx + c$ in premice $y = kx + n$ dobimo, ko rešimo enačbo
 
@@ -82,7 +108,10 @@ Glede na diskriminanto $D$ te kvadratne enačbe je premica:
 - tangenta (eno dotikališče), če je $D = 0$,
 - mimobežnica (nobenega presečišča), če je $D < 0$.
 
-## Naloga
+Presečišča dveh parabol dobimo enako, tako da izenačimo njuna predpisa. Če imata paraboli različna vodilna
+koeficienta, dobimo kvadratno enačbo in o številu skupnih točk spet odloča njena diskriminanta.
+
+## Naloge
 
 :::{exercise}
 :label: kvadratna-funkcija-index-diskriminanta-preglednica
@@ -161,8 +190,6 @@ Kompleksno število $-2 + 3i$ je ena od rešitev kvadratne enačbe $x^2 + 4x + c
 
 :::{exercise}
 :label: kvadratna-funkcija-index-vieta-vsota
-
-*Izbirno znanje: Vietovi formuli.*
 
 Dana je kvadratna enačba $2x^2 + mx - 5 = 0$, kjer je $m$ realno število.
 
@@ -844,8 +871,6 @@ in $q = 0$, da dobiš tri drsnike, nato pa še funkcijo $f(x) = a(x - p)^2 + q$.
 
 :::{exercise}
 :label: kvadratna-funkcija-index-vieta-utemeljitev
-
-*Izbirno znanje: Vietovi formuli.*
 
 1. Kvadratna enačba $ax^2 + bx + c = 0$ ima realni rešitvi $x_1$ in $x_2$. S formulo za rešitve kvadratne enačbe
    pokaži, da veljata Vietovi formuli $x_1 + x_2 = -\frac{b}{a}$ in $x_1 x_2 = \frac{c}{a}$.
