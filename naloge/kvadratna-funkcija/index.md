@@ -460,3 +460,333 @@ $$
 
 Tovornjak je lahko visok največ $4{,}2\,\mathrm{m}$.
 :::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-prepoznavanje-odvisnosti
+
+V preglednici so vrednosti treh funkcij. Ena od njih je linearna, ena je kvadratna, ena pa opisuje obratno
+sorazmerje.
+
+| $x$ | $1$ | $2$ | $3$ | $4$ | $5$ |
+| --- | --- | --- | --- | --- | --- |
+| $f(x)$ | $60$ | $30$ | $20$ | $15$ | $12$ |
+| $g(x)$ | $14$ | $11$ | $8$ | $5$ | $2$ |
+| $h(x)$ | $0$ | $3$ | $10$ | $21$ | $36$ |
+
+1. Ugotovi, katera funkcija je linearna, katera je kvadratna in katera opisuje obratno sorazmerje. Odgovor utemelji.
+2. Zapiši predpis kvadratne funkcije iz preglednice v splošni obliki ter navedi njen vodilni in konstantni člen.
+3. Kocka ima rob dolžine $a$. Katera od naslednjih količin je kvadratno odvisna od $a$: vsota dolžin vseh robov kocke,
+   površina kocke ali prostornina kocke?
+:::
+
+:::{solution} kvadratna-funkcija-index-prepoznavanje-odvisnosti
+:class: dropdown
+
+1. Pri funkciji $f$ je produkt $x \cdot f(x)$ vedno enak $60$, saj je
+   $1 \cdot 60 = 2 \cdot 30 = 3 \cdot 20 = 4 \cdot 15 = 5 \cdot 12$. Funkcija $f$ opisuje obratno sorazmerje.
+
+   Pri funkciji $g$ se vrednost zmanjša za $3$ vsakič, ko se $x$ poveča za $1$. Razlike zaporednih vrednosti so enake,
+   zato je funkcija $g$ linearna.
+
+   Kvadratna je torej funkcija $h$. Razlike njenih zaporednih vrednosti so $3$, $7$, $11$ in $15$. Niso enake, vsaka pa
+   je za $4$ večja od prejšnje. Za kvadratno funkcijo je značilno prav to, da se pri enakih korakih spremenljivke $x$
+   razlike zaporednih vrednosti spreminjajo enakomerno.
+
+2. Predpis kvadratne funkcije v splošni obliki je $h(x) = ax^2 + bx + c$. Iz $h(1) = 0$, $h(2) = 3$ in $h(3) = 10$
+   dobimo sistem enačb
+
+   $$
+   \begin{aligned}
+   a + b + c &= 0 \\
+   4a + 2b + c &= 3 \\
+   9a + 3b + c &= 10
+   \end{aligned}
+   $$
+
+   Prvo enačbo odštejemo od druge in drugo od tretje:
+
+   $$
+   \begin{aligned}
+   3a + b &= 3 \\
+   5a + b &= 7
+   \end{aligned}
+   $$
+
+   Ko enačbi odštejemo, dobimo $2a = 4$, torej $a = 2$. Nato izračunamo $b = 3 - 6 = -3$ in $c = 0 - 2 + 3 = 1$.
+
+   Predpis je $h(x) = 2x^2 - 3x + 1$. Preverimo še preostala stolpca: $h(4) = 32 - 12 + 1 = 21$ in
+   $h(5) = 50 - 15 + 1 = 36$. Vodilni člen je $2x^2$, konstantni člen pa $1$.
+
+3. Kocka ima $12$ robov, zato je vsota njihovih dolžin $12a$. Ta odvisnost je linearna. Površino sestavlja $6$
+   kvadratov s ploščino $a^2$, zato je površina $6a^2$. Prostornina je $a^3$, kar je potenčna odvisnost s stopnjo $3$.
+
+   Od $a$ je kvadratno odvisna le površina kocke.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-dve-paraboli
+
+Dani sta paraboli z enačbama $y = x^2 - 4x + 3$ in $y = -x^2 + 2x + 3$.
+
+1. Izračunaj temeni in presečišči parabol.
+2. V prvi enačbi konstantni člen $3$ nadomestimo z realnim številom $n$. Za katere $n$ imata paraboli
+   $y = x^2 - 4x + n$ in $y = -x^2 + 2x + 3$ dve skupni točki, za katere eno in za katere nobene?
+3. Izračunaj koordinati točke, v kateri se paraboli dotikata.
+:::
+
+:::{solution} kvadratna-funkcija-index-dve-paraboli
+:class: dropdown
+
+1. Abscisa temena prve parabole je $p = \frac{4}{2} = 2$, ordinata pa $q = 4 - 8 + 3 = -1$. Teme je $T_1(2, -1)$. Pri
+   drugi paraboli je $p = -\frac{2}{-2} = 1$ in $q = -1 + 2 + 3 = 4$, zato je teme $T_2(1, 4)$.
+
+   V presečiščih imata paraboli enaki ordinati:
+
+   $$
+   x^2 - 4x + 3 = -x^2 + 2x + 3
+   $$
+
+   Preuredimo v
+
+   $$
+   2x^2 - 6x = 2x(x - 3) = 0
+   $$
+
+   Dobimo $x_1 = 0$ in $x_2 = 3$. Ordinati izračunamo iz prve enačbe: pri $x = 0$ je $y = 3$, pri $x = 3$ pa
+   $y = 9 - 12 + 3 = 0$. Presečišči sta $P_1(0, 3)$ in $P_2(3, 0)$.
+
+2. Enačbi spet izenačimo:
+
+   $$
+   x^2 - 4x + n = -x^2 + 2x + 3
+   $$
+
+   Dobimo kvadratno enačbo $2x^2 - 6x + n - 3 = 0$. Število skupnih točk je odvisno od njene diskriminante:
+
+   $$
+   D = (-6)^2 - 4 \cdot 2 \cdot (n - 3) = 60 - 8n
+   $$
+
+   - Paraboli imata dve skupni točki, če je $D > 0$, torej za $n < \frac{15}{2}$.
+   - Paraboli imata eno skupno točko, če je $D = 0$, torej za $n = \frac{15}{2}$.
+   - Paraboli nimata skupnih točk, če je $D < 0$, torej za $n > \frac{15}{2}$.
+
+   Rezultat se ujema s prvim delom naloge: pri $n = 3$ imata paraboli dve presečišči.
+
+3. Paraboli se dotikata pri $n = \frac{15}{2}$. Takrat ima enačba $2x^2 - 6x + \frac{9}{2} = 0$ dvojno rešitev
+   $x = \frac{6}{4} = \frac{3}{2}$. Ordinato izračunamo iz druge enačbe:
+
+   $$
+   y = -\frac{9}{4} + 3 + 3 = \frac{15}{4}
+   $$
+
+   Paraboli se dotikata v točki $P\left(\frac{3}{2}, \frac{15}{4}\right)$.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-met-zoge
+
+Nina stoji na igrišču in vrže žogo navpično navzgor. Višino žoge nad tlemi v metrih opisuje funkcija
+$h(t) = -5t^2 + 9t + 2$, kjer je $t$ čas v sekundah od trenutka, ko žoga zapusti Ninine roke.
+
+1. Na kateri višini žoga zapusti Ninine roke?
+2. Kdaj doseže žoga največjo višino in kolikšna je ta višina?
+3. Koliko časa je žoga več kot $4{,}8\,\mathrm{m}$ nad tlemi?
+4. Čez koliko časa žoga pade na tla?
+5. Izračunaj $h(3)$ in presodi, ali je rezultat smiseln. Za katere čase $t$ lahko model uporabimo? Navedi še en
+   razlog, zakaj se lahko dejanska višina žoge razlikuje od izračunane.
+:::
+
+:::{solution} kvadratna-funkcija-index-met-zoge
+:class: dropdown
+
+1. Žoga zapusti roke ob času $t = 0$. Ker je $h(0) = 2$, je takrat na višini $2\,\mathrm{m}$.
+
+2. Vodilni koeficient je negativen, zato funkcija doseže največjo vrednost v temenu:
+
+   $$
+   p = -\frac{9}{2 \cdot (-5)} = 0{,}9, \qquad q = h(0{,}9) = -4{,}05 + 8{,}1 + 2 = 6{,}05
+   $$
+
+   Žoga doseže največjo višino $6{,}05\,\mathrm{m}$ po $0{,}9\,\mathrm{s}$.
+
+3. Rešimo kvadratno neenačbo $h(t) > 4{,}8$:
+
+   $$
+   -5t^2 + 9t + 2 > 4{,}8
+   $$
+
+   Preuredimo jo v $5t^2 - 9t + 2{,}8 < 0$. Diskriminanta je $D = 81 - 56 = 25$, zato sta ničli leve strani
+
+   $$
+   t_{1,2} = \frac{9 \pm 5}{10}
+   $$
+
+   torej $t_1 = 0{,}4$ in $t_2 = 1{,}4$. Parabola $y = 5t^2 - 9t + 2{,}8$ je odprta navzgor, zato je leva stran neenačbe
+   negativna med ničlama, to je za $t \in (0{,}4; 1{,}4)$.
+
+   Žoga je več kot $4{,}8\,\mathrm{m}$ nad tlemi $1\,\mathrm{s}$.
+
+4. Na tleh je višina žoge enaka $0$, zato rešimo enačbo $-5t^2 + 9t + 2 = 0$. Diskriminanta je $D = 81 + 40 = 121$, zato
+   je
+
+   $$
+   t_{1,2} = \frac{-9 \pm 11}{-10}
+   $$
+
+   Dobimo $t_1 = -0{,}2$ in $t_2 = 2$. Negativna rešitev ni smiselna, ker čas merimo od trenutka meta.
+
+   Žoga pade na tla čez $2\,\mathrm{s}$.
+
+5. Izračunamo $h(3) = -45 + 27 + 2 = -16$. Rezultat ni smiseln, ker bi bila žoga $16\,\mathrm{m}$ pod tlemi. Ob času
+   $t = 3$ je žoga že padla na tla in model ne velja več. Uporabimo ga lahko le od meta do padca na tla, torej za
+   $t \in [0, 2]$.
+
+   Dejanska višina se lahko razlikuje od izračunane, ker model ne upošteva zračnega upora.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-tri-oblike
+
+Kvadratna funkcija $f$ ima pri $x = -1$ ekstremno vrednost $8$, ena od njenih ničel pa je $1$.
+
+1. Zapiši predpis funkcije $f$ v temenski, splošni in razcepni (ničelni) obliki.
+2. Ali je ekstremna vrednost največja ali najmanjša vrednost funkcije? Zapiši zalogo vrednosti funkcije.
+3. Na katerem intervalu funkcija narašča in na katerem pada?
+4. Za katera realna števila $x$ so vrednosti funkcije pozitivne?
+:::
+
+:::{solution} kvadratna-funkcija-index-tri-oblike
+:class: dropdown
+
+1. Funkcija doseže ekstremno vrednost v temenu, zato je teme $T(-1, 8)$. Temenska oblika je
+
+   $$
+   f(x) = a(x + 1)^2 + 8
+   $$
+
+   Ker je $1$ ničla, je $f(1) = 0$:
+
+   $$
+   a \cdot 2^2 + 8 = 0
+   $$
+
+   Dobimo $4a = -8$ in $a = -2$. Temenska oblika je $f(x) = -2(x + 1)^2 + 8$.
+
+   Splošno obliko dobimo, ko kvadrat razvijemo:
+
+   $$
+   f(x) = -2(x^2 + 2x + 1) + 8 = -2x^2 - 4x + 6
+   $$
+
+   Za razcepno obliko potrebujemo še drugo ničlo. Teme leži na sredini med ničlama, zato je druga ničla enako daleč
+   od $-1$ kot prva, le na drugi strani: $x_2 = -1 - 2 = -3$. Razcepna oblika je
+
+   $$
+   f(x) = -2(x - 1)(x + 3)
+   $$
+
+   Preverimo: $-2(x - 1)(x + 3) = -2(x^2 + 2x - 3) = -2x^2 - 4x + 6$.
+
+2. Vodilni koeficient je negativen, zato je parabola odprta navzdol. Ekstremna vrednost $8$ je največja vrednost
+   funkcije, zaloga vrednosti pa je $(-\infty, 8]$.
+
+3. Parabola je odprta navzdol in ima teme pri $x = -1$. Levo od temena graf narašča, desno od njega pada. Funkcija
+   narašča na intervalu $(-\infty, -1]$ in pada na intervalu $[-1, \infty)$.
+
+4. Parabola je odprta navzdol, zato so vrednosti funkcije pozitivne med ničlama $-3$ in $1$. Vrednosti funkcije so
+   pozitivne za $x \in (-3, 1)$.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-pasnik
+
+Kmet želi ob ravnem bregu reke ograditi pravokoten pašnik. Ob reki ograje ne potrebuje, za preostale tri stranice pa
+ima na voljo $200\,\mathrm{m}$ ograje. Meter ograje stane $8$ €. Na pašniku bo posejal travo, ki stane $0{,}30$ € za
+kvadratni meter.
+
+1. Naj bo $x$ dolžina stranice pašnika, ki je pravokotna na reko. Zapiši ploščino pašnika kot funkcijo $x$. Za katere
+   vrednosti $x$ je ta funkcija smiselna?
+2. Kako dolgi naj bosta stranici pašnika, da bo njegova ploščina največja? Kolikšna je ta ploščina?
+3. Koliko bo kmet plačal za ograjo in travo, če bo ogradil pašnik z največjo ploščino?
+:::
+
+:::{solution} kvadratna-funkcija-index-pasnik
+:class: dropdown
+
+1. Dve stranici pašnika sta pravokotni na reko in merita $x$, tretja stranica je vzporedna z reko. Za vse tri
+   stranice porabimo $200\,\mathrm{m}$ ograje, zato je stranica ob reki dolga $200 - 2x$. Ploščina pašnika je
+
+   $$
+   P(x) = x(200 - 2x) = -2x^2 + 200x
+   $$
+
+   Obe stranici morata biti pozitivni, zato je $x > 0$ in $200 - 2x > 0$. Funkcija je smiselna za $x \in (0, 100)$.
+
+2. Ploščina je kvadratna funkcija z negativnim vodilnim koeficientom, zato je največja v temenu:
+
+   $$
+   p = -\frac{200}{2 \cdot (-2)} = 50, \qquad q = P(50) = 50 \cdot 100 = 5\,000
+   $$
+
+   Stranici, pravokotni na reko, merita $50\,\mathrm{m}$, stranica ob reki pa $200 - 100 = 100\,\mathrm{m}$.
+   Pašnik z največjo ploščino meri $50\,\mathrm{m}$ krat $100\,\mathrm{m}$, njegova ploščina pa je
+   $5\,000\,\mathrm{m}^2$.
+
+3. Ograja stane $200 \cdot 8 = 1\,600$ €, trava pa $5\,000 \cdot 0{,}30 = 1\,500$ €. Skupaj je to $3\,100$ €.
+
+   Kmet bo za ograjo in travo plačal $3\,100$ €.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-sistem-neenacb
+
+1. Reši sistem neenačb $x^2 \leq x + 6$ in $x(x - 4) > -3$.
+2. Dani sta parabola $y = x^2 + 1$ in premica $y = kx$, kjer je $k$ realno število. Za katere vrednosti $k$ je premica
+   mimobežnica parabole, za katere tangenta in za katere sekanta?
+:::
+
+:::{solution} kvadratna-funkcija-index-sistem-neenacb
+:class: dropdown
+
+1. Rešitve sistema so tista števila, ki ustrezajo obema neenačbama hkrati. Obe neenačbi sta kvadratni neenačbi,
+   zato vsako rešimo posebej s pomočjo parabole.
+
+   Prvo neenačbo preuredimo v
+
+   $$
+   x^2 - x - 6 = (x - 3)(x + 2) \leq 0
+   $$
+
+   Parabola $y = x^2 - x - 6$ je odprta navzgor in ima ničli $-2$ in $3$, zato je med ničlama negativna. Prvi
+   neenačbi ustrezajo števila $x \in [-2, 3]$.
+
+   Drugo neenačbo preuredimo v
+
+   $$
+   x^2 - 4x + 3 = (x - 1)(x - 3) > 0
+   $$
+
+   Parabola $y = x^2 - 4x + 3$ je odprta navzgor in ima ničli $1$ in $3$, zato je pozitivna levo od manjše in desno od
+   večje ničle. Drugi neenačbi ustrezajo števila $x \in (-\infty, 1) \cup (3, \infty)$.
+
+   Obema neenačbama ustrezajo števila, ki so v obeh množicah. Število $3$ ustreza le prvi neenačbi. Rešitev sistema je
+   $x \in [-2, 1)$.
+
+2. Predpisa izenačimo:
+
+   $$
+   x^2 + 1 = kx
+   $$
+
+   Dobimo kvadratno enačbo $x^2 - kx + 1 = 0$. Njena diskriminanta je
+
+   $$
+   D = k^2 - 4 = (k - 2)(k + 2)
+   $$
+
+   - Premica je mimobežnica, ko je $D < 0$. Parabola $y = k^2 - 4$ je odprta navzgor in ima ničli $-2$ in $2$, zato je
+     $D < 0$ za $k \in (-2, 2)$.
+   - Premica je tangenta, ko je $D = 0$, torej za $k = -2$ in $k = 2$.
+   - Premica je sekanta, ko je $D > 0$, torej za $k \in (-\infty, -2) \cup (2, \infty)$.
+:::
