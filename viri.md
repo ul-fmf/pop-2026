@@ -52,10 +52,6 @@ Flowers, P. idr.: *Chemistry 2e*. OpenStax, Houston, 2019.
 Illustrative Mathematics: *Identifying Functions*. Spletna naloga, izpis z dne 4. 5. 2016.
 <https://tasks.illustrativemathematics.org/content-standards/HSF/LE/A/1/tasks/238>
 
-(vir-jakobcic-2014)=
-Jakobčič, A.: *Naloga s številom zlatega reza*. Overleaf, 2014.
-<https://www.overleaf.com/articles/naloga-s-stevilom-zlatega-reza/gdfcbcqrvryj>
-
 (vir-koderman-2017)=
 Koderman, I.: *Kvadratna funkcija*. Interno gradivo, 2017.
 <https://evica.splet.arnes.si/files/2017/09/KvafunSku.pdf>

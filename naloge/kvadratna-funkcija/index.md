@@ -24,13 +24,30 @@ $$
 f(x) = a(x - x_1)(x - x_2)
 $$
 
-Iz splošne oblike dobimo temensko obliko z dopolnjevanjem do popolnega kvadrata:
+Iz splošne oblike dobimo temensko obliko z dopolnjevanjem do popolnega kvadrata. Iz prvih dveh členov izpostavimo $a$
+in izraz v oklepaju dopolnimo do popolnega kvadrata:
 
 $$
-ax^2 + bx + c = a\left(x + \frac{b}{2a}\right)^2 - \frac{D}{4a}
+\begin{aligned}
+ax^2 + bx + c &= a\left(x^2 + \frac{b}{a}x\right) + c
+= a\left(\left(x + \frac{b}{2a}\right)^2 - \frac{b^2}{4a^2}\right) + c \\
+&= a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2}{4a} + c
+= a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2 - 4ac}{4a} \\
+&= a\left(x + \frac{b}{2a}\right)^2 - \frac{D}{4a}
+\end{aligned}
 $$
 
-kjer je $D = b^2 - 4ac$ diskriminanta.
+kjer je $D = b^2 - 4ac$ diskriminanta. Dobljeni izraz primerjamo s temensko obliko $a(x - p)^2 + q$:
+
+$$
+a\left(x - \left(-\frac{b}{2a}\right)\right)^2 + \left(-\frac{D}{4a}\right) = a(x - p)^2 + q
+$$
+
+Od tod preberemo koordinati temena:
+
+$$
+p = -\frac{b}{2a}, \qquad q = -\frac{D}{4a}
+$$
 
 ### Diskriminanta in ničle
 
@@ -50,7 +67,7 @@ $$
 
 - Če je $D > 0$, ima enačba dve različni realni rešitvi, funkcija pa dve različni realni ničli.
 - Če je $D = 0$, ima enačba eno dvojno realno rešitev $x_1 = x_2 = -\frac{b}{2a}$.
-- Če je $D < 0$, enačba nima realnih rešitev, funkcija pa nima realnih ničel. Enačba ima takrat dve konjugirano
+- Če je $D < 0$, enačba nima realnih rešitev, funkcija pa nima realnih ničel. Enačba ima takrat dve konjugirani
   kompleksni rešitvi:
 
 $$
@@ -116,14 +133,14 @@ koeficienta, dobimo kvadratno enačbo in o številu skupnih točk spet odloča n
 :::{exercise}
 :label: kvadratna-funkcija-index-diskriminanta-preglednica
 
-Za vsako kvadratno enačbo v preglednici izračunaj diskriminanto in poišči vse rešitve, tudi kompleksne. Rezultate
-vpiši v preglednico.
+Dopolni preglednico. Za vsako kvadratno enačbo najprej z diskriminanto ugotovi, koliko realnih rešitev ima, nato
+pa zapiši njene rešitve. Če enačba nima realnih rešitev, zapiši kompleksni rešitvi.
 
-| Enačba | Diskriminanta | Rešitve |
-| --- | --- | --- |
-| $x^2 + 8x + 16 = 0$ | | |
-| $x^2 + 2x - 15 = 0$ | | |
-| $x^2 - 4x + 13 = 0$ | | |
+| Enačba | $D$ | Število realnih rešitev | Rešitve |
+| --- | --- | --- | --- |
+| $x^2 + 8x + 16 = 0$ | | | |
+| $x^2 + 2x - 15 = 0$ | | | |
+| $x^2 - 4x + 13 = 0$ | | | |
 :::
 
 :::{solution} kvadratna-funkcija-index-diskriminanta-preglednica
@@ -135,14 +152,15 @@ Diskriminanto izračunamo po formuli $D = b^2 - 4ac$, rešitve pa po formuli $x_
   Do enakega rezultata pridemo, če opazimo, da je leva stran popolni kvadrat $(x + 4)^2$.
 - Pri enačbi $x^2 + 2x - 15 = 0$ je $D = 4 + 60 = 64$, zato je $x_{1,2} = \frac{-2 \pm 8}{2}$ in rešitvi sta
   $x_1 = 3$ in $x_2 = -5$.
-- Pri enačbi $x^2 - 4x + 13 = 0$ je $D = 16 - 52 = -36$. Ker je $\sqrt{-36} = 6i$, sta rešitvi kompleksni:
+- Pri enačbi $x^2 - 4x + 13 = 0$ je $D = 16 - 52 = -36 < 0$, zato enačba nima realnih rešitev. Ker je
+  $\sqrt{-36} = 6i$, sta rešitvi kompleksni:
   $x_{1,2} = \frac{4 \pm 6i}{2} = 2 \pm 3i$.
 
-| Enačba | Diskriminanta | Rešitve |
-| --- | --- | --- |
-| $x^2 + 8x + 16 = 0$ | $0$ | $x_1 = x_2 = -4$ |
-| $x^2 + 2x - 15 = 0$ | $64$ | $x_1 = 3$, $x_2 = -5$ |
-| $x^2 - 4x + 13 = 0$ | $-36$ | $x_1 = 2 + 3i$, $x_2 = 2 - 3i$ |
+| Enačba | $D$ | Število realnih rešitev | Rešitve |
+| --- | --- | --- | --- |
+| $x^2 + 8x + 16 = 0$ | $0$ | ena (dvojna) | $x_1 = x_2 = -4$ |
+| $x^2 + 2x - 15 = 0$ | $64$ | dve | $x_1 = 3$, $x_2 = -5$ |
+| $x^2 - 4x + 13 = 0$ | $-36$ | nobene | $x_1 = 2 + 3i$, $x_2 = 2 - 3i$ |
 :::
 
 :::{exercise}
@@ -163,7 +181,7 @@ Kompleksno število $-2 + 3i$ je ena od rešitev kvadratne enačbe $x^2 + 4x + c
    (-2 + 3i)^2 = 4 - 12i + 9i^2 = -5 - 12i
    $$
 
-   Enačba se glasi
+   Dobimo enačbo
 
    $$
    -5 - 12i + 4(-2 + 3i) + c = 0
@@ -176,7 +194,7 @@ Kompleksno število $-2 + 3i$ je ena od rešitev kvadratne enačbe $x^2 + 4x + c
    x_{1,2} = \frac{-4 \pm 6i}{2} = -2 \pm 3i
    $$
 
-   Druga rešitev je $-2 - 3i$. Je konjugirana prvi rešitvi, kar velja za vsako kvadratno enačbo z realnimi
+   Druga rešitev je $-2 - 3i$. Konjugirana je prvi rešitvi, kar velja za vsako kvadratno enačbo z realnimi
    koeficienti in negativno diskriminanto.
 
 2. Enačba nima realnih rešitev, ko je diskriminanta negativna:
@@ -226,43 +244,49 @@ Dana je kvadratna enačba $2x^2 + mx - 5 = 0$, kjer je $m$ realno število.
 :::{exercise}
 :label: kvadratna-funkcija-index-temenska-oblika
 
-Dana je kvadratna funkcija $f(x) = 4x^2 - 4x - 3$. Izračunaj ničli, koordinati temena in začetno vrednost funkcije
-ter nariši njen graf. Funkcijo zapiši še v temenski obliki.
+Dana je kvadratna funkcija $f(x) = 4x^2 - 4x - 3$.
+
+1. V katerih točkah graf funkcije seka abscisno in ordinatno os?
+2. Določi teme parabole in predpis funkcije zapiši v temenski obliki.
+3. Nariši graf funkcije.
 :::
 
 :::{solution} kvadratna-funkcija-index-temenska-oblika
 :class: dropdown
 
-Ničli sta rešitvi enačbe $4x^2 - 4x - 3 = 0$. Diskriminanta je $D = 16 + 48 = 64$, zato je
+1. Graf seka abscisno os v ničlah funkcije, ki sta rešitvi enačbe $4x^2 - 4x - 3 = 0$. Diskriminanta je
+   $D = 16 + 48 = 64$, zato je
 
-$$
-x_{1,2} = \frac{4 \pm 8}{8}
-$$
+   $$
+   x_{1,2} = \frac{4 \pm 8}{8}
+   $$
 
-Ničli sta $x_1 = \frac{3}{2}$ in $x_2 = -\frac{1}{2}$.
+   Ničli sta $x_1 = \frac{3}{2}$ in $x_2 = -\frac{1}{2}$. Ordinatno os graf seka pri začetni vrednosti
+   $f(0) = -3$.
 
-Koordinati temena sta
+   Graf seka abscisno os v točkah $A\left(-\frac{1}{2}, 0\right)$ in $B\left(\frac{3}{2}, 0\right)$, ordinatno os
+   pa v točki $C(0, -3)$.
 
-$$
-p = -\frac{b}{2a} = \frac{4}{8} = \frac{1}{2}, \qquad q = f\left(\frac{1}{2}\right) = 1 - 2 - 3 = -4
-$$
+2. Koordinati temena sta
 
-Teme je $T\left(\frac{1}{2}, -4\right)$. Začetna vrednost je $f(0) = -3$.
+   $$
+   p = -\frac{b}{2a} = \frac{4}{8} = \frac{1}{2}, \qquad q = f\left(\frac{1}{2}\right) = 1 - 2 - 3 = -4
+   $$
 
-Vodilni koeficient je pozitiven, zato je parabola odprta navzgor. Graf narišemo skozi ničli, teme in začetno
-vrednost:
+   Teme je $T\left(\frac{1}{2}, -4\right)$, temenska oblika pa je
 
-```{image} slike/index-temenska-oblika-resitev.svg
-:alt: Parabola, odprta navzgor, z označenima ničlama A in B, temenom T in presečiščem C z osjo y.
-:width: 60%
-:align: center
-```
+   $$
+   f(x) = 4\left(x - \frac{1}{2}\right)^2 - 4
+   $$
 
-Temenska oblika je
+3. Vodilni koeficient je pozitiven, zato je parabola odprta navzgor. Graf narišemo skozi točke $A$, $B$ in $C$ ter
+   teme $T$:
 
-$$
-f(x) = 4\left(x - \frac{1}{2}\right)^2 - 4
-$$
+   ```{image} slike/index-temenska-oblika-resitev.svg
+   :alt: Parabola, odprta navzgor, z označenima ničlama A in B, temenom T in presečiščem C z osjo y.
+   :width: 60%
+   :align: center
+   ```
 :::
 
 :::{exercise}
@@ -306,31 +330,34 @@ Koeficienta sta $a = -\frac{1}{2}$ in $c = 4$, teme parabole pa je $T\left(-1, \
 :::{exercise}
 :label: kvadratna-funkcija-index-maksimum-parameter
 
-1. Dana je kvadratna funkcija $f(x) = -x^2 + 6x - 7$. Izračunaj ničli funkcije in točko, v kateri funkcija doseže
-   največjo vrednost. Zapiši zalogo vrednosti funkcije.
-2. Določi realno število $b$, da bo funkcija $g(x) = -2x^2 + bx + 2026$ dosegla največjo vrednost pri $x = 3$.
+Dana je kvadratna funkcija $f(x) = -x^2 + 6x - 7$.
+
+1. Za katera realna števila $x$ je $f(x) = 0$?
+2. Kolikšna je največja vrednost funkcije $f$ in pri katerem $x$ jo doseže? Kakšna je zaloga vrednosti funkcije?
+3. Graf funkcije $g(x) = -2x^2 + bx + 2026$ ima isto simetrijsko os kot graf funkcije $f$. Določi realno število $b$.
 :::
 
 :::{solution} kvadratna-funkcija-index-maksimum-parameter
 :class: dropdown
 
-1. Ničli sta rešitvi enačbe $-x^2 + 6x - 7 = 0$ oziroma $x^2 - 6x + 7 = 0$. Diskriminanta je $D = 36 - 28 = 8$, zato
-   je
+1. Rešimo enačbo $-x^2 + 6x - 7 = 0$ oziroma $x^2 - 6x + 7 = 0$. Diskriminanta je $D = 36 - 28 = 8$, zato je
 
    $$
    x_{1,2} = \frac{6 \pm \sqrt{8}}{2} = \frac{6 \pm 2\sqrt{2}}{2} = 3 \pm \sqrt{2}
    $$
 
-   Vodilni koeficient je negativen, zato je parabola odprta navzdol in funkcija doseže največjo vrednost v temenu:
+   Velja $f(x) = 0$ za $x = 3 - \sqrt{2}$ in $x = 3 + \sqrt{2}$.
+
+2. Vodilni koeficient je negativen, zato je parabola odprta navzdol in funkcija doseže največjo vrednost v temenu:
 
    $$
    p = -\frac{6}{2 \cdot (-1)} = 3, \qquad q = f(3) = -9 + 18 - 7 = 2
    $$
 
-   Funkcija doseže največjo vrednost $2$ v točki $T(3, 2)$. Zaloga vrednosti je $(-\infty, 2]$.
+   Največja vrednost funkcije je $2$, doseže jo pri $x = 3$. Zaloga vrednosti je $(-\infty, 2]$.
 
-2. Funkcija $g$ ima negativen vodilni koeficient, zato doseže največjo vrednost v temenu. Abscisa temena mora biti
-   enaka $3$:
+3. Simetrijska os grafa funkcije $f$ je premica $x = 3$, ki gre skozi teme. Simetrijska os grafa funkcije $g$ gre skozi
+   njegovo teme, zato mora biti abscisa temena funkcije $g$ enaka $3$:
 
    $$
    -\frac{b}{2 \cdot (-2)} = \frac{b}{4} = 3
@@ -455,7 +482,7 @@ ničlama $-1$ in $3$.
 
 Predor ima v prečnem prerezu obliko parabole. Ob tleh je širok $6\,\mathrm{m}$, na sredini pa visok $5\,\mathrm{m}$.
 Kako visok je lahko tovornjak s pravokotnim prečnim prerezom, ki je širok $2{,}4\,\mathrm{m}$, da lahko zapelje skozi
-predor po njegovi sredini? Na sliki je enota na oseh $1\,\mathrm{m}$.
+predor po njegovi sredini? Enota na oseh je $1\,\mathrm{m}$.
 
 ```{image} slike/index-predor-tovornjak.svg
 :alt: Prečni prerez predora v obliki parabole nad osjo x, simetričen glede na os y. Pod parabolo je pravokotnik, ki ponazarja prečni prerez tovornjaka.
@@ -558,7 +585,7 @@ sorazmerje.
 Dani sta paraboli z enačbama $y = x^2 - 4x + 3$ in $y = -x^2 + 2x + 3$.
 
 1. Izračunaj temeni in presečišči parabol.
-2. V prvi enačbi konstantni člen $3$ nadomestimo z realnim številom $n$. Za katere $n$ imata paraboli
+2. V prvi enačbi nadomesti konstantni člen $3$ z realnim številom $n$. Za katere $n$ imata paraboli
    $y = x^2 - 4x + n$ in $y = -x^2 + 2x + 3$ dve skupni točki, za katere eno in za katere nobene?
 3. Izračunaj koordinati točke, v kateri se paraboli dotikata.
 :::
@@ -622,7 +649,7 @@ $h(t) = -5t^2 + 9t + 2$, kjer je $t$ čas v sekundah od trenutka, ko žoga zapus
 2. Kdaj doseže žoga največjo višino in kolikšna je ta višina?
 3. Koliko časa je žoga več kot $4{,}8\,\mathrm{m}$ nad tlemi?
 4. Čez koliko časa žoga pade na tla?
-5. Izračunaj $h(3)$ in presodi, ali je rezultat smiseln. Za katere čase $t$ lahko model uporabimo? Navedi še en
+5. Izračunaj $h(3)$ in presodi, ali je rezultat smiseln. Za katere vrednosti $t$ je model smiseln? Navedi še en
    razlog, zakaj se lahko dejanska višina žoge razlikuje od izračunane.
 :::
 
@@ -755,16 +782,16 @@ kvadratni meter.
 2. Ploščina je kvadratna funkcija z negativnim vodilnim koeficientom, zato je največja v temenu:
 
    $$
-   p = -\frac{200}{2 \cdot (-2)} = 50, \qquad q = P(50) = 50 \cdot 100 = 5\,000
+   p = -\frac{200}{2 \cdot (-2)} = 50, \qquad q = P(50) = 50 \cdot 100 = 5000
    $$
 
    Stranici, pravokotni na reko, merita $50\,\mathrm{m}$, stranica ob reki pa $200 - 100 = 100\,\mathrm{m}$.
-   Pašnik z največjo ploščino meri $50\,\mathrm{m}$ krat $100\,\mathrm{m}$, njegova ploščina pa je
-   $5\,000\,\mathrm{m}^2$.
+   Pašnik z največjo ploščino ima stranici $50\,\mathrm{m}$ in $100\,\mathrm{m}$, njegova ploščina pa je
+   $5000\,\mathrm{m}^2$.
 
-3. Ograja stane $200 \cdot 8 = 1\,600$ €, trava pa $5\,000 \cdot 0{,}30 = 1\,500$ €. Skupaj je to $3\,100$ €.
+3. Ograja stane $200 \cdot 8 = 1600$ €, trava pa $5000 \cdot 0{,}30 = 1500$ €. Skupaj je to $3100$ €.
 
-   Kmet bo za ograjo in travo plačal $3\,100$ €.
+   Kmet bo za ograjo in travo plačal $3100$ €.
 :::
 
 :::{exercise}
@@ -780,8 +807,8 @@ kvadratni meter.
 :::{solution} kvadratna-funkcija-index-sistem-neenacb
 :class: dropdown
 
-1. Rešitve sistema so tista števila, ki ustrezajo obema neenačbama hkrati. Obe neenačbi sta kvadratni neenačbi,
-   zato vsako rešimo posebej s pomočjo parabole.
+1. Rešitve sistema so tista števila, ki ustrezajo obema neenačbama hkrati. Obe neenačbi sta kvadratni,
+   zato vsako rešimo posebej s parabolo.
 
    Prvo neenačbo preuredimo v
 
@@ -840,11 +867,11 @@ in $q = 0$, da dobiš tri drsnike, nato pa še funkcijo $f(x) = a(x - p)^2 + q$.
 :class: dropdown
 
 1. Pri $a > 0$ je parabola odprta navzgor, pri $a < 0$ pa navzdol. Večja kot je absolutna vrednost $a$, ožja je
-   parabola, manjša kot je, širša je parabola. Pri $a = 0$ je $f(x) = q$, graf je vodoravna premica in funkcija ni
+   parabola; manjša kot je, širša je. Pri $a = 0$ je $f(x) = q$, graf je vodoravna premica in funkcija ni
    kvadratna.
 
-2. Ko povečamo $p$, se parabola premakne v desno, ko ga zmanjšamo, v levo. Ko povečamo $q$, se parabola premakne
-   navzgor, ko ga zmanjšamo, navzdol. Oblika parabole se pri tem ne spremeni. Teme je točka $T(p, q)$, saj je izraz
+2. Ko povečamo $p$, se parabola premakne v desno, ko ga zmanjšamo, pa v levo. Ko povečamo $q$, se parabola premakne
+   navzgor, ko ga zmanjšamo, pa navzdol. Oblika parabole se pri tem ne spremeni. Teme je točka $T(p, q)$, saj je izraz
    $a(x - p)^2$ enak $0$ pri $x = p$.
 
 3. Teme je $T(2, -3)$, zato nastavimo $p = 2$ in $q = -3$. Nato spreminjamo $a$, dokler parabola ne poteka skozi
@@ -937,72 +964,6 @@ in $q = 0$, da dobiš tri drsnike, nato pa še funkcijo $f(x) = a(x - p)^2 + q$.
 :::
 
 :::{exercise}
-:label: kvadratna-funkcija-index-zlati-rez
-
-Daljico dolžine $1$ razdelimo na daljši del dolžine $x$ in krajši del dolžine $1 - x$ tako, da je razmerje med
-celotno daljico in daljšim delom enako razmerju med daljšim in krajšim delom. Pravimo, da smo daljico razdelili v
-zlatem rezu.
-
-1. Pokaži, da $x$ ustreza enačbi $x^2 + x - 1 = 0$, in izračunaj $x$. Rezultat zaokroži na tri decimalke.
-2. Število $\varphi = \frac{1}{x}$ imenujemo število zlatega reza. Pokaži, da je $\varphi = \frac{1 + \sqrt{5}}{2}$ in
-   da velja $\varphi^2 = \varphi + 1$.
-3. S pomočjo enakosti $\varphi^2 = \varphi + 1$ pokaži, da je $\frac{1}{\varphi} = \varphi - 1$ in
-   $\varphi^3 = 2\varphi + 1$.
-4. Pravokotnik je zlati, če je razmerje med daljšo in krajšo stranico enako $\varphi$. Kako dolga je krajša stranica
-   zlatega pravokotnika z daljšo stranico $20\,\mathrm{cm}$? Ali je list papirja formata A4 z merama
-   $29{,}7\,\mathrm{cm}$ in $21\,\mathrm{cm}$ zlati pravokotnik?
-:::
-
-:::{solution} kvadratna-funkcija-index-zlati-rez
-:class: dropdown
-
-1. Razmerji zapišemo z enačbo
-
-   $$
-   \frac{1}{x} = \frac{x}{1 - x}
-   $$
-
-   Ker sta $x$ in $1 - x$ pozitivna, enačbo pomnožimo z $x(1 - x)$ in dobimo $1 - x = x^2$ oziroma
-   $x^2 + x - 1 = 0$. Diskriminanta je $D = 1 + 4 = 5$, zato je
-
-   $$
-   x_{1,2} = \frac{-1 \pm \sqrt{5}}{2}
-   $$
-
-   Dolžina je pozitivna, zato je $x = \frac{\sqrt{5} - 1}{2} \approx 0{,}618$. Daljši del meri približno $0{,}618$
-   celotne daljice.
-
-2. Izračunamo
-
-   $$
-   \varphi = \frac{1}{x} = \frac{2}{\sqrt{5} - 1} = \frac{2(\sqrt{5} + 1)}{(\sqrt{5} - 1)(\sqrt{5} + 1)}
-   = \frac{2(\sqrt{5} + 1)}{4} = \frac{1 + \sqrt{5}}{2}
-   $$
-
-   Nato preverimo enakost:
-
-   $$
-   \varphi^2 = \frac{1 + 2\sqrt{5} + 5}{4} = \frac{6 + 2\sqrt{5}}{4} = \frac{3 + \sqrt{5}}{2}
-   = \frac{1 + \sqrt{5}}{2} + 1 = \varphi + 1
-   $$
-
-   Število $\varphi \approx 1{,}618$ je torej pozitivna rešitev kvadratne enačbe $\varphi^2 - \varphi - 1 = 0$.
-
-3. Enakost $\varphi^2 = \varphi + 1$ delimo z $\varphi$ in dobimo $\varphi = 1 + \frac{1}{\varphi}$, torej
-   $\frac{1}{\varphi} = \varphi - 1$. Če enakost pomnožimo z $\varphi$, dobimo
-
-   $$
-   \varphi^3 = \varphi^2 + \varphi = (\varphi + 1) + \varphi = 2\varphi + 1
-   $$
-
-4. Krajša stranica je $\frac{20}{\varphi} = 20(\varphi - 1) \approx 20 \cdot 0{,}618 \approx 12{,}4$. Krajša stranica
-   zlatega pravokotnika meri približno $12{,}4\,\mathrm{cm}$.
-
-   Pri listu A4 je razmerje stranic $29{,}7 : 21 \approx 1{,}414$, kar je precej manj od $\varphi \approx 1{,}618$.
-   List A4 ni zlati pravokotnik.
-:::
-
-:::{exercise}
 :label: kvadratna-funkcija-index-kemijsko-ravnotezje
 
 Snov $\mathrm{A}$ razpada na snovi $\mathrm{B}$ in $\mathrm{C}$ po reakciji
@@ -1017,7 +978,7 @@ kjer so $[\mathrm{A}]$, $[\mathrm{B}]$ in $[\mathrm{C}]$ ravnotežne koncentraci
 danih pogojih je $K = 0{,}20\,\mathrm{mol/L}$. V posodi je na začetku le snov $\mathrm{A}$ s koncentracijo
 $0{,}40\,\mathrm{mol/L}$. Do ravnotežja razpade $x\,\mathrm{mol/L}$ snovi $\mathrm{A}$.
 
-1. Izrazi ravnotežne koncentracije vseh treh snovi z $x$ in zapiši enačbo, ki ji ustreza $x$.
+1. Izrazi ravnotežne koncentracije vseh treh snovi z $x$ in zapiši enačbo, ki ji zadošča $x$.
 2. Izračunaj ravnotežne koncentracije. Pojasni, zakaj ena od rešitev enačbe ni smiselna.
 3. Kolikšen delež snovi $\mathrm{A}$ razpade? Kolikšen delež razpade, če je začetna koncentracija snovi $\mathrm{A}$
    enaka $1{,}20\,\mathrm{mol/L}$?
@@ -1083,7 +1044,7 @@ $P(x) = 40x - 0{,}5x^2$, tedenski stroški pa $S(x) = 250 + 10x$, oboje v evrih.
 mora delavnica pri večji količini hišice prodajati ceneje.
 
 1. Zapiši predpis funkcije $D$, ki pove tedenski dobiček delavnice.
-2. Koliko hišic naj delavnica proda na teden, da bo dobiček največji? Kolikšen je takrat dobiček in po kakšni ceni
+2. Koliko hišic naj delavnica proda na teden, da bo dobiček največji? Kolikšen je takrat dobiček in po kateri ceni
    proda eno hišico?
 3. Pri koliko prodanih hišicah na teden delavnica posluje z dobičkom?
 4. Pri kateri količini so tedenski prihodki največji? Ali je takrat največji tudi dobiček?
@@ -1104,7 +1065,7 @@ mora delavnica pri večji količini hišice prodajati ceneje.
    p = -\frac{30}{2 \cdot (-0{,}5)} = 30, \qquad q = D(30) = -450 + 900 - 250 = 200
    $$
 
-   Prihodki so takrat $P(30) = 1\,200 - 450 = 750$ €, zato je cena ene hišice $750 : 30 = 25$ €.
+   Prihodki so takrat $P(30) = 1200 - 450 = 750$ €, zato je cena ene hišice $750 : 30 = 25$ €.
 
    Delavnica naj proda $30$ hišic na teden. Dobiček je takrat $200$ €, hišico pa proda po $25$ €.
 
@@ -1131,8 +1092,8 @@ mora delavnica pri večji količini hišice prodajati ceneje.
    p = -\frac{40}{2 \cdot (-0{,}5)} = 40
    $$
 
-   Prihodki so največji pri $40$ hišicah na teden in znašajo $P(40) = 1\,600 - 800 = 800$ €. Dobiček je takrat
-   $D(40) = -800 + 1\,200 - 250 = 150$ €, kar je manj od največjega dobička $200$ €.
+   Prihodki so največji pri $40$ hišicah na teden in znašajo $P(40) = 1600 - 800 = 800$ €. Dobiček je takrat
+   $D(40) = -800 + 1200 - 250 = 150$ €, kar je manj od največjega dobička $200$ €.
 
    Največji prihodki ne pomenijo največjega dobička, ker z vsako dodatno hišico rastejo tudi stroški.
 :::
