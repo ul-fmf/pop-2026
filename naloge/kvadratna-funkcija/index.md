@@ -2,7 +2,7 @@
 
 ## Formule
 
-### Oblike zapisa kvadratne funkcije
+### Oblike predpisa kvadratne funkcije
 
 Splošna oblika, kjer so $a, b, c \in \mathbb{R}$ in $a \neq 0$:
 
@@ -10,25 +10,48 @@ $$
 f(x) = ax^2 + bx + c
 $$
 
+Število $a$ je vodilni koeficient, $ax^2$ je vodilni člen, $c$ pa konstantni člen.
+
 Temenska oblika, kjer je $T(p, q)$ teme parabole:
 
 $$
 f(x) = a(x - p)^2 + q
 $$
 
-Ničelna oblika, kjer sta $x_1$ in $x_2$ ničli funkcije:
+Razcepna (ničelna) oblika, kjer sta $x_1$ in $x_2$ ničli funkcije:
 
 $$
 f(x) = a(x - x_1)(x - x_2)
 $$
 
-Iz splošne oblike dobimo temensko obliko z dopolnjevanjem do popolnega kvadrata:
+Iz splošne oblike dobimo temensko obliko z dopolnjevanjem do popolnega kvadrata. Iz prvih dveh členov izpostavimo $a$
+in izraz v oklepaju dopolnimo do popolnega kvadrata:
 
 $$
-ax^2 + bx + c = a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2 - 4ac}{4a}
+\begin{aligned}
+ax^2 + bx + c &= a\left(x^2 + \frac{b}{a}x\right) + c
+= a\left(\left(x + \frac{b}{2a}\right)^2 - \frac{b^2}{4a^2}\right) + c \\
+&= a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2}{4a} + c
+= a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2 - 4ac}{4a} \\
+&= a\left(x + \frac{b}{2a}\right)^2 - \frac{D}{4a}
+\end{aligned}
+$$
+
+kjer je $D = b^2 - 4ac$ diskriminanta. Dobljeni izraz primerjamo s temensko obliko $a(x - p)^2 + q$:
+
+$$
+a\left(x - \left(-\frac{b}{2a}\right)\right)^2 + \left(-\frac{D}{4a}\right) = a(x - p)^2 + q
+$$
+
+Od tod preberemo koordinati temena:
+
+$$
+p = -\frac{b}{2a}, \qquad q = -\frac{D}{4a}
 $$
 
 ### Diskriminanta in ničle
+
+Ničli funkcije $f(x) = ax^2 + bx + c$ sta rešitvi kvadratne enačbe $ax^2 + bx + c = 0$.
 
 Diskriminanta:
 
@@ -36,15 +59,20 @@ $$
 D = b^2 - 4ac
 $$
 
-Ničli kvadratne funkcije:
+Rešitvi kvadratne enačbe:
 
 $$
 x_{1,2} = \frac{-b \pm \sqrt{D}}{2a} = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
 $$
 
-- Če je $D > 0$, ima funkcija dve različni realni ničli.
-- Če je $D = 0$, ima funkcija eno dvojno realno ničlo $x_1 = x_2 = -\frac{b}{2a}$.
-- Če je $D < 0$, funkcija nima realnih ničel.
+- Če je $D > 0$, ima enačba dve različni realni rešitvi, funkcija pa dve različni realni ničli.
+- Če je $D = 0$, ima enačba eno dvojno realno rešitev $x_1 = x_2 = -\frac{b}{2a}$.
+- Če je $D < 0$, enačba nima realnih rešitev, funkcija pa nima realnih ničel. Enačba ima takrat dve konjugirani
+  kompleksni rešitvi:
+
+$$
+x_{1,2} = \frac{-b \pm i\sqrt{-D}}{2a}
+$$
 
 Vietovi formuli:
 
@@ -60,15 +88,30 @@ $$
 p = -\frac{b}{2a}, \qquad q = -\frac{D}{4a} = f(p)
 $$
 
-- Os simetrije parabole je premica $x = p$.
-- Graf seka ordinatno os v točki $(0, c)$, saj je $f(0) = c$.
-- Če je $a > 0$, je parabola odprta navzgor, funkcija ima v temenu najmanjšo vrednost $q$ in njena zaloga vrednosti
-  je $[q, \infty)$.
-- Če je $a < 0$, je parabola odprta navzdol, funkcija ima v temenu največjo vrednost $q$ in njena zaloga vrednosti
-  je $(-\infty, q]$.
+- Simetrijska os parabole je premica $x = p$.
+- Graf seka ordinatno os v točki $(0, c)$, saj je $f(0) = c$. Število $c$ je začetna vrednost funkcije.
+- Če je $a > 0$, je parabola odprta navzgor. Funkcija ima v temenu ekstremno vrednost $q$, ki je njena najmanjša
+  vrednost, zaloga vrednosti je $[q, \infty)$. Funkcija pada na intervalu $(-\infty, p]$ in narašča na intervalu
+  $[p, \infty)$.
+- Če je $a < 0$, je parabola odprta navzdol. Funkcija ima v temenu ekstremno vrednost $q$, ki je njena največja
+  vrednost, zaloga vrednosti je $(-\infty, q]$. Funkcija narašča na intervalu $(-\infty, p]$ in pada na intervalu
+  $[p, \infty)$.
 - Če ima funkcija realni ničli, leži $p$ na sredini med njima: $p = \frac{x_1 + x_2}{2}$.
 
-### Presečišča parabole in premice
+### Kvadratna neenačba
+
+Neenačbo uredimo tako, da je na desni strani $0$, na levi pa kvadratni izraz $ax^2 + bx + c$. Izračunamo ničli
+$x_1 < x_2$ in skiciramo parabolo $y = ax^2 + bx + c$. Če je $a > 0$ in ima parabola dve ničli, velja:
+
+- $ax^2 + bx + c < 0$ za $x \in (x_1, x_2)$, torej med ničlama,
+- $ax^2 + bx + c > 0$ za $x \in (-\infty, x_1) \cup (x_2, \infty)$, torej zunaj ničel.
+
+Pri $a < 0$ je obratno. Pri neenačbah z $\leq$ ali $\geq$ k rešitvam dodamo še ničli.
+
+Rešitve sistema neenačb so števila, ki ustrezajo vsem neenačbam hkrati, zato je množica rešitev sistema presek množic
+rešitev posameznih neenačb.
+
+### Presečišča parabole s premico ali drugo parabolo
 
 Presečišča parabole $y = ax^2 + bx + c$ in premice $y = kx + n$ dobimo, ko rešimo enačbo
 
@@ -82,19 +125,22 @@ Glede na diskriminanto $D$ te kvadratne enačbe je premica:
 - tangenta (eno dotikališče), če je $D = 0$,
 - mimobežnica (nobenega presečišča), če je $D < 0$.
 
-## Naloga
+Presečišča dveh parabol dobimo enako, tako da izenačimo njuna predpisa. Če imata paraboli različna vodilna
+koeficienta, dobimo kvadratno enačbo in o številu skupnih točk spet odloča njena diskriminanta.
+
+## Naloge
 
 :::{exercise}
 :label: kvadratna-funkcija-index-diskriminanta-preglednica
 
-Za vsako kvadratno enačbo v preglednici izračunaj diskriminanto in poišči vse rešitve, tudi kompleksne. Rezultate
-vpiši v preglednico.
+Dopolni preglednico. Za vsako kvadratno enačbo najprej z diskriminanto ugotovi, koliko realnih rešitev ima, nato
+pa zapiši njene rešitve. Če enačba nima realnih rešitev, zapiši kompleksni rešitvi.
 
-| Enačba | Diskriminanta | Rešitve |
-| --- | --- | --- |
-| $x^2 + 8x + 16 = 0$ | | |
-| $x^2 + 2x - 15 = 0$ | | |
-| $x^2 - 4x + 13 = 0$ | | |
+| Enačba | $D$ | Število realnih rešitev | Rešitve |
+| --- | --- | --- | --- |
+| $x^2 + 8x + 16 = 0$ | | | |
+| $x^2 + 2x - 15 = 0$ | | | |
+| $x^2 - 4x + 13 = 0$ | | | |
 :::
 
 :::{solution} kvadratna-funkcija-index-diskriminanta-preglednica
@@ -106,14 +152,15 @@ Diskriminanto izračunamo po formuli $D = b^2 - 4ac$, rešitve pa po formuli $x_
   Do enakega rezultata pridemo, če opazimo, da je leva stran popolni kvadrat $(x + 4)^2$.
 - Pri enačbi $x^2 + 2x - 15 = 0$ je $D = 4 + 60 = 64$, zato je $x_{1,2} = \frac{-2 \pm 8}{2}$ in rešitvi sta
   $x_1 = 3$ in $x_2 = -5$.
-- Pri enačbi $x^2 - 4x + 13 = 0$ je $D = 16 - 52 = -36$. Ker je $\sqrt{-36} = 6i$, sta rešitvi kompleksni:
+- Pri enačbi $x^2 - 4x + 13 = 0$ je $D = 16 - 52 = -36 < 0$, zato enačba nima realnih rešitev. Ker je
+  $\sqrt{-36} = 6i$, sta rešitvi kompleksni:
   $x_{1,2} = \frac{4 \pm 6i}{2} = 2 \pm 3i$.
 
-| Enačba | Diskriminanta | Rešitve |
-| --- | --- | --- |
-| $x^2 + 8x + 16 = 0$ | $0$ | $x_1 = x_2 = -4$ |
-| $x^2 + 2x - 15 = 0$ | $64$ | $x_1 = 3$, $x_2 = -5$ |
-| $x^2 - 4x + 13 = 0$ | $-36$ | $x_1 = 2 + 3i$, $x_2 = 2 - 3i$ |
+| Enačba | $D$ | Število realnih rešitev | Rešitve |
+| --- | --- | --- | --- |
+| $x^2 + 8x + 16 = 0$ | $0$ | ena (dvojna) | $x_1 = x_2 = -4$ |
+| $x^2 + 2x - 15 = 0$ | $64$ | dve | $x_1 = 3$, $x_2 = -5$ |
+| $x^2 - 4x + 13 = 0$ | $-36$ | nobene | $x_1 = 2 + 3i$, $x_2 = 2 - 3i$ |
 :::
 
 :::{exercise}
@@ -134,7 +181,7 @@ Kompleksno število $-2 + 3i$ je ena od rešitev kvadratne enačbe $x^2 + 4x + c
    (-2 + 3i)^2 = 4 - 12i + 9i^2 = -5 - 12i
    $$
 
-   Enačba se glasi
+   Dobimo enačbo
 
    $$
    -5 - 12i + 4(-2 + 3i) + c = 0
@@ -147,7 +194,7 @@ Kompleksno število $-2 + 3i$ je ena od rešitev kvadratne enačbe $x^2 + 4x + c
    x_{1,2} = \frac{-4 \pm 6i}{2} = -2 \pm 3i
    $$
 
-   Druga rešitev je $-2 - 3i$. Je konjugirana prvi rešitvi, kar velja za vsako kvadratno enačbo z realnimi
+   Druga rešitev je $-2 - 3i$. Konjugirana je prvi rešitvi, kar velja za vsako kvadratno enačbo z realnimi
    koeficienti in negativno diskriminanto.
 
 2. Enačba nima realnih rešitev, ko je diskriminanta negativna:
@@ -197,43 +244,49 @@ Dana je kvadratna enačba $2x^2 + mx - 5 = 0$, kjer je $m$ realno število.
 :::{exercise}
 :label: kvadratna-funkcija-index-temenska-oblika
 
-Dana je kvadratna funkcija $f(x) = 4x^2 - 4x - 3$. Izračunaj ničli, koordinati temena in začetno vrednost funkcije
-ter nariši njen graf. Funkcijo zapiši še v temenski obliki.
+Dana je kvadratna funkcija $f(x) = 4x^2 - 4x - 3$.
+
+1. V katerih točkah graf funkcije seka abscisno in ordinatno os?
+2. Določi teme parabole in predpis funkcije zapiši v temenski obliki.
+3. Nariši graf funkcije.
 :::
 
 :::{solution} kvadratna-funkcija-index-temenska-oblika
 :class: dropdown
 
-Ničli sta rešitvi enačbe $4x^2 - 4x - 3 = 0$. Diskriminanta je $D = 16 + 48 = 64$, zato je
+1. Graf seka abscisno os v ničlah funkcije, ki sta rešitvi enačbe $4x^2 - 4x - 3 = 0$. Diskriminanta je
+   $D = 16 + 48 = 64$, zato je
 
-$$
-x_{1,2} = \frac{4 \pm 8}{8}
-$$
+   $$
+   x_{1,2} = \frac{4 \pm 8}{8}
+   $$
 
-Ničli sta $x_1 = \frac{3}{2}$ in $x_2 = -\frac{1}{2}$.
+   Ničli sta $x_1 = \frac{3}{2}$ in $x_2 = -\frac{1}{2}$. Ordinatno os graf seka pri začetni vrednosti
+   $f(0) = -3$.
 
-Koordinati temena sta
+   Graf seka abscisno os v točkah $A\left(-\frac{1}{2}, 0\right)$ in $B\left(\frac{3}{2}, 0\right)$, ordinatno os
+   pa v točki $C(0, -3)$.
 
-$$
-p = -\frac{b}{2a} = \frac{4}{8} = \frac{1}{2}, \qquad q = f\left(\frac{1}{2}\right) = 1 - 2 - 3 = -4
-$$
+2. Koordinati temena sta
 
-Teme je $T\left(\frac{1}{2}, -4\right)$. Začetna vrednost je $f(0) = -3$.
+   $$
+   p = -\frac{b}{2a} = \frac{4}{8} = \frac{1}{2}, \qquad q = f\left(\frac{1}{2}\right) = 1 - 2 - 3 = -4
+   $$
 
-Vodilni koeficient je pozitiven, zato je parabola odprta navzgor. Graf narišemo skozi ničli, teme in začetno
-vrednost:
+   Teme je $T\left(\frac{1}{2}, -4\right)$, temenska oblika pa je
 
-```{image} slike/index-temenska-oblika-resitev.svg
-:alt: Parabola, odprta navzgor, z označenima ničlama A in B, temenom T in presečiščem C z osjo y.
-:width: 60%
-:align: center
-```
+   $$
+   f(x) = 4\left(x - \frac{1}{2}\right)^2 - 4
+   $$
 
-Temenska oblika je
+3. Vodilni koeficient je pozitiven, zato je parabola odprta navzgor. Graf narišemo skozi točke $A$, $B$ in $C$ ter
+   teme $T$:
 
-$$
-f(x) = 4\left(x - \frac{1}{2}\right)^2 - 4
-$$
+   ```{image} slike/index-temenska-oblika-resitev.svg
+   :alt: Parabola, odprta navzgor, z označenima ničlama A in B, temenom T in presečiščem C z osjo y.
+   :width: 60%
+   :align: center
+   ```
 :::
 
 :::{exercise}
@@ -277,31 +330,34 @@ Koeficienta sta $a = -\frac{1}{2}$ in $c = 4$, teme parabole pa je $T\left(-1, \
 :::{exercise}
 :label: kvadratna-funkcija-index-maksimum-parameter
 
-1. Dana je kvadratna funkcija $f(x) = -x^2 + 6x - 7$. Izračunaj ničli funkcije in točko, v kateri funkcija doseže
-   največjo vrednost. Zapiši zalogo vrednosti funkcije.
-2. Določi realno število $b$, da bo funkcija $g(x) = -2x^2 + bx + 2026$ dosegla največjo vrednost pri $x = 3$.
+Dana je kvadratna funkcija $f(x) = -x^2 + 6x - 7$.
+
+1. Za katera realna števila $x$ je $f(x) = 0$?
+2. Kolikšna je največja vrednost funkcije $f$ in pri katerem $x$ jo doseže? Kakšna je zaloga vrednosti funkcije?
+3. Graf funkcije $g(x) = -2x^2 + bx + 2026$ ima isto simetrijsko os kot graf funkcije $f$. Določi realno število $b$.
 :::
 
 :::{solution} kvadratna-funkcija-index-maksimum-parameter
 :class: dropdown
 
-1. Ničli sta rešitvi enačbe $-x^2 + 6x - 7 = 0$ oziroma $x^2 - 6x + 7 = 0$. Diskriminanta je $D = 36 - 28 = 8$, zato
-   je
+1. Rešimo enačbo $-x^2 + 6x - 7 = 0$ oziroma $x^2 - 6x + 7 = 0$. Diskriminanta je $D = 36 - 28 = 8$, zato je
 
    $$
    x_{1,2} = \frac{6 \pm \sqrt{8}}{2} = \frac{6 \pm 2\sqrt{2}}{2} = 3 \pm \sqrt{2}
    $$
 
-   Vodilni koeficient je negativen, zato je parabola odprta navzdol in funkcija doseže največjo vrednost v temenu:
+   Velja $f(x) = 0$ za $x = 3 - \sqrt{2}$ in $x = 3 + \sqrt{2}$.
+
+2. Vodilni koeficient je negativen, zato je parabola odprta navzdol in funkcija doseže največjo vrednost v temenu:
 
    $$
    p = -\frac{6}{2 \cdot (-1)} = 3, \qquad q = f(3) = -9 + 18 - 7 = 2
    $$
 
-   Funkcija doseže največjo vrednost $2$ v točki $T(3, 2)$. Zaloga vrednosti je $(-\infty, 2]$.
+   Največja vrednost funkcije je $2$, doseže jo pri $x = 3$. Zaloga vrednosti je $(-\infty, 2]$.
 
-2. Funkcija $g$ ima negativen vodilni koeficient, zato doseže največjo vrednost v temenu. Abscisa temena mora biti
-   enaka $3$:
+3. Simetrijska os grafa funkcije $f$ je premica $x = 3$, ki gre skozi teme. Simetrijska os grafa funkcije $g$ gre skozi
+   njegovo teme, zato mora biti abscisa temena funkcije $g$ enaka $3$:
 
    $$
    -\frac{b}{2 \cdot (-2)} = \frac{b}{4} = 3
@@ -426,7 +482,7 @@ ničlama $-1$ in $3$.
 
 Predor ima v prečnem prerezu obliko parabole. Ob tleh je širok $6\,\mathrm{m}$, na sredini pa visok $5\,\mathrm{m}$.
 Kako visok je lahko tovornjak s pravokotnim prečnim prerezom, ki je širok $2{,}4\,\mathrm{m}$, da lahko zapelje skozi
-predor po njegovi sredini? Na sliki je enota na oseh $1\,\mathrm{m}$.
+predor po njegovi sredini? Enota na oseh je $1\,\mathrm{m}$.
 
 ```{image} slike/index-predor-tovornjak.svg
 :alt: Prečni prerez predora v obliki parabole nad osjo x, simetričen glede na os y. Pod parabolo je pravokotnik, ki ponazarja prečni prerez tovornjaka.
@@ -459,4 +515,499 @@ f(1{,}2) = -\frac{5}{9} \cdot 1{,}44 + 5 = -0{,}8 + 5 = 4{,}2
 $$
 
 Tovornjak je lahko visok največ $4{,}2\,\mathrm{m}$.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-prepoznavanje-odvisnosti
+
+V preglednici so vrednosti kvadratne funkcije $h$.
+
+| $x$ | $1$ | $2$ | $3$ | $4$ | $5$ |
+| --- | --- | --- | --- | --- | --- |
+| $h(x)$ | $0$ | $3$ | $10$ | $21$ | $36$ |
+
+1. Zapiši predpis funkcije $h$ v splošni obliki ter navedi njen vodilni in konstantni člen.
+2. Kocka ima rob dolžine $a$. Katera od naslednjih količin je kvadratno odvisna od $a$: vsota dolžin vseh robov kocke,
+   površina kocke ali prostornina kocke?
+:::
+
+:::{solution} kvadratna-funkcija-index-prepoznavanje-odvisnosti
+:class: dropdown
+
+1. Predpis funkcije $h$ v splošni obliki je $h(x) = ax^2 + bx + c$. Iz $h(1) = 0$, $h(2) = 3$ in $h(3) = 10$
+   dobimo sistem enačb
+
+   $$
+   \begin{aligned}
+   a + b + c &= 0 \\
+   4a + 2b + c &= 3 \\
+   9a + 3b + c &= 10
+   \end{aligned}
+   $$
+
+   Prvo enačbo odštejemo od druge in drugo od tretje:
+
+   $$
+   \begin{aligned}
+   3a + b &= 3 \\
+   5a + b &= 7
+   \end{aligned}
+   $$
+
+   Ko enačbi odštejemo, dobimo $2a = 4$, torej $a = 2$. Nato izračunamo $b = 3 - 6 = -3$ in $c = 0 - 2 + 3 = 1$.
+
+   Predpis je $h(x) = 2x^2 - 3x + 1$. Preverimo še preostala stolpca: $h(4) = 32 - 12 + 1 = 21$ in
+   $h(5) = 50 - 15 + 1 = 36$. Vodilni člen je $2x^2$, konstantni člen pa $1$.
+
+2. Kocka ima $12$ robov, zato je vsota njihovih dolžin $12a$. Ta odvisnost je linearna. Površino sestavlja $6$
+   kvadratov s ploščino $a^2$, zato je površina $6a^2$. Prostornina je $a^3$, kar je potenčna odvisnost s stopnjo $3$.
+
+   Od $a$ je kvadratno odvisna le površina kocke.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-dve-paraboli
+
+Dani sta paraboli z enačbama $y = x^2 - 4x + 3$ in $y = -x^2 + 2x + 3$.
+
+1. Izračunaj temeni in presečišči parabol.
+2. V prvi enačbi nadomesti konstantni člen $3$ z realnim številom $n$.
+
+   a) Za katere $n$ imata paraboli $y = x^2 - 4x + n$ in $y = -x^2 + 2x + 3$ dve skupni točki, za katere eno in za
+   katere nobene?
+
+   b) Izračunaj koordinati točke, v kateri se paraboli dotikata.
+:::
+
+:::{solution} kvadratna-funkcija-index-dve-paraboli
+:class: dropdown
+
+1. Abscisa temena prve parabole je $p = \frac{4}{2} = 2$, ordinata pa $q = 4 - 8 + 3 = -1$. Teme je $T_1(2, -1)$. Pri
+   drugi paraboli je $p = -\frac{2}{-2} = 1$ in $q = -1 + 2 + 3 = 4$, zato je teme $T_2(1, 4)$.
+
+   V presečiščih imata paraboli enaki ordinati:
+
+   $$
+   x^2 - 4x + 3 = -x^2 + 2x + 3
+   $$
+
+   Preuredimo v
+
+   $$
+   2x^2 - 6x = 2x(x - 3) = 0
+   $$
+
+   Dobimo $x_1 = 0$ in $x_2 = 3$. Ordinati izračunamo iz prve enačbe: pri $x = 0$ je $y = 3$, pri $x = 3$ pa
+   $y = 9 - 12 + 3 = 0$. Presečišči sta $P_1(0, 3)$ in $P_2(3, 0)$.
+
+2. a) Enačbi spet izenačimo:
+
+   $$
+   x^2 - 4x + n = -x^2 + 2x + 3
+   $$
+
+   Dobimo kvadratno enačbo $2x^2 - 6x + n - 3 = 0$. Število skupnih točk je odvisno od njene diskriminante:
+
+   $$
+   D = (-6)^2 - 4 \cdot 2 \cdot (n - 3) = 60 - 8n
+   $$
+
+   - Paraboli imata dve skupni točki, če je $D > 0$, torej za $n < \frac{15}{2}$.
+   - Paraboli imata eno skupno točko, če je $D = 0$, torej za $n = \frac{15}{2}$.
+   - Paraboli nimata skupnih točk, če je $D < 0$, torej za $n > \frac{15}{2}$.
+
+   Rezultat se ujema s prvim delom naloge: pri $n = 3$ imata paraboli dve presečišči.
+
+   b) Paraboli se dotikata pri $n = \frac{15}{2}$. Takrat ima enačba $2x^2 - 6x + \frac{9}{2} = 0$ dvojno rešitev
+   $x = \frac{6}{4} = \frac{3}{2}$. Ordinato izračunamo iz druge enačbe:
+
+   $$
+   y = -\frac{9}{4} + 3 + 3 = \frac{15}{4}
+   $$
+
+   Paraboli se dotikata v točki $P\left(\frac{3}{2}, \frac{15}{4}\right)$.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-met-zoge
+
+Nina stoji na igrišču in vrže žogo navpično navzgor. Višino žoge nad tlemi v metrih opisuje funkcija
+$h(t) = -5t^2 + 9t + 2$, kjer je $t$ čas v sekundah od trenutka, ko žoga zapusti Ninine roke.
+
+1. Na kateri višini žoga zapusti Ninine roke?
+2. Kdaj doseže žoga največjo višino in kolikšna je ta višina?
+3. Koliko časa je žoga več kot $4{,}8\,\mathrm{m}$ nad tlemi?
+4. Čez koliko časa žoga pade na tla?
+5. Izračunaj $h(3)$ in presodi, ali je rezultat smiseln. Za katere vrednosti $t$ je model smiseln? Navedi še en
+   razlog, zakaj se lahko dejanska višina žoge razlikuje od izračunane.
+:::
+
+:::{solution} kvadratna-funkcija-index-met-zoge
+:class: dropdown
+
+1. Žoga zapusti roke ob času $t = 0$. Ker je $h(0) = 2$, je takrat na višini $2\,\mathrm{m}$.
+
+2. Vodilni koeficient je negativen, zato funkcija doseže največjo vrednost v temenu:
+
+   $$
+   p = -\frac{9}{2 \cdot (-5)} = 0{,}9, \qquad q = h(0{,}9) = -4{,}05 + 8{,}1 + 2 = 6{,}05
+   $$
+
+   Žoga doseže največjo višino $6{,}05\,\mathrm{m}$ po $0{,}9\,\mathrm{s}$.
+
+3. Rešimo kvadratno neenačbo $h(t) > 4{,}8$:
+
+   $$
+   -5t^2 + 9t + 2 > 4{,}8
+   $$
+
+   Preuredimo jo v $5t^2 - 9t + 2{,}8 < 0$. Diskriminanta je $D = 81 - 56 = 25$, zato sta ničli leve strani
+
+   $$
+   t_{1,2} = \frac{9 \pm 5}{10}
+   $$
+
+   torej $t_1 = 0{,}4$ in $t_2 = 1{,}4$. Parabola $y = 5t^2 - 9t + 2{,}8$ je odprta navzgor, zato je leva stran neenačbe
+   negativna med ničlama, to je za $t \in (0{,}4; 1{,}4)$.
+
+   Žoga je več kot $4{,}8\,\mathrm{m}$ nad tlemi $1\,\mathrm{s}$.
+
+4. Na tleh je višina žoge enaka $0$, zato rešimo enačbo $-5t^2 + 9t + 2 = 0$. Diskriminanta je $D = 81 + 40 = 121$, zato
+   je
+
+   $$
+   t_{1,2} = \frac{-9 \pm 11}{-10}
+   $$
+
+   Dobimo $t_1 = -0{,}2$ in $t_2 = 2$. Negativna rešitev ni smiselna, ker čas merimo od trenutka meta.
+
+   Žoga pade na tla čez $2\,\mathrm{s}$.
+
+5. Izračunamo $h(3) = -45 + 27 + 2 = -16$. Rezultat ni smiseln, ker bi bila žoga $16\,\mathrm{m}$ pod tlemi. Ob času
+   $t = 3$ je žoga že padla na tla in model ne velja več. Uporabimo ga lahko le od meta do padca na tla, torej za
+   $t \in [0, 2]$.
+
+   Dejanska višina se lahko razlikuje od izračunane, ker model ne upošteva zračnega upora.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-tri-oblike
+
+Kvadratna funkcija $f$ ima pri $x = -1$ ekstremno vrednost $8$, ena od njenih ničel pa je $1$.
+
+1. Zapiši predpis funkcije $f$ v temenski, splošni in razcepni (ničelni) obliki.
+2. Ali je ekstremna vrednost največja ali najmanjša vrednost funkcije? Zapiši zalogo vrednosti funkcije.
+3. Na katerem intervalu funkcija narašča in na katerem pada?
+4. Za katera realna števila $x$ so vrednosti funkcije pozitivne?
+:::
+
+:::{solution} kvadratna-funkcija-index-tri-oblike
+:class: dropdown
+
+1. Funkcija doseže ekstremno vrednost v temenu, zato je teme $T(-1, 8)$. Temenska oblika je
+
+   $$
+   f(x) = a(x + 1)^2 + 8
+   $$
+
+   Ker je $1$ ničla, je $f(1) = 0$:
+
+   $$
+   a \cdot 2^2 + 8 = 0
+   $$
+
+   Dobimo $4a = -8$ in $a = -2$. Temenska oblika je $f(x) = -2(x + 1)^2 + 8$.
+
+   Splošno obliko dobimo, ko kvadrat razvijemo:
+
+   $$
+   f(x) = -2(x^2 + 2x + 1) + 8 = -2x^2 - 4x + 6
+   $$
+
+   Za razcepno obliko potrebujemo še drugo ničlo. Teme leži na sredini med ničlama, zato je druga ničla enako daleč
+   od $-1$ kot prva, le na drugi strani: $x_2 = -1 - 2 = -3$. Razcepna oblika je
+
+   $$
+   f(x) = -2(x - 1)(x + 3)
+   $$
+
+   Preverimo: $-2(x - 1)(x + 3) = -2(x^2 + 2x - 3) = -2x^2 - 4x + 6$.
+
+2. Vodilni koeficient je negativen, zato je parabola odprta navzdol. Ekstremna vrednost $8$ je največja vrednost
+   funkcije, zaloga vrednosti pa je $(-\infty, 8]$.
+
+3. Parabola je odprta navzdol in ima teme pri $x = -1$. Levo od temena graf narašča, desno od njega pada. Funkcija
+   narašča na intervalu $(-\infty, -1]$ in pada na intervalu $[-1, \infty)$.
+
+4. Parabola je odprta navzdol, zato so vrednosti funkcije pozitivne med ničlama $-3$ in $1$. Vrednosti funkcije so
+   pozitivne za $x \in (-3, 1)$.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-pasnik
+
+Kmet želi ob ravnem bregu reke ograditi pravokoten pašnik. Ob reki ograje ne potrebuje, za preostale tri stranice pa
+ima na voljo $200\,\mathrm{m}$ ograje. Meter ograje stane $8$ €. Na pašniku bo posejal travo, ki stane $0{,}30$ € za
+kvadratni meter.
+
+1. Naj bo $x$ dolžina stranice pašnika, ki je pravokotna na reko. Zapiši ploščino pašnika kot funkcijo $x$. Za katere
+   vrednosti $x$ je ta funkcija smiselna?
+2. Kako dolgi naj bosta stranici pašnika, da bo njegova ploščina največja? Kolikšna je ta ploščina?
+3. Koliko bo kmet plačal za ograjo in travo, če bo ogradil pašnik z največjo ploščino?
+:::
+
+:::{solution} kvadratna-funkcija-index-pasnik
+:class: dropdown
+
+1. Dve stranici pašnika sta pravokotni na reko in merita $x$, tretja stranica je vzporedna z reko. Za vse tri
+   stranice porabimo $200\,\mathrm{m}$ ograje, zato je stranica ob reki dolga $200 - 2x$. Ploščina pašnika je
+
+   $$
+   P(x) = x(200 - 2x) = -2x^2 + 200x
+   $$
+
+   Obe stranici morata biti pozitivni, zato je $x > 0$ in $200 - 2x > 0$. Funkcija je smiselna za $x \in (0, 100)$.
+
+2. Ploščina je kvadratna funkcija z negativnim vodilnim koeficientom, zato je največja v temenu:
+
+   $$
+   p = -\frac{200}{2 \cdot (-2)} = 50, \qquad q = P(50) = 50 \cdot 100 = 5000
+   $$
+
+   Stranici, pravokotni na reko, merita $50\,\mathrm{m}$, stranica ob reki pa $200 - 100 = 100\,\mathrm{m}$.
+   Pašnik z največjo ploščino ima stranici $50\,\mathrm{m}$ in $100\,\mathrm{m}$, njegova ploščina pa je
+   $5000\,\mathrm{m}^2$.
+
+3. Ograja stane $200 \cdot 8 = 1600$ €, trava pa $5000 \cdot 0{,}30 = 1500$ €. Skupaj je to $3100$ €.
+
+   Kmet bo za ograjo in travo plačal $3100$ €.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-sistem-neenacb
+
+1. Reši sistem neenačb $x^2 \leq x + 6$ in $x(x - 4) > -3$.
+2. Dani sta parabola $y = x^2 + 1$ in premica $y = kx$, kjer je $k$ realno število. Za katere vrednosti $k$ je premica
+   mimobežnica parabole, za katere tangenta in za katere sekanta?
+:::
+
+:::{solution} kvadratna-funkcija-index-sistem-neenacb
+:class: dropdown
+
+1. Rešitve sistema so tista števila, ki ustrezajo obema neenačbama hkrati. Obe neenačbi sta kvadratni,
+   zato vsako rešimo posebej s parabolo.
+
+   Prvo neenačbo preuredimo v
+
+   $$
+   x^2 - x - 6 = (x - 3)(x + 2) \leq 0
+   $$
+
+   Parabola $y = x^2 - x - 6$ je odprta navzgor in ima ničli $-2$ in $3$, zato je med ničlama negativna. Prvi
+   neenačbi ustrezajo števila $x \in [-2, 3]$.
+
+   Drugo neenačbo preuredimo v
+
+   $$
+   x^2 - 4x + 3 = (x - 1)(x - 3) > 0
+   $$
+
+   Parabola $y = x^2 - 4x + 3$ je odprta navzgor in ima ničli $1$ in $3$, zato je pozitivna levo od manjše in desno od
+   večje ničle. Drugi neenačbi ustrezajo števila $x \in (-\infty, 1) \cup (3, \infty)$.
+
+   Obema neenačbama ustrezajo števila, ki so v obeh množicah. Število $3$ ustreza le prvi neenačbi. Rešitev sistema je
+   $x \in [-2, 1)$.
+
+2. Predpisa izenačimo:
+
+   $$
+   x^2 + 1 = kx
+   $$
+
+   Dobimo kvadratno enačbo $x^2 - kx + 1 = 0$. Njena diskriminanta je
+
+   $$
+   D = k^2 - 4 = (k - 2)(k + 2)
+   $$
+
+   - Premica je mimobežnica, ko je $D < 0$. Parabola $y = k^2 - 4$ je odprta navzgor in ima ničli $-2$ in $2$, zato je
+     $D < 0$ za $k \in (-2, 2)$.
+   - Premica je tangenta, ko je $D = 0$, torej za $k = -2$ in $k = 2$.
+   - Premica je sekanta, ko je $D > 0$, torej za $k \in (-\infty, -2) \cup (2, \infty)$.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-geogebra-drsniki
+
+Odpri GeoGebro (na primer na spletni strani geogebra.org/graphing). V vnosno vrstico zapiši zaporedoma $a = 1$, $p = 0$
+in $q = 0$, da dobiš tri drsnike, nato pa še funkcijo $f(x) = a(x - p)^2 + q$.
+
+1. Spreminjaj drsnik $a$. Kako predznak in velikost vodilnega koeficienta $a$ vplivata na obliko parabole? Kaj se zgodi
+   pri $a = 0$?
+2. Spreminjaj drsnika $p$ in $q$. Kako se premika parabola? Zapiši koordinati njenega temena.
+3. Z drsniki poišči parabolo s temenom $T(2, -3)$, ki poteka skozi točko $A(0, 5)$. Zapiši njen predpis v temenski
+   obliki in ga preveri z računom.
+4. Razišči, pri katerih predznakih števil $a$ in $q$ ima funkcija ničle. Ugotovitev utemelji z računom.
+:::
+
+:::{solution} kvadratna-funkcija-index-geogebra-drsniki
+:class: dropdown
+
+1. Pri $a > 0$ je parabola odprta navzgor, pri $a < 0$ pa navzdol. Večja kot je absolutna vrednost $a$, ožja je
+   parabola; manjša kot je, širša je. Pri $a = 0$ je $f(x) = q$, graf je vodoravna premica in funkcija ni
+   kvadratna.
+
+2. Ko povečamo $p$, se parabola premakne v desno, ko ga zmanjšamo, pa v levo. Ko povečamo $q$, se parabola premakne
+   navzgor, ko ga zmanjšamo, pa navzdol. Oblika parabole se pri tem ne spremeni. Teme je točka $T(p, q)$, saj je izraz
+   $a(x - p)^2$ enak $0$ pri $x = p$.
+
+3. Teme je $T(2, -3)$, zato nastavimo $p = 2$ in $q = -3$. Nato spreminjamo $a$, dokler parabola ne poteka skozi
+   točko $A$, kar se zgodi pri $a = 2$. Preverimo z računom: iz $f(0) = 5$ dobimo
+
+   $$
+   a(0 - 2)^2 - 3 = 5
+   $$
+
+   torej $4a = 8$ in $a = 2$. Predpis je $f(x) = 2(x - 2)^2 - 3$.
+
+4. Opazimo, da ima funkcija ničle, ko imata $a$ in $q$ različna predznaka ali ko je $q = 0$. Ko imata $a$ in $q$ enak
+   predznak, parabola ne seka osi $x$.
+
+   Ničle so rešitve enačbe $a(x - p)^2 + q = 0$ oziroma
+
+   $$
+   (x - p)^2 = -\frac{q}{a}
+   $$
+
+   Leva stran je nenegativna, zato ima enačba realne rešitve natanko tedaj, ko je $-\frac{q}{a} \geq 0$. To velja, ko
+   je $q = 0$ ali ko imata $a$ in $q$ različna predznaka.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-vieta-utemeljitev
+
+1. Kvadratna enačba $ax^2 + bx + c = 0$ ima realni rešitvi $x_1$ in $x_2$. S formulo za rešitve kvadratne enačbe
+   pokaži, da veljata Vietovi formuli $x_1 + x_2 = -\frac{b}{a}$ in $x_1 x_2 = \frac{c}{a}$.
+2. Zapiši kvadratno enačbo z vodilnim koeficientom $2$, ki ima rešitvi $\frac{1}{2}$ in $-3$.
+3. Rešitvi enačbe $x^2 - (m + 3)x + 2m + 2 = 0$ sta $x_1$ in $x_2$. Za katera realna števila $m$ velja
+   $x_1^2 + x_2^2 = 8$?
+:::
+
+:::{solution} kvadratna-funkcija-index-vieta-utemeljitev
+:class: dropdown
+
+1. Rešitvi sta
+
+   $$
+   x_1 = \frac{-b + \sqrt{D}}{2a}, \qquad x_2 = \frac{-b - \sqrt{D}}{2a}
+   $$
+
+   kjer je $D = b^2 - 4ac$. Pri vsoti se korena odštejeta:
+
+   $$
+   x_1 + x_2 = \frac{-b + \sqrt{D} - b - \sqrt{D}}{2a} = \frac{-2b}{2a} = -\frac{b}{a}
+   $$
+
+   Pri produktu v števcu uporabimo razliko kvadratov:
+
+   $$
+   x_1 x_2 = \frac{(-b + \sqrt{D})(-b - \sqrt{D})}{4a^2} = \frac{b^2 - D}{4a^2} = \frac{b^2 - b^2 + 4ac}{4a^2}
+   = \frac{c}{a}
+   $$
+
+   S tem smo pokazali obe Vietovi formuli.
+
+2. Iščemo enačbo $2x^2 + bx + c = 0$. Po Vietovih formulah je
+
+   $$
+   x_1 + x_2 = \frac{1}{2} - 3 = -\frac{5}{2} = -\frac{b}{2}, \qquad x_1 x_2 = \frac{1}{2} \cdot (-3) = -\frac{3}{2}
+   = \frac{c}{2}
+   $$
+
+   Dobimo $b = 5$ in $c = -3$. Iskana enačba je $2x^2 + 5x - 3 = 0$. Preverimo: $2x^2 + 5x - 3 = (2x - 1)(x + 3)$.
+
+3. Po Vietovih formulah je $x_1 + x_2 = m + 3$ in $x_1 x_2 = 2m + 2$. Vsoto kvadratov izrazimo z vsoto in produktom:
+
+   $$
+   x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1 x_2 = (m + 3)^2 - 2(2m + 2) = m^2 + 2m + 5
+   $$
+
+   Iz pogoja $m^2 + 2m + 5 = 8$ dobimo
+
+   $$
+   m^2 + 2m - 3 = (m + 3)(m - 1) = 0
+   $$
+
+   torej $m = -3$ ali $m = 1$. Preverimo še, da sta rešitvi enačbe realni. Diskriminanta je
+
+   $$
+   D = (m + 3)^2 - 4(2m + 2) = m^2 - 2m + 1 = (m - 1)^2 \geq 0
+   $$
+
+   zato sta rešitvi realni pri vsakem $m$. Pri $m = -3$ je enačba $x^2 - 4 = 0$ z rešitvama $\pm 2$, pri $m = 1$ pa
+   $x^2 - 4x + 4 = 0$ z dvojno rešitvijo $2$. V obeh primerih je $x_1^2 + x_2^2 = 4 + 4 = 8$.
+
+   Pogoj velja za $m = -3$ in $m = 1$.
+:::
+
+:::{exercise}
+:label: kvadratna-funkcija-index-dobicek
+
+Majhna delavnica izdeluje lesene ptičje hišice. Če na teden izdela in proda $x$ hišic, so tedenski prihodki enaki
+$P(x) = 40x - 0{,}5x^2$, tedenski stroški pa $S(x) = 250 + 10x$, oboje v evrih. Prihodki ne rastejo enakomerno, ker
+mora delavnica pri večji količini hišice prodajati ceneje.
+
+1. Zapiši predpis funkcije $T$, ki pove tedenski dobiček delavnice.
+2. Koliko hišic naj delavnica proda na teden, da bo dobiček največji? Kolikšen je takrat dobiček in po kateri ceni
+   proda eno hišico?
+3. Pri koliko prodanih hišicah na teden delavnica posluje z dobičkom?
+4. Pri kateri količini so tedenski prihodki največji? Ali je takrat največji tudi dobiček?
+:::
+
+:::{solution} kvadratna-funkcija-index-dobicek
+:class: dropdown
+
+1. Dobiček je razlika med prihodki in stroški:
+
+   $$
+   D(x) = P(x) - S(x) = 40x - 0{,}5x^2 - 250 - 10x = -0{,}5x^2 + 30x - 250
+   $$
+
+2. Vodilni koeficient je negativen, zato je dobiček največji v temenu:
+
+   $$
+   p = -\frac{30}{2 \cdot (-0{,}5)} = 30, \qquad q = D(30) = -450 + 900 - 250 = 200
+   $$
+
+   Prihodki so takrat $P(30) = 1200 - 450 = 750$ €, zato je cena ene hišice $750 : 30 = 25$ €.
+
+   Delavnica naj proda $30$ hišic na teden. Dobiček je takrat $200$ €, hišico pa proda po $25$ €.
+
+3. Delavnica posluje z dobičkom, ko je $D(x) > 0$. Rešimo kvadratno neenačbo
+
+   $$
+   -0{,}5x^2 + 30x - 250 > 0
+   $$
+
+   Pomnožimo jo z $-2$ in pri tem obrnemo neenačaj:
+
+   $$
+   x^2 - 60x + 500 = (x - 10)(x - 50) < 0
+   $$
+
+   Parabola $y = x^2 - 60x + 500$ je odprta navzgor in ima ničli $10$ in $50$, zato je negativna med ničlama.
+
+   Delavnica posluje z dobičkom, če proda več kot $10$ in manj kot $50$ hišic na teden. Pri $10$ ali $50$ hišicah
+   so prihodki enaki stroškom.
+
+4. Prihodki so kvadratna funkcija z negativnim vodilnim koeficientom, zato so največji v temenu:
+
+   $$
+   p = -\frac{40}{2 \cdot (-0{,}5)} = 40
+   $$
+
+   Prihodki so največji pri $40$ hišicah na teden in znašajo $P(40) = 1600 - 800 = 800$ €. Dobiček je takrat
+   $D(40) = -800 + 1200 - 250 = 150$ €, kar je manj od največjega dobička $200$ €.
+
+   Največji prihodki ne pomenijo največjega dobička, ker z vsako dodatno hišico rastejo tudi stroški.
 :::
